@@ -13,3 +13,7 @@ a{color:inherit}
 .sq-demo a{text-underline-offset:.2em}
 .sq-map{width:100%;height:280px;border:0;display:block}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.sq-photo{position:relative;margin:0 0 48px}
+.sq-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+@media(min-width:900px){.sq-photo img{aspect-ratio:21/9}}
+.sq-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.72);color:#fff;font:500 12px/1.3 system-ui,sans-serif;padding:6px 10px;border-radius:6px}
