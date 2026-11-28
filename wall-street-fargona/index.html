@@ -1,147 +1,93 @@
 <!doctype html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wall Street — Farg&#x27;ona</title>
-<meta name="description" content="Wall Street, Farg&#x27;ona. Bilimni natijaga aylantiramiz — sinov darsidan boshlang. +998 97 418 00 70">
-<meta name="theme-color" content="#fbfaf6">
+<title>Wall Street o'quv markazi — darajangizni bilib oling, Farg'ona</title>
+<meta name="description" content="Wall Street o'quv markazi, Maxmud ko'chasi 100, Farg'ona. 2 daqiqalik ingliz tili testi va sinov darsiga yozilish. +998 97 418 00 70">
+<meta name="theme-color" content="#0d1410">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600&subset=cyrillic&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_base/base.css">
 <style>
-:root{--bg:#fbfaf6;--paper:#ffffff;--ink:#14213d;--mut:#4f5a70;--acc:#14213d;--acc2:#e9b23c;--line:#dde0e6;--disp:Unbounded,system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 16px/1.6 var(--body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-body.ru [data-uz],body:not(.ru) [data-ru]{display:none}
-::selection{background:var(--acc);color:var(--paper)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-.w{width:min(1040px,100% - 40px);margin-inline:auto}
-.ic{flex:none;vertical-align:-3px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.mark{font:normal 700 21px/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
-.lang{font:600 13px var(--body);background:none;border:0;color:var(--mut);padding:8px 0 8px 12px;cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
-.hero{display:grid;gap:28px;padding:28px 0 56px}
-h1{font-family:var(--disp);font-style:normal;font-weight:700;font-size:clamp(44px,12vw,92px);line-height:.98;letter-spacing:-.025em;text-wrap:balance;margin-bottom:18px}
-h2{font-family:var(--disp);font-style:normal;font-weight:700;font-size:clamp(26px,6vw,38px);line-height:1.1;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
-.lede{font-size:19px;line-height:1.5;max-width:34ch;color:var(--ink);margin-bottom:14px}
-.where{display:flex;gap:8px;align-items:flex-start;color:var(--mut);font-size:15px;margin-bottom:26px}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--paper);font:600 16px/1 var(--body);padding:16px 22px;border:0;border-radius:10px;text-decoration:none;cursor:pointer;box-shadow:0 8px 18px -12px rgba(0,0,0,.5);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px -12px rgba(0,0,0,.55)}
-.btn:active{transform:none}
-.link{display:inline-flex;gap:8px;align-items:center;font-weight:600;text-decoration:underline}
-.rating{margin-top:26px;font-size:14px;color:var(--mut)}.rating b{color:var(--ink);font-size:18px;margin-right:4px}
-.frame{position:relative;background:var(--paper);border:1px solid var(--line);display:flex;align-items:flex-end;padding:16px;min-height:200px}
-.frame span{font-size:12px;letter-spacing:.02em;color:var(--mut);max-width:24ch}
-.hero-frame{aspect-ratio:4/5;min-height:0}
-.block{padding:52px 0;border-top:1px solid var(--line)}
-.cat{list-style:none}
-.row small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
-.cat-menu .row{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-menu .rn{font:normal 700 23px/1.2 var(--disp)}
-.cat-menu .rn small{font:400 14px/1.4 var(--body)}
-.cat-menu .dots{flex:1;border-bottom:1px dotted var(--mut);opacity:.5;transform:translateY(-5px);min-width:16px}
-.cat-menu .rp{font-size:13px;color:var(--mut);white-space:nowrap}
-.cat-steps{display:grid;gap:0;counter-reset:s}
-.cat-steps .row{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
-.cat-steps .num{font:600 40px/1 var(--disp);color:var(--acc);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
-.cat-steps .rn{font-weight:600;font-size:20px}
-.cat-index{display:grid;gap:12px}
-.cat-index .row{display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.cat-index .frame.sm{min-height:0;aspect-ratio:1;padding:8px}
-.cat-index .rn{font:400 20px/1.25 var(--disp)}
-.cat-table{display:grid;border-top:2px solid var(--ink)}
-.cat-table .row{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-table .rn{font:700 17px/1.3 var(--disp);letter-spacing:-.01em}
-.split{display:grid;gap:48px}
-.order{display:grid;gap:16px;align-content:start}
-.order h2{margin-bottom:6px}
-label,legend{display:grid;gap:7px;font-size:14px;font-weight:600;color:var(--ink)}
-fieldset{border:0}legend{margin-bottom:8px}
-select,input[type=text],textarea{font:400 16px var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%;appearance:none}
-select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
-select:focus,input:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
-textarea{resize:vertical;min-height:88px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-block;position:relative}
-.chip input{position:absolute;opacity:0}
-.chip>span{display:inline-block;font-weight:500;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);cursor:pointer;transition:background .15s,color .15s}
-.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
-.order .btn{justify-self:start;margin-top:4px}
-.hint{font-size:13px;color:var(--mut)}.hint.ok{color:var(--acc);font-weight:600}
-.info{list-style:none;display:grid;gap:14px;margin-bottom:22px}
-.info li{display:flex;gap:12px;align-items:flex-start}.info .ic{margin-top:3px;color:var(--acc)}
-.info a{font-weight:600}
-iframe{width:100%;height:260px;border:1px solid var(--line);border-radius:10px;filter:grayscale(.35) contrast(1.02);background:var(--paper)}
-.fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--paper);box-shadow:0 10px 24px -10px rgba(0,0,0,.45);z-index:5}
-footer{padding:36px 0 96px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:grid;gap:6px}
-@media(min-width:780px){
- .hero{grid-template-columns:1.25fr .75fr;align-items:end;padding:56px 0 80px}
- .split{grid-template-columns:1fr 1fr;gap:64px}
- .cat-steps{grid-template-columns:1fr 1fr;column-gap:48px}
- .cat-table .row{grid-template-columns:1fr 1.4fr;align-items:baseline}
- .fab{display:none}
-}
-/* --- tur bo'yicha urg'ular --- */
-.t-gul h1{font-weight:500}.t-gul .lede{font-family:var(--disp);font-style:italic;font-size:23px}
-.t-gul .hero-frame{border-radius:200px 200px 0 0}
-.t-tort .hero-frame{border-radius:50%;aspect-ratio:1;align-items:center;justify-content:center;text-align:center;border:1px dashed var(--acc2)}
-.t-tort h1{color:var(--acc)}
-.t-kosmetika h1{letter-spacing:-.035em}.t-kosmetika .hero-frame{aspect-ratio:3/4;border-radius:2px}
-.t-mebel .hero-frame{aspect-ratio:4/3;border-style:solid}
-.t-mebel .hero-frame::before,.t-mebel .hero-frame::after{content:"";position:absolute;background:var(--mut);opacity:.55}
-.t-mebel .hero-frame::before{left:0;right:0;top:-14px;height:1px}
-.t-mebel .hero-frame::after{top:0;bottom:0;left:-14px;width:1px}
-.t-mebel h1{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(38px,10vw,76px)}
-.t-talim h1{font-size:clamp(36px,10vw,72px);letter-spacing:-.03em}
-.t-talim .hero-frame{border:0;background:var(--acc2);color:var(--ink)}
-.t-talim .hero-frame span{color:var(--ink)}
-.t-talim .btn{background:var(--ink)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--bg:#0d1410;--bg2:#152019;--ink:#eaf2ec;--mut:#93a598;--up:#3ddc84;--dn:#ff6b5e;--ln:#26352b}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Archivo,system-ui,sans-serif}
+.mono{font-family:'Roboto Mono',monospace}
+.tape{overflow:hidden;border-bottom:1px solid var(--ln);background:#09100c;white-space:nowrap}
+.tape div{display:inline-block;padding:9px 0;animation:tape 40s linear infinite;font:600 13px 'Roboto Mono'}
+.tape span{margin:0 22px}.tape .u{color:var(--up)}.tape .d{color:var(--dn)}
+@keyframes tape{to{transform:translateX(-50%)}}
+.w{width:min(1100px,100% - 32px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 22px Archivo;font-stretch:75%;letter-spacing:.02em;text-transform:uppercase}
+header a{font:600 13px 'Roboto Mono';text-decoration:none;color:var(--up)}
+.hero{padding:30px 0 40px}
+.hero h1{font-weight:900;font-stretch:68%;font-size:clamp(56px,15vw,150px);line-height:.85;text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--up)}
+.hero p{font-size:19px;color:var(--mut);max-width:40ch;margin-top:18px}
+.desk{display:grid;gap:18px;padding-bottom:56px}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:10px;padding:22px}
+.qh{display:flex;justify-content:space-between;font:600 12px 'Roboto Mono';color:var(--mut);margin-bottom:16px}
+.qh b{color:var(--up)}
+.sent{font:600 clamp(22px,4.8vw,32px)/1.25 Archivo;margin-bottom:20px}
+.sent u{text-decoration:none;border-bottom:3px solid var(--up);padding:0 1.2em}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts button{border:1px solid var(--ln);border-radius:8px;padding:14px;font:600 17px 'Roboto Mono';text-align:left;transition:border-color .15s,background .15s}
+.opts button:hover{border-color:var(--up)}
+.opts button.ok{background:rgba(61,220,132,.15);border-color:var(--up)}
+.opts button.no{background:rgba(255,107,94,.12);border-color:var(--dn)}
+.chart svg{width:100%;height:auto}
+.chart h2{font:800 14px 'Roboto Mono';color:var(--mut);display:flex;justify-content:space-between;margin-bottom:10px}
+.lvl{font-weight:900;font-stretch:70%;font-size:clamp(64px,14vw,120px);line-height:.9;color:var(--up)}
+.res p{color:var(--mut);margin:10px 0 18px}
+.form{display:grid;gap:10px}
+.form input,.form select{background:transparent;border:1px solid var(--ln);border-radius:8px;padding:13px;color:var(--ink)}
+.form select option{background:var(--bg2)}
+.go{background:var(--up);color:#062012;font:800 17px Archivo;padding:16px;border-radius:8px;text-transform:uppercase;letter-spacing:.03em}
+.small{font:400 12px 'Roboto Mono';color:var(--mut)}
+.office{display:grid;gap:22px;padding:44px 0;border-top:1px solid var(--ln)}
+.office h2{font-weight:900;font-stretch:70%;font-size:clamp(34px,7vw,64px);line-height:.9;text-transform:uppercase}
+.office table{width:100%;border-collapse:collapse;font-size:17px}
+.office td{padding:10px 0;border-bottom:1px solid var(--ln)}
+.office td:first-child{font:600 12px 'Roboto Mono';color:var(--mut);width:110px}
+.office iframe{border-radius:10px;filter:invert(.9) hue-rotate(100deg) saturate(.4)}
+@media(min-width:900px){.desk{grid-template-columns:1.3fr 1fr;align-items:start}.office{grid-template-columns:1fr 1.3fr}}
 </style></head>
-<body class="t-talim">
-<header class="top w"><a class="mark" href="#">Wall Street</a>
-<button class="lang" type="button" onclick="setLang()" aria-label="Til / Язык"><span data-uz>RU</span><span data-ru>UZ</span></button></header>
-<main>
-<section class="hero w">
- <div class="hero-txt">
-  <h1>Wall Street</h1>
-  <p class="lede"><span data-uz>Bilimni natijaga aylantiramiz — sinov darsidan boshlang</span><span data-ru>Превращаем знания в результат — начните с пробного урока</span></p>
-  <p class="where"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Maxmud ko&#x27;chasi 100, Farg&#x27;ona</p>
-  <div class="acts"><a class="btn" href="#order"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Buyurtma berish</span><span data-ru>Оформить заказ</span></a>
-  <a class="link" href="tel:+998974180070"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>+998 97 418 00 70</a></div>
-  <p class="rating"><b>5.0</b> <span data-uz>Google’dagi baho</span><span data-ru>оценка в Google</span> · 41 <span data-uz>sharh</span><span data-ru>отзывов</span></p>
- </div>
- <figure class="frame hero-frame"><span><span data-uz>Bu yerda sizning eng yaxshi rasmingiz turadi</span><span data-ru>Здесь будет ваше лучшее фото</span></span></figure>
+<body data-tg="https://t.me/+998974180070" data-name="Wall Street o'quv markazi">
+<div class="tape" aria-hidden="true"><div id="tp"></div></div>
+<header class="w"><span class="logo">Wall Street · o'quv markazi</span><a href="tel:+998974180070">+998 97 418 00 70</a></header>
+<main class="w">
+<section class="hero"><h1>Bilimingiz<br><em>o'sishga</em><br>tayyormi?</h1><p>6 ta savol, 2 daqiqa — ingliz tilidagi taxminiy darajangizni bilib oling va sinov darsiga shu natija bilan yoziling.</p></section>
+<section class="desk">
+ <div class="card" id="test"><div class="qh"><span id="qn">1 / 6</span><span>To'g'ri: <b id="sc">0</b></span></div><div class="sent" id="sent"></div><div class="opts" id="opts"></div></div>
+ <div class="card chart"><h2><span>SIZNING GRAFIGINGIZ</span><span id="lv">—</span></h2><svg id="ch" viewBox="0 0 320 180"></svg>
+  <div class="res" id="res" hidden><div class="lvl" id="big"></div><p id="desc"></p>
+   <div class="form"><select id="course"><option>Umumiy ingliz tili</option><option>IELTS tayyorlov</option><option>CEFR / milliy sertifikat</option><option>Bolalar guruhi</option><option>Matematika</option></select>
+   <select id="time"><option>Ertalab</option><option>Tushdan keyin</option><option>Kechqurun</option></select>
+   <input id="name" placeholder="Ism (ixtiyoriy)"><button class="go" id="go">Sinov darsiga yozilish</button></div>
+   <p class="small" style="margin-top:10px">Natija taxminiy. Aniq darajani o'qituvchi suhbatda belgilaydi.</p></div></div>
 </section>
-<section class="w block"><h2><span data-uz>Yo&#x27;nalishlar</span><span data-ru>Направления</span></h2><ol class="cat cat-table"><li class="row"><div class="rn"><span data-uz>Ingliz tili</span><span data-ru>Английский язык</span></div><small><span data-uz>Boshlang&#x27;ichdan yuqori darajagacha</span><span data-ru>С нуля до продвинутого</span></small></li><li class="row"><div class="rn"><span data-uz>IELTS / CEFR</span><span data-ru>IELTS / CEFR</span></div><small><span data-uz>Imtihon formatida mashq</span><span data-ru>Практика в формате экзамена</span></small></li><li class="row"><div class="rn"><span data-uz>Matematika</span><span data-ru>Математика</span></div><small><span data-uz>Maktab va abituriyent</span><span data-ru>Школа и абитуриенты</span></small></li><li class="row"><div class="rn"><span data-uz>Bolalar guruhi</span><span data-ru>Детские группы</span></div><small><span data-uz>O&#x27;yin orqali o&#x27;rganish</span><span data-ru>Обучение через игру</span></small></li><li class="row"><div class="rn"><span data-uz>Abituriyentlar</span><span data-ru>Абитуриенты</span></div><small><span data-uz>Test va fanlar bo&#x27;yicha</span><span data-ru>Тесты и предметы</span></small></li><li class="row"><div class="rn"><span data-uz>Individual dars</span><span data-ru>Индивидуально</span></div><small><span data-uz>Qulay vaqtda, yakkama-yakka</span><span data-ru>В удобное время, один на один</span></small></li></ol></section>
-<section class="w block split"><form class="order" id="order" onsubmit="return send(event)">
-<h2><span data-uz>Sinov darsiga yoziling</span><span data-ru>Запишитесь на пробный урок</span></h2>
-<label><span data-uz>Yo&#x27;nalish</span><span data-ru>Направление</span><select name="item"><option data-uz-v="Ingliz tili" data-ru-v="Английский язык">Ingliz tili</option><option data-uz-v="IELTS / CEFR" data-ru-v="IELTS / CEFR">IELTS / CEFR</option><option data-uz-v="Matematika" data-ru-v="Математика">Matematika</option><option data-uz-v="Bolalar guruhi" data-ru-v="Детские группы">Bolalar guruhi</option><option data-uz-v="Abituriyentlar" data-ru-v="Абитуриенты">Abituriyentlar</option><option data-uz-v="Individual dars" data-ru-v="Индивидуально">Individual dars</option></select></label>
-<fieldset><legend><span data-uz>Qulay vaqt</span><span data-ru>Удобное время</span></legend><div class="chips"><label class="chip"><input type="radio" name="x" value="Ertalab" data-uz-v="Ertalab" data-ru-v="Утро" checked><span><span data-uz>Ertalab</span><span data-ru>Утро</span></span></label><label class="chip"><input type="radio" name="x" value="Tushdan keyin" data-uz-v="Tushdan keyin" data-ru-v="День"><span><span data-uz>Tushdan keyin</span><span data-ru>День</span></span></label><label class="chip"><input type="radio" name="x" value="Kechqurun" data-uz-v="Kechqurun" data-ru-v="Вечер"><span><span data-uz>Kechqurun</span><span data-ru>Вечер</span></span></label></div></fieldset>
-<label><span data-uz>Ism, yosh yoki daraja</span><span data-ru>Имя, возраст или уровень</span><textarea name="note" rows="3"></textarea></label>
-<button class="btn" type="submit"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Telegram&#x27;da yozilish</span><span data-ru>Записаться в Telegram</span></button>
-<p class="hint" id="hint" role="status"><span data-uz>Matn nusxalanadi — Telegram ochilgach, chatga joylang.</span><span data-ru>Текст скопируется — вставьте его в чат Telegram.</span></p>
-</form>
- <aside class="contact"><h2><span data-uz>Manzil va aloqa</span><span data-ru>Адрес и контакты</span></h2>
- <ul class="info"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Maxmud ko&#x27;chasi 100, Farg&#x27;ona</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><a href="tel:+998974180070">+998 97 418 00 70</a></li>
- <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><span data-uz>Ish vaqtingizni shu yerga qo&#x27;yamiz</span><span data-ru>Здесь будет ваш график</span></span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><a href="https://t.me/+998974180070" target="_blank" rel="noopener">Telegram</a></li></ul>
- <iframe loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=Wall%20Street%20o%27quv%20markazi%2C%20Fergana&z=16&output=embed"></iframe></aside>
-</section>
+<section class="office"><h2>Maxmud<br>ko'chasi 100</h2><div><table><tr><td>MANZIL</td><td>Maxmud ko'chasi 100, Farg'ona</td></tr><tr><td>TELEFON</td><td><a href="tel:+998974180070">+998 97 418 00 70</a></td></tr><tr><td>JADVAL</td><td>Dars vaqtlaringiz qo'yiladi</td></tr><tr><td>GOOGLE</td><td><b style="color:var(--up)">5.0</b> · 41 ta sharh</td></tr></table>
+<iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=Wall%20Street%20o%27quv%20markazi%2C%20Fergana&z=16&output=embed"></iframe></div></section>
 </main>
-<a class="fab" href="https://t.me/+998974180070" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg></a>
-<footer class="w"><p><span data-uz>Bu demo. Rasmlar, narxlar va ish vaqti sizniki bilan almashtiriladi.</span><span data-ru>Это демо. Фото, цены и график заменим на ваши.</span></p>
-<p>Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> <span data-uz>tomonidan tayyorlandi</span><span data-ru>подготовил</span></p></footer>
+<p class="sq-demo">Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> tomonidan tayyorlandi. Kurslar, narx va rasmlar siznikiga almashtiriladi.</p>
+<script src="../_base/base.js"></script>
 <script>
-const TG="https://t.me/+998974180070",NAME="Wall Street";
-function setLang(l){const ru=l?l==='ru':!document.body.classList.contains('ru');document.body.classList.toggle('ru',ru);document.documentElement.lang=ru?'ru':'uz';
- document.querySelectorAll('option[data-uz-v]').forEach(o=>o.textContent=ru?o.dataset.ruV:o.dataset.uzV);try{localStorage.setItem('lang',ru?'ru':'uz')}catch(e){}}
-try{const s=localStorage.getItem('lang');if(s)setLang(s);else if(document.body.classList.contains('ru'))setLang('ru')}catch(e){}
-async function send(ev){ev.preventDefault();const f=ev.target,ru=document.body.classList.contains('ru');
- const v=n=>{const el=f.querySelector('[name='+n+']:checked')||f.querySelector('select[name='+n+'],input[type=text][name='+n+']');if(!el)return'';if(el.tagName==='SELECT'){return el.options[el.selectedIndex].textContent}return el.value};
- const lines=[(ru?'Здравствуйте! Заказ с сайта ':'Assalomu alaykum! Saytdan buyurtma: ')+NAME,'— '+v('item')];const x=v('x');if(x)lines.push('— '+x);const n=f.note.value.trim();if(n)lines.push('— '+n);
- const text=lines.join('\n');const h=document.getElementById('hint');
- try{await navigator.clipboard.writeText(text);h.classList.add('ok');h.textContent=ru?'Текст скопирован. Вставьте его в чат.':'Matn nusxalandi. Chatga joylang.'}catch(e){h.textContent=text}
- window.open(TG,'_blank','noopener');return false}
+const T=['IELTS ▲','CEFR ▲','GRAMMAR ▲','SPEAKING ▲','VOCAB ▲','LISTENING ▲','WRITING ▲','MATH ▲','DANGASALIK ▼','“ERTAGA BOSHLAYMAN” ▼'];
+SQ.$('#tp').innerHTML=[...T,...T].map(t=>`<span class="${t.includes('▼')?'d':'u'}">${t}</span>`).join('');
+const Q=[["I ___ from Fergana.",["am","is","are","be"],0],["She ___ to school every day.",["go","goes","going","gone"],1],["Yesterday we ___ a great film.",["see","seen","saw","have seen"],2],
+["I have lived here ___ 2019.",["for","since","from","during"],1],["She suggested ___ a taxi.",["to take","taking","take","took"],1],["Hardly ___ the station when the train left.",["I had reached","had I reached","I reached","did I reached"],1]];
+const LV=[["A1","Boshlang'ich. Asosdan to'g'ri boshlash eng tez yo'l."],["A1","Boshlang'ich. Asosdan to'g'ri boshlash eng tez yo'l."],["A2","Asos bor. Grammatika va so'z boyligini kengaytirish vaqti."],["A2+","Yaxshi asos. B1 ga chiqish uchun muntazam amaliyot kerak."],["B1","O'rta daraja. CEFR yoki IELTS tayyorgarligiga o'tish mumkin."],["B1+","Kuchli o'rta. Imtihon formatida mashq qilish vaqti."],["B2","Yuqori o'rta. IELTS / CEFR yuqori ball uchun tayyorlanish mumkin."]];
+let i=0,sc=0;const pts=[0];
+function chart(){const n=Q.length;let d='',g='';for(let k=0;k<=n;k++)g+=`<line x1="${20+k*280/n}" y1="10" x2="${20+k*280/n}" y2="160" stroke="#26352b"/>`;
+ ['A1','A2','B1','B2'].forEach((l,k)=>g+=`<text x="2" y="${158-k*48}" fill="#93a598" font-size="10" font-family="Roboto Mono">${l}</text>`);
+ pts.forEach((p,k)=>d+=(k?'L':'M')+(20+k*280/n)+' '+(160-p*25));
+ const last=pts.length-1;SQ.$('#ch').innerHTML=g+`<path d="${d}" fill="none" stroke="#3ddc84" stroke-width="3" stroke-linejoin="round"/><circle cx="${20+last*280/n}" cy="${160-pts[last]*25}" r="5" fill="#3ddc84"/>`}
+function show(){const[s,o]=Q[i];SQ.$('#qn').textContent=`${i+1} / ${Q.length}`;SQ.$('#sent').innerHTML=s.replace('___','<u></u>');
+ SQ.$('#opts').innerHTML=o.map((x,k)=>`<button data-k="${k}">${x}</button>`).join('');
+ SQ.$$('#opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.k===Q[i][2];b.classList.add(ok?'ok':'no');SQ.$$('#opts button')[Q[i][2]].classList.add('ok');SQ.$$('#opts button').forEach(x=>x.disabled=true);
+  if(ok)sc++;SQ.$('#sc').textContent=sc;pts.push(sc);chart();setTimeout(()=>{i++;i<Q.length?show():done()},650)})}
+function done(){const[l,d]=LV[sc];SQ.$('#lv').textContent=l;SQ.$('#big').textContent=l;SQ.$('#desc').textContent=d;SQ.$('#res').hidden=false;
+ SQ.$('#test').innerHTML=`<div class="qh"><span>Test tugadi</span><span>To'g'ri: <b>${sc} / ${Q.length}</b></span></div><div class="sent">Darajangiz taxminan <span style="color:var(--up)">${l}</span>. Endi sinov darsida o'qituvchi bilan aniqlashtiring.</div>`;
+ if(innerWidth<900)SQ.$('.chart').scrollIntoView({behavior:'smooth'})}
+chart();show();
+SQ.$('#go').onclick=()=>SQ.send(['Sinov darsiga yozilmoqchiman','Yo\'nalish: '+SQ.$('#course').value,'Qulay vaqt: '+SQ.$('#time').value,'Saytdagi test: '+SQ.$('#lv').textContent+' ('+sc+'/'+Q.length+')',SQ.$('#name').value.trim()&&'Ism: '+SQ.$('#name').value.trim()]);
 </script>
 </body></html>

@@ -1,3 +1,5 @@
 gen.py
 PRODUCT.md
 __pycache__/
+gen_old_template.py.txt
+.impeccable/

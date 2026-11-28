@@ -1,147 +1,86 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pretty Skin — Toshkent</title>
-<meta name="description" content="Pretty Skin, Toshkent. Original koreys kosmetikasi. Teringizga mos parvarishni birga tanlaymiz. +998 94 000 33 63">
-<meta name="theme-color" content="#f7f6f3">
+<title>Pretty Skin — корейская косметика, Ташкент. Тест типа кожи</title>
+<meta name="description" content="Pretty Skin — корейская косметика на Бобура 8, Ташкент. Пройдите тест типа кожи за минуту и получите подбор ухода. +998 94 000 33 63">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&subset=cyrillic&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_base/base.css">
 <style>
-:root{--bg:#f7f6f3;--paper:#ffffff;--ink:#121212;--mut:#5d5d5a;--acc:#c4553f;--acc2:#121212;--line:#e2e0db;--disp:Onest,system-ui,sans-serif;--body:Onest,system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 16px/1.6 var(--body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-body.ru [data-uz],body:not(.ru) [data-ru]{display:none}
-::selection{background:var(--acc);color:var(--paper)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-.w{width:min(1040px,100% - 40px);margin-inline:auto}
-.ic{flex:none;vertical-align:-3px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.mark{font:normal 600 21px/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
-.lang{font:600 13px var(--body);background:none;border:0;color:var(--mut);padding:8px 0 8px 12px;cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
-.hero{display:grid;gap:28px;padding:28px 0 56px}
-h1{font-family:var(--disp);font-style:normal;font-weight:600;font-size:clamp(44px,12vw,92px);line-height:.98;letter-spacing:-.025em;text-wrap:balance;margin-bottom:18px}
-h2{font-family:var(--disp);font-style:normal;font-weight:600;font-size:clamp(26px,6vw,38px);line-height:1.1;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
-.lede{font-size:19px;line-height:1.5;max-width:34ch;color:var(--ink);margin-bottom:14px}
-.where{display:flex;gap:8px;align-items:flex-start;color:var(--mut);font-size:15px;margin-bottom:26px}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--paper);font:600 16px/1 var(--body);padding:16px 22px;border:0;border-radius:10px;text-decoration:none;cursor:pointer;box-shadow:0 8px 18px -12px rgba(0,0,0,.5);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px -12px rgba(0,0,0,.55)}
-.btn:active{transform:none}
-.link{display:inline-flex;gap:8px;align-items:center;font-weight:600;text-decoration:underline}
-.rating{margin-top:26px;font-size:14px;color:var(--mut)}.rating b{color:var(--ink);font-size:18px;margin-right:4px}
-.frame{position:relative;background:var(--paper);border:1px solid var(--line);display:flex;align-items:flex-end;padding:16px;min-height:200px}
-.frame span{font-size:12px;letter-spacing:.02em;color:var(--mut);max-width:24ch}
-.hero-frame{aspect-ratio:4/5;min-height:0}
-.block{padding:52px 0;border-top:1px solid var(--line)}
-.cat{list-style:none}
-.row small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
-.cat-menu .row{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-menu .rn{font:normal 600 23px/1.2 var(--disp)}
-.cat-menu .rn small{font:400 14px/1.4 var(--body)}
-.cat-menu .dots{flex:1;border-bottom:1px dotted var(--mut);opacity:.5;transform:translateY(-5px);min-width:16px}
-.cat-menu .rp{font-size:13px;color:var(--mut);white-space:nowrap}
-.cat-steps{display:grid;gap:0;counter-reset:s}
-.cat-steps .row{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
-.cat-steps .num{font:600 40px/1 var(--disp);color:var(--acc);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
-.cat-steps .rn{font-weight:600;font-size:20px}
-.cat-index{display:grid;gap:12px}
-.cat-index .row{display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.cat-index .frame.sm{min-height:0;aspect-ratio:1;padding:8px}
-.cat-index .rn{font:400 20px/1.25 var(--disp)}
-.cat-table{display:grid;border-top:2px solid var(--ink)}
-.cat-table .row{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-table .rn{font:700 17px/1.3 var(--disp);letter-spacing:-.01em}
-.split{display:grid;gap:48px}
-.order{display:grid;gap:16px;align-content:start}
-.order h2{margin-bottom:6px}
-label,legend{display:grid;gap:7px;font-size:14px;font-weight:600;color:var(--ink)}
-fieldset{border:0}legend{margin-bottom:8px}
-select,input[type=text],textarea{font:400 16px var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%;appearance:none}
-select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
-select:focus,input:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
-textarea{resize:vertical;min-height:88px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-block;position:relative}
-.chip input{position:absolute;opacity:0}
-.chip>span{display:inline-block;font-weight:500;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);cursor:pointer;transition:background .15s,color .15s}
-.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
-.order .btn{justify-self:start;margin-top:4px}
-.hint{font-size:13px;color:var(--mut)}.hint.ok{color:var(--acc);font-weight:600}
-.info{list-style:none;display:grid;gap:14px;margin-bottom:22px}
-.info li{display:flex;gap:12px;align-items:flex-start}.info .ic{margin-top:3px;color:var(--acc)}
-.info a{font-weight:600}
-iframe{width:100%;height:260px;border:1px solid var(--line);border-radius:10px;filter:grayscale(.35) contrast(1.02);background:var(--paper)}
-.fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--paper);box-shadow:0 10px 24px -10px rgba(0,0,0,.45);z-index:5}
-footer{padding:36px 0 96px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:grid;gap:6px}
-@media(min-width:780px){
- .hero{grid-template-columns:1.25fr .75fr;align-items:end;padding:56px 0 80px}
- .split{grid-template-columns:1fr 1fr;gap:64px}
- .cat-steps{grid-template-columns:1fr 1fr;column-gap:48px}
- .cat-table .row{grid-template-columns:1fr 1.4fr;align-items:baseline}
- .fab{display:none}
-}
-/* --- tur bo'yicha urg'ular --- */
-.t-gul h1{font-weight:500}.t-gul .lede{font-family:var(--disp);font-style:italic;font-size:23px}
-.t-gul .hero-frame{border-radius:200px 200px 0 0}
-.t-tort .hero-frame{border-radius:50%;aspect-ratio:1;align-items:center;justify-content:center;text-align:center;border:1px dashed var(--acc2)}
-.t-tort h1{color:var(--acc)}
-.t-kosmetika h1{letter-spacing:-.035em}.t-kosmetika .hero-frame{aspect-ratio:3/4;border-radius:2px}
-.t-mebel .hero-frame{aspect-ratio:4/3;border-style:solid}
-.t-mebel .hero-frame::before,.t-mebel .hero-frame::after{content:"";position:absolute;background:var(--mut);opacity:.55}
-.t-mebel .hero-frame::before{left:0;right:0;top:-14px;height:1px}
-.t-mebel .hero-frame::after{top:0;bottom:0;left:-14px;width:1px}
-.t-mebel h1{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(38px,10vw,76px)}
-.t-talim h1{font-size:clamp(36px,10vw,72px);letter-spacing:-.03em}
-.t-talim .hero-frame{border:0;background:var(--acc2);color:var(--ink)}
-.t-talim .hero-frame span{color:var(--ink)}
-.t-talim .btn{background:var(--ink)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--ink:#141414;--mut:#6b6b6b;--line:#e6e6e6;--co:#c8432d;--soft:#fdf0ec}
+body{background:#fff;color:var(--ink);font:400 16px/1.55 Onest,system-ui,sans-serif}
+.mono{font-family:'IBM Plex Mono',monospace}
+.w{width:min(1080px,100% - 32px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{font:700 20px Onest;letter-spacing:-.03em}.logo span{color:var(--co)}
+header a{font:500 13px 'IBM Plex Mono';text-decoration:none}
+.intro{display:grid;gap:18px;padding:44px 0 36px}
+.intro h1{font:700 clamp(40px,9vw,84px)/.95 Onest;letter-spacing:-.045em}
+.intro h1 span{color:var(--co)}
+.intro p{color:var(--mut);max-width:44ch;font-size:18px}
+.lab{display:grid;gap:24px;padding-bottom:60px}
+.quiz{border:1px solid var(--line);border-radius:16px;padding:22px}
+.meta{display:flex;justify-content:space-between;font:500 12px 'IBM Plex Mono';color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.bar{height:2px;background:var(--line);margin:12px 0 22px}.bar i{display:block;height:100%;background:var(--co);width:100%;transform-origin:left;transform:scaleX(0);transition:transform .4s}
+.quiz h2{font:500 clamp(22px,4.4vw,30px)/1.2 Onest;letter-spacing:-.02em;margin-bottom:18px}
+.ans{display:grid;gap:8px}
+.ans button{text-align:left;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:28px 1fr;align-items:center;transition:border-color .15s,background .15s}
+.ans button:hover{border-color:var(--ink)}
+.ans button b{font:500 12px 'IBM Plex Mono';color:var(--mut)}
+.report{border:1px solid var(--ink);border-radius:4px;padding:22px;font:400 14px/1.6 'IBM Plex Mono',monospace;position:relative;background:#fff}
+.report.empty{border-style:dashed;border-color:#ccc;color:#6b6b6b}
+.report h3{font:500 12px 'IBM Plex Mono';letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+.report .type{font:700 34px/1 Onest;letter-spacing:-.03em;margin:4px 0 16px;color:var(--co)}
+.m{display:grid;grid-template-columns:120px 1fr 34px;gap:10px;align-items:center;margin:6px 0}
+.m .t{height:8px;background:#f1f1f1}.m .t i{display:block;height:100%;background:var(--ink)}
+.report ol{margin:14px 0 18px 20px}
+.report li{margin:4px 0}
+.report .go{width:100%;background:var(--co);color:#fff;font:500 15px Onest;padding:15px;border-radius:10px}
+.report .again{font:500 12px 'IBM Plex Mono';text-decoration:underline;color:var(--mut);margin-top:10px}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+.shop{display:grid;gap:24px;padding:44px 0;border-top:1px solid var(--line)}
+.shop h2{font:700 clamp(28px,5vw,42px)/1 Onest;letter-spacing:-.03em}
+.shop dl{display:grid;grid-template-columns:110px 1fr;gap:10px;font-size:16px}
+.shop dt{font:500 12px 'IBM Plex Mono';color:var(--mut);text-transform:uppercase;padding-top:3px}
+.shop iframe{border-radius:16px;filter:grayscale(1)}
+@media(min-width:880px){.lab{grid-template-columns:1.2fr 1fr;align-items:start}.report{position:sticky;top:20px}.shop{grid-template-columns:1fr 1.3fr}}
 </style></head>
-<body class="t-kosmetika ru">
-<header class="top w"><a class="mark" href="#">Pretty Skin</a>
-<button class="lang" type="button" onclick="setLang()" aria-label="Til / Язык"><span data-uz>RU</span><span data-ru>UZ</span></button></header>
-<main>
-<section class="hero w">
- <div class="hero-txt">
-  <h1>Pretty Skin</h1>
-  <p class="lede"><span data-uz>Original koreys kosmetikasi. Teringizga mos parvarishni birga tanlaymiz</span><span data-ru>Оригинальная корейская косметика. Подберём уход под вашу кожу</span></p>
-  <p class="where"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bobur ko&#x27;chasi 8, Toshkent</p>
-  <div class="acts"><a class="btn" href="#order"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Buyurtma berish</span><span data-ru>Оформить заказ</span></a>
-  <a class="link" href="tel:+998940003363"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>+998 94 000 33 63</a></div>
-  <p class="rating"><b>4.0</b> <span data-uz>Google’dagi baho</span><span data-ru>оценка в Google</span> · 23 <span data-uz>sharh</span><span data-ru>отзывов</span></p>
- </div>
- <figure class="frame hero-frame"><span><span data-uz>Bu yerda sizning eng yaxshi rasmingiz turadi</span><span data-ru>Здесь будет ваше лучшее фото</span></span></figure>
+<body data-tg="https://t.me/+998940003363" data-name="Pretty Skin">
+<header class="w"><span class="logo">Pretty Skin<span>.</span></span><a href="tel:+998940003363">+998 94 000 33 63</a></header>
+<main class="w">
+<section class="intro"><h1>Сначала кожа.<br><span>Потом баночки.</span></h1><p>Четыре вопроса — и вы знаете свой тип кожи и порядок ухода. С этим результатом консультант Pretty Skin подберёт оригинальную корейскую косметику.</p></section>
+<section class="lab">
+ <div class="quiz" id="quiz"><div class="meta"><span id="qn">Вопрос 1 / 4</span><span>~1 минута</span></div><div class="bar"><i id="bar"></i></div><h2 id="q"></h2><div class="ans" id="ans"></div></div>
+ <aside class="report empty" id="rep" aria-live="polite"><h3><span>Результат</span><span>PS-01</span></h3><p>Ответьте на вопросы слева — здесь появится ваша карта кожи.</p></aside>
 </section>
-<section class="w block"><h2><span data-uz>Kundalik parvarish tartibi</span><span data-ru>Порядок ежедневного ухода</span></h2><ol class="cat cat-steps"><li class="row"><b class="num">1</b><div class="rn"><span data-uz>Tozalash</span><span data-ru>Очищение</span><small><span data-uz>Gidrofil moy va ko&#x27;pik</span><span data-ru>Гидрофильное масло и пенка</span></small></div></li><li class="row"><b class="num">2</b><div class="rn"><span data-uz>Tonik</span><span data-ru>Тоник</span><small><span data-uz>Terining pH muvozanati</span><span data-ru>Баланс pH кожи</span></small></div></li><li class="row"><b class="num">3</b><div class="rn"><span data-uz>Serum</span><span data-ru>Сыворотка</span><small><span data-uz>Asosiy muammoga qarshi</span><span data-ru>Против главной проблемы</span></small></div></li><li class="row"><b class="num">4</b><div class="rn"><span data-uz>Krem</span><span data-ru>Крем</span><small><span data-uz>Namlik va himoya</span><span data-ru>Увлажнение и защита</span></small></div></li><li class="row"><b class="num">5</b><div class="rn"><span data-uz>SPF</span><span data-ru>SPF</span><small><span data-uz>Har kuni, qishda ham</span><span data-ru>Каждый день, и зимой тоже</span></small></div></li><li class="row"><b class="num">6</b><div class="rn"><span data-uz>Niqoblar</span><span data-ru>Маски</span><small><span data-uz>Haftasiga 2–3 marta</span><span data-ru>2–3 раза в неделю</span></small></div></li></ol></section>
-<section class="w block split"><form class="order" id="order" onsubmit="return send(event)">
-<h2><span data-uz>Maslahat so&#x27;rang</span><span data-ru>Получите подбор</span></h2>
-<label><span data-uz>Nima qiziqtiradi?</span><span data-ru>Что интересует?</span><select name="item"><option data-uz-v="Tozalash" data-ru-v="Очищение">Tozalash</option><option data-uz-v="Tonik" data-ru-v="Тоник">Tonik</option><option data-uz-v="Serum" data-ru-v="Сыворотка">Serum</option><option data-uz-v="Krem" data-ru-v="Крем">Krem</option><option data-uz-v="SPF" data-ru-v="SPF">SPF</option><option data-uz-v="Niqoblar" data-ru-v="Маски">Niqoblar</option></select></label>
-<fieldset><legend><span data-uz>Teri turi</span><span data-ru>Тип кожи</span></legend><div class="chips"><label class="chip"><input type="radio" name="x" value="Quruq" data-uz-v="Quruq" data-ru-v="Сухая" checked><span><span data-uz>Quruq</span><span data-ru>Сухая</span></span></label><label class="chip"><input type="radio" name="x" value="Yog&#x27;li" data-uz-v="Yog&#x27;li" data-ru-v="Жирная"><span><span data-uz>Yog&#x27;li</span><span data-ru>Жирная</span></span></label><label class="chip"><input type="radio" name="x" value="Aralash" data-uz-v="Aralash" data-ru-v="Комбинированная"><span><span data-uz>Aralash</span><span data-ru>Комбинированная</span></span></label><label class="chip"><input type="radio" name="x" value="Sezgir" data-uz-v="Sezgir" data-ru-v="Чувствительная"><span><span data-uz>Sezgir</span><span data-ru>Чувствительная</span></span></label><label class="chip"><input type="radio" name="x" value="Bilmayman" data-uz-v="Bilmayman" data-ru-v="Не знаю"><span><span data-uz>Bilmayman</span><span data-ru>Не знаю</span></span></label></div></fieldset>
-<label><span data-uz>Muammo: toshma, dog&#x27;, quruqlik…</span><span data-ru>Проблема: высыпания, пятна, сухость…</span><textarea name="note" rows="3"></textarea></label>
-<button class="btn" type="submit"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Telegram&#x27;da maslahat olish</span><span data-ru>Получить совет в Telegram</span></button>
-<p class="hint" id="hint" role="status"><span data-uz>Matn nusxalanadi — Telegram ochilgach, chatga joylang.</span><span data-ru>Текст скопируется — вставьте его в чат Telegram.</span></p>
-</form>
- <aside class="contact"><h2><span data-uz>Manzil va aloqa</span><span data-ru>Адрес и контакты</span></h2>
- <ul class="info"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Bobur ko&#x27;chasi 8, Toshkent</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><a href="tel:+998940003363">+998 94 000 33 63</a></li>
- <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><span data-uz>Ish vaqtingizni shu yerga qo&#x27;yamiz</span><span data-ru>Здесь будет ваш график</span></span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><a href="https://t.me/+998940003363" target="_blank" rel="noopener">Telegram</a></li></ul>
- <iframe loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=Pretty%20Skin%2C%20Babur%20Street%208%2C%20Tashkent&z=16&output=embed"></iframe></aside>
-</section>
+<section class="shop"><h2>Магазин на Бобура</h2><div><dl><dt>Адрес</dt><dd>Bobur ko'chasi 8, Ташкент</dd><dt>Телефон</dt><dd><a href="tel:+998940003363">+998 94 000 33 63</a></dd><dt>Часы</dt><dd>Впишем ваш график</dd><dt>Google</dt><dd>4.0 · 23 отзыва</dd></dl>
+<iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Карта" src="https://maps.google.com/maps?q=Pretty%20Skin%2C%20Babur%20Street%208%2C%20Tashkent&z=16&output=embed"></iframe></div></section>
 </main>
-<a class="fab" href="https://t.me/+998940003363" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg></a>
-<footer class="w"><p><span data-uz>Bu demo. Rasmlar, narxlar va ish vaqti sizniki bilan almashtiriladi.</span><span data-ru>Это демо. Фото, цены и график заменим на ваши.</span></p>
-<p>Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> <span data-uz>tomonidan tayyorlandi</span><span data-ru>подготовил</span></p></footer>
+<p class="sq-demo">Демо — подготовил <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a>. Каталог и фото товаров добавим.</p>
+<script src="../_base/base.js"></script>
 <script>
-const TG="https://t.me/+998940003363",NAME="Pretty Skin";
-function setLang(l){const ru=l?l==='ru':!document.body.classList.contains('ru');document.body.classList.toggle('ru',ru);document.documentElement.lang=ru?'ru':'uz';
- document.querySelectorAll('option[data-uz-v]').forEach(o=>o.textContent=ru?o.dataset.ruV:o.dataset.uzV);try{localStorage.setItem('lang',ru?'ru':'uz')}catch(e){}}
-try{const s=localStorage.getItem('lang');if(s)setLang(s);else if(document.body.classList.contains('ru'))setLang('ru')}catch(e){}
-async function send(ev){ev.preventDefault();const f=ev.target,ru=document.body.classList.contains('ru');
- const v=n=>{const el=f.querySelector('[name='+n+']:checked')||f.querySelector('select[name='+n+'],input[type=text][name='+n+']');if(!el)return'';if(el.tagName==='SELECT'){return el.options[el.selectedIndex].textContent}return el.value};
- const lines=[(ru?'Здравствуйте! Заказ с сайта ':'Assalomu alaykum! Saytdan buyurtma: ')+NAME,'— '+v('item')];const x=v('x');if(x)lines.push('— '+x);const n=f.note.value.trim();if(n)lines.push('— '+n);
- const text=lines.join('\n');const h=document.getElementById('hint');
- try{await navigator.clipboard.writeText(text);h.classList.add('ok');h.textContent=ru?'Текст скопирован. Вставьте его в чат.':'Matn nusxalandi. Chatga joylang.'}catch(e){h.textContent=text}
- window.open(TG,'_blank','noopener');return false}
+const Q=[["Через час после умывания ваша кожа…",[["Стягивает, хочется крема",{d:2}],["Блестит почти везде",{o:2}],["Блестит только лоб и нос",{c:2}],["Краснеет или щиплет",{s:2}]]],
+["Поры на лице…",[["Почти не видны",{d:1}],["Заметны по всему лицу",{o:2}],["Заметны в Т-зоне",{c:2}],["Не обращала внимания",{}]]],
+["Новое средство обычно…",[["Подходит без проблем",{}],["Вызывает высыпания",{o:1}],["Вызывает покраснение или зуд",{s:2}],["Сушит",{d:1}]]],
+["Что беспокоит больше всего?",[["Сухость и шелушение",{d:2,f:"сухость"}],["Высыпания и чёрные точки",{o:1,f:"высыпания"}],["Пигментация и тусклость",{f:"пигментация"}],["Первые морщины",{d:1,f:"возрастные изменения"}]]]];
+const TYPES={d:["Сухая",["Мягкое очищение кремовой пенкой","Увлажняющий тонер в 2–3 слоя","Сыворотка с гиалуроновой кислотой","Плотный крем с керамидами","SPF каждое утро"]],
+o:["Жирная",["Гидрофильное масло + пенка вечером","Тонер с BHA 2–3 раза в неделю","Лёгкая сыворотка с ниацинамидом","Гель-крем","Лёгкий SPF-флюид"]],
+c:["Комбинированная",["Деликатная пенка","Балансирующий тонер","Ниацинамид на Т-зону","Лёгкий крем, на щёки — плотнее","SPF каждое утро"]],
+s:["Чувствительная",["Очищение без сульфатов","Успокаивающий тонер с центеллой","Сыворотка с пантенолом","Крем-барьер без отдушек","Минеральный SPF"]]};
+let i=0;const sc={d:0,o:0,c:0,s:0};let focus='';
+function show(){const [q,a]=Q[i];SQ.$('#qn').textContent=`Вопрос ${i+1} / ${Q.length}`;SQ.$('#bar').style.transform='scaleX('+(i/Q.length)+')';SQ.$('#q').textContent=q;
+ SQ.$('#ans').innerHTML=a.map((x,k)=>`<button data-k="${k}"><b>${'ABCD'[k]}</b>${x[0]}</button>`).join('');
+ SQ.$$('#ans button').forEach(b=>b.onclick=()=>{const w=a[+b.dataset.k][1];for(const k in w)k==='f'?focus=w.f:sc[k]+=w[k];i++;i<Q.length?show():result()})}
+function result(){SQ.$('#bar').style.transform='scaleX(1)';const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a])[0],[name,steps]=TYPES[top],max=Math.max(...Object.values(sc),1);
+ const pct=k=>Math.round(sc[k]/max*100);const m=(l,k)=>`<div class="m"><span>${l}</span><span class="t"><i style="width:${pct(k)}%"></i></span><span>${pct(k)}</span></div>`;
+ const r=SQ.$('#rep');r.classList.remove('empty');
+ r.innerHTML=`<h3><span>Карта кожи</span><span>${new Date().toLocaleDateString('ru-RU')}</span></h3><div>Тип кожи:</div><div class="type">${name}</div>${m('Сухость','d')}${m('Жирность','o')}${m('Т-зона','c')}${m('Чувствит.','s')}
+ <div style="margin-top:12px">Главная забота: ${focus||'—'}</div><ol>${steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+ <button class="go" id="go">Отправить результат консультанту</button><br><button class="again" id="again">пройти заново</button><p class="note">Тест ориентировочный и не заменяет консультацию дерматолога.</p>`;
+ SQ.$('#quiz').innerHTML=`<div class="meta"><span>Готово</span><span>4 / 4</span></div><div class="bar"><i style="width:100%"></i></div><h2>Ваш тип — ${name.toLowerCase()}. Отправьте результат, и консультант предложит средства из наличия.</h2>`;
+ SQ.$('#go').onclick=()=>SQ.send(['Тип кожи по тесту: '+name,'Главная забота: '+(focus||'—'),'Хочу подбор ухода']);
+ SQ.$('#again').onclick=()=>location.reload();
+ if(innerWidth<880)r.scrollIntoView({behavior:'smooth'})}
+show();
 </script>
 </body></html>

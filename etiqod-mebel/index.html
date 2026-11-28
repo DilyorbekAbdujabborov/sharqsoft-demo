@@ -1,147 +1,108 @@
 <!doctype html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ETIQOD Mebel — Toshkent</title>
-<meta name="description" content="ETIQOD Mebel, Toshkent. Uyingiz o&#x27;lchamiga mos mebel — tanlash, yetkazish, yig&#x27;ish. +998 71 150 15 25">
-<meta name="theme-color" content="#dfe2e1">
+<title>ETIQOD Mebel — xonangizni rejalashtiring, Toshkent</title>
+<meta name="description" content="ETIQOD Mebel, Talabalar 29a, Toshkent. Xona o'lchamini kiriting, mebelni joylashtirib ko'ring va rejani Telegram'da yuboring. +998 71 150 15 25">
+<meta name="theme-color" content="#123a66">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Manrope:wght@400;600;700&subset=cyrillic&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_base/base.css">
 <style>
-:root{--bg:#dfe2e1;--paper:#eef0ef;--ink:#1f2221;--mut:#535957;--acc:#8a5a2e;--acc2:#1f2221;--line:#bfc4c2;--disp:'Tenor Sans',system-ui,sans-serif;--body:Manrope,system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 16px/1.6 var(--body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-body.ru [data-uz],body:not(.ru) [data-ru]{display:none}
-::selection{background:var(--acc);color:var(--paper)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-.w{width:min(1040px,100% - 40px);margin-inline:auto}
-.ic{flex:none;vertical-align:-3px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.mark{font:normal 400 21px/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
-.lang{font:600 13px var(--body);background:none;border:0;color:var(--mut);padding:8px 0 8px 12px;cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
-.hero{display:grid;gap:28px;padding:28px 0 56px}
-h1{font-family:var(--disp);font-style:normal;font-weight:400;font-size:clamp(44px,12vw,92px);line-height:.98;letter-spacing:-.025em;text-wrap:balance;margin-bottom:18px}
-h2{font-family:var(--disp);font-style:normal;font-weight:400;font-size:clamp(26px,6vw,38px);line-height:1.1;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
-.lede{font-size:19px;line-height:1.5;max-width:34ch;color:var(--ink);margin-bottom:14px}
-.where{display:flex;gap:8px;align-items:flex-start;color:var(--mut);font-size:15px;margin-bottom:26px}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--paper);font:600 16px/1 var(--body);padding:16px 22px;border:0;border-radius:10px;text-decoration:none;cursor:pointer;box-shadow:0 8px 18px -12px rgba(0,0,0,.5);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px -12px rgba(0,0,0,.55)}
-.btn:active{transform:none}
-.link{display:inline-flex;gap:8px;align-items:center;font-weight:600;text-decoration:underline}
-.rating{margin-top:26px;font-size:14px;color:var(--mut)}.rating b{color:var(--ink);font-size:18px;margin-right:4px}
-.frame{position:relative;background:var(--paper);border:1px solid var(--line);display:flex;align-items:flex-end;padding:16px;min-height:200px}
-.frame span{font-size:12px;letter-spacing:.02em;color:var(--mut);max-width:24ch}
-.hero-frame{aspect-ratio:4/5;min-height:0}
-.block{padding:52px 0;border-top:1px solid var(--line)}
-.cat{list-style:none}
-.row small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
-.cat-menu .row{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-menu .rn{font:normal 400 23px/1.2 var(--disp)}
-.cat-menu .rn small{font:400 14px/1.4 var(--body)}
-.cat-menu .dots{flex:1;border-bottom:1px dotted var(--mut);opacity:.5;transform:translateY(-5px);min-width:16px}
-.cat-menu .rp{font-size:13px;color:var(--mut);white-space:nowrap}
-.cat-steps{display:grid;gap:0;counter-reset:s}
-.cat-steps .row{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
-.cat-steps .num{font:600 40px/1 var(--disp);color:var(--acc);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
-.cat-steps .rn{font-weight:600;font-size:20px}
-.cat-index{display:grid;gap:12px}
-.cat-index .row{display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.cat-index .frame.sm{min-height:0;aspect-ratio:1;padding:8px}
-.cat-index .rn{font:400 20px/1.25 var(--disp)}
-.cat-table{display:grid;border-top:2px solid var(--ink)}
-.cat-table .row{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cat-table .rn{font:700 17px/1.3 var(--disp);letter-spacing:-.01em}
-.split{display:grid;gap:48px}
-.order{display:grid;gap:16px;align-content:start}
-.order h2{margin-bottom:6px}
-label,legend{display:grid;gap:7px;font-size:14px;font-weight:600;color:var(--ink)}
-fieldset{border:0}legend{margin-bottom:8px}
-select,input[type=text],textarea{font:400 16px var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%;appearance:none}
-select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
-select:focus,input:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
-textarea{resize:vertical;min-height:88px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-block;position:relative}
-.chip input{position:absolute;opacity:0}
-.chip>span{display:inline-block;font-weight:500;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);cursor:pointer;transition:background .15s,color .15s}
-.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
-.order .btn{justify-self:start;margin-top:4px}
-.hint{font-size:13px;color:var(--mut)}.hint.ok{color:var(--acc);font-weight:600}
-.info{list-style:none;display:grid;gap:14px;margin-bottom:22px}
-.info li{display:flex;gap:12px;align-items:flex-start}.info .ic{margin-top:3px;color:var(--acc)}
-.info a{font-weight:600}
-iframe{width:100%;height:260px;border:1px solid var(--line);border-radius:10px;filter:grayscale(.35) contrast(1.02);background:var(--paper)}
-.fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--paper);box-shadow:0 10px 24px -10px rgba(0,0,0,.45);z-index:5}
-footer{padding:36px 0 96px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:grid;gap:6px}
-@media(min-width:780px){
- .hero{grid-template-columns:1.25fr .75fr;align-items:end;padding:56px 0 80px}
- .split{grid-template-columns:1fr 1fr;gap:64px}
- .cat-steps{grid-template-columns:1fr 1fr;column-gap:48px}
- .cat-table .row{grid-template-columns:1fr 1.4fr;align-items:baseline}
- .fab{display:none}
-}
-/* --- tur bo'yicha urg'ular --- */
-.t-gul h1{font-weight:500}.t-gul .lede{font-family:var(--disp);font-style:italic;font-size:23px}
-.t-gul .hero-frame{border-radius:200px 200px 0 0}
-.t-tort .hero-frame{border-radius:50%;aspect-ratio:1;align-items:center;justify-content:center;text-align:center;border:1px dashed var(--acc2)}
-.t-tort h1{color:var(--acc)}
-.t-kosmetika h1{letter-spacing:-.035em}.t-kosmetika .hero-frame{aspect-ratio:3/4;border-radius:2px}
-.t-mebel .hero-frame{aspect-ratio:4/3;border-style:solid}
-.t-mebel .hero-frame::before,.t-mebel .hero-frame::after{content:"";position:absolute;background:var(--mut);opacity:.55}
-.t-mebel .hero-frame::before{left:0;right:0;top:-14px;height:1px}
-.t-mebel .hero-frame::after{top:0;bottom:0;left:-14px;width:1px}
-.t-mebel h1{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(38px,10vw,76px)}
-.t-talim h1{font-size:clamp(36px,10vw,72px);letter-spacing:-.03em}
-.t-talim .hero-frame{border:0;background:var(--acc2);color:var(--ink)}
-.t-talim .hero-frame span{color:var(--ink)}
-.t-talim .btn{background:var(--ink)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--bp:#123a66;--bp2:#174677;--ln:rgba(255,255,255,.14);--wh:#eef4fb;--y:#ffd166;--mut:#a9bfd8}
+body{background:var(--bp);color:var(--wh);font:400 16px/1.55 'IBM Plex Sans Condensed',system-ui,sans-serif;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:24px 24px}
+.mono{font-family:'Space Mono',monospace}
+.w{width:min(1120px,100% - 28px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.35)}
+.logo{font:700 20px 'IBM Plex Sans Condensed';letter-spacing:.2em}
+header a{font:400 13px 'Space Mono';text-decoration:none}
+.title{display:grid;grid-template-columns:1fr auto;gap:8px;border:1px solid rgba(255,255,255,.5);margin:26px 0;font:400 12px 'Space Mono'}
+.title>div{padding:10px 12px;border-right:1px solid rgba(255,255,255,.5)}
+.title>div:last-child{border:0}
+.title h1{font:700 clamp(34px,8vw,72px)/.95 'IBM Plex Sans Condensed';letter-spacing:-.01em;text-transform:uppercase;margin:6px 0}
+.title p{font:400 16px/1.5 'IBM Plex Sans Condensed';color:var(--mut);max-width:44ch}
+.plan{display:grid;gap:18px;padding-bottom:56px}
+.board{background:var(--bp2);border:1px solid rgba(255,255,255,.5);position:relative;touch-action:none}
+.board svg{width:100%;height:auto;display:block}
+.board .hint{position:absolute;left:10px;bottom:8px;font:400 12px 'Space Mono';color:var(--mut)}
+.piece{cursor:grab}.piece:active{cursor:grabbing}
+.piece rect{fill:rgba(255,209,102,.18);stroke:var(--y);stroke-width:1.5}
+.piece.bad rect{fill:rgba(255,99,99,.25);stroke:#ff8080}
+.piece text{fill:var(--wh);font:400 12px 'Space Mono';pointer-events:none}
+.side{display:grid;gap:16px;align-content:start}
+.box{border:1px solid rgba(255,255,255,.5);padding:14px}
+.box .k{font:400 12px 'Space Mono';text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin-bottom:10px}
+.dims{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dims label{font:400 12px 'Space Mono';color:var(--mut);display:grid;gap:4px}
+.dims input{background:transparent;border:0;border-bottom:1px solid var(--wh);font:700 26px 'Space Mono';padding:2px 0;width:100%}
+.dims input:focus{outline:none;border-color:var(--y)}
+.add{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.add button{border:1px dashed rgba(255,255,255,.6);padding:10px 8px;text-align:left;font:600 15px 'IBM Plex Sans Condensed';display:grid}
+.add button small{font:400 12px 'Space Mono';color:var(--mut)}
+.add button:hover{border-style:solid;border-color:var(--y)}
+.stat{display:grid;grid-template-columns:1fr auto;font:400 13px 'Space Mono';gap:6px}
+.stat b{font-weight:700;color:var(--y)}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools button{font:400 12px 'Space Mono';border:1px solid rgba(255,255,255,.5);padding:8px 10px}
+.go{background:var(--y);color:#10233b;font:700 17px 'IBM Plex Sans Condensed';padding:16px;letter-spacing:.02em;text-transform:uppercase}
+.spec{display:grid;gap:22px;padding:44px 0;border-top:1px solid rgba(255,255,255,.35)}
+.spec h2{font:700 clamp(28px,5vw,44px)/1 'IBM Plex Sans Condensed';text-transform:uppercase}
+.spec table{width:100%;border-collapse:collapse;font-size:16px}
+.spec td{border-bottom:1px solid rgba(255,255,255,.25);padding:10px 0;vertical-align:top}
+.spec td:first-child{font:400 12px 'Space Mono';color:var(--mut);width:120px;padding-top:13px}
+.spec iframe{filter:grayscale(1) invert(.85) sepia(.5) hue-rotate(170deg);border:1px solid rgba(255,255,255,.5)}
+@media(min-width:900px){.plan{grid-template-columns:1.6fr 1fr}.spec{grid-template-columns:1fr 1.3fr}}
 </style></head>
-<body class="t-mebel">
-<header class="top w"><a class="mark" href="#">ETIQOD Mebel</a>
-<button class="lang" type="button" onclick="setLang()" aria-label="Til / Язык"><span data-uz>RU</span><span data-ru>UZ</span></button></header>
-<main>
-<section class="hero w">
- <div class="hero-txt">
-  <h1>ETIQOD Mebel</h1>
-  <p class="lede"><span data-uz>Uyingiz o&#x27;lchamiga mos mebel — tanlash, yetkazish, yig&#x27;ish</span><span data-ru>Мебель под размеры вашего дома — подбор, доставка, сборка</span></p>
-  <p class="where"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Talabalar ko&#x27;chasi 29a, Toshkent</p>
-  <div class="acts"><a class="btn" href="#order"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Buyurtma berish</span><span data-ru>Оформить заказ</span></a>
-  <a class="link" href="tel:+998711501525"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>+998 71 150 15 25</a></div>
-  <p class="rating"><b>4.8</b> <span data-uz>Google’dagi baho</span><span data-ru>оценка в Google</span> · 18 <span data-uz>sharh</span><span data-ru>отзывов</span></p>
+<body data-tg="https://t.me/+998711501525" data-name="ETIQOD Mebel">
+<header class="w"><span class="logo">ETIQOD</span><a href="tel:+998711501525">+998 71 150 15 25</a></header>
+<main class="w">
+<div class="title"><div><span class="mono">LOYIHA № 001 · SIZNING XONANGIZ</span><h1>Avval o'lchaymiz,<br>keyin sotamiz</h1><p>Xona o'lchamini yozing, mebelni sudrab joylashtiring. Sig'adimi-yo'qmi — darhol ko'rinadi. Rejani bizga yuborsangiz, mos variantlarni tanlab beramiz.</p></div><div class="mono">M 1:50<br><br>Google<br>4.8 ★<br>18 sharh</div></div>
+<section class="plan">
+ <div class="board" id="board"><svg id="svg" viewBox="0 0 600 450"></svg><span class="hint">sudrang · bosib aylantiring</span></div>
+ <div class="side">
+  <div class="box"><h2 class="k">Xona o'lchami, metr</h2><div class="dims"><label>Eni<input id="rw" type="number" step="0.1" min="2" max="12" value="4"></label><label>Bo'yi<input id="rl" type="number" step="0.1" min="2" max="12" value="3.5"></label></div></div>
+  <div class="box"><h2 class="k">Mebel qo'shish</h2><div class="add" id="add">
+   <button data-n="Divan" data-w="2.2" data-l="0.95">Divan<small>220 × 95</small></button>
+   <button data-n="Karavot" data-w="1.6" data-l="2.0">Karavot<small>160 × 200</small></button>
+   <button data-n="Shkaf" data-w="1.8" data-l="0.6">Shkaf-kupe<small>180 × 60</small></button>
+   <button data-n="Stol" data-w="1.4" data-l="0.8">Ovqat stoli<small>140 × 80</small></button>
+   <button data-n="Kreslo" data-w="0.85" data-l="0.85">Kreslo<small>85 × 85</small></button>
+   <button data-n="Tumba" data-w="0.5" data-l="0.4">Tumba<small>50 × 40</small></button></div></div>
+  <div class="box stat" aria-live="polite"><span>Xona maydoni</span><b id="sa">—</b><span>Mebel egallaydi</span><b id="sf">—</b><span>Bo'sh joy</span><b id="se">—</b></div>
+  <div class="tools"><button id="rot">↻ tanlanganni aylantirish</button><button id="del">× o'chirish</button></div>
+  <button class="go" id="go">Rejani Telegram'da yuborish</button>
  </div>
- <figure class="frame hero-frame"><span><span data-uz>Bu yerda sizning eng yaxshi rasmingiz turadi</span><span data-ru>Здесь будет ваше лучшее фото</span></span></figure>
 </section>
-<section class="w block"><h2><span data-uz>Katalog</span><span data-ru>Каталог</span></h2><ol class="cat cat-index"><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Yumshoq mebel</span><span data-ru>Мягкая мебель</span><small><span data-uz>Divan, kreslo, burchak</span><span data-ru>Диваны, кресла, угловые</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Yotoqxona</span><span data-ru>Спальня</span><small><span data-uz>Karavot, shkaf, tumba</span><span data-ru>Кровать, шкаф, тумбы</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Oshxona</span><span data-ru>Кухня</span><small><span data-uz>O&#x27;lcham bo&#x27;yicha</span><span data-ru>По размерам</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Shkaf-kupe</span><span data-ru>Шкаф-купе</span><small><span data-uz>Koridor va xona uchun</span><span data-ru>Для прихожей и комнаты</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Stol va stullar</span><span data-ru>Столы и стулья</span><small><span data-uz>Oshxona va mehmonxona</span><span data-ru>Кухня и гостиная</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="row"><div class="frame sm"><span><span data-uz>foto</span><span data-ru>фото</span></span></div><div class="rn"><span data-uz>Ofis mebeli</span><span data-ru>Офисная мебель</span><small><span data-uz>Stol, javon, kreslo</span><span data-ru>Столы, стеллажи, кресла</span></small></div><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li></ol></section>
-<section class="w block split"><form class="order" id="order" onsubmit="return send(event)">
-<h2><span data-uz>O&#x27;lchamingizni yuboring</span><span data-ru>Пришлите размеры</span></h2>
-<label><span data-uz>Mebel turi</span><span data-ru>Тип мебели</span><select name="item"><option data-uz-v="Yumshoq mebel" data-ru-v="Мягкая мебель">Yumshoq mebel</option><option data-uz-v="Yotoqxona" data-ru-v="Спальня">Yotoqxona</option><option data-uz-v="Oshxona" data-ru-v="Кухня">Oshxona</option><option data-uz-v="Shkaf-kupe" data-ru-v="Шкаф-купе">Shkaf-kupe</option><option data-uz-v="Stol va stullar" data-ru-v="Столы и стулья">Stol va stullar</option><option data-uz-v="Ofis mebeli" data-ru-v="Офисная мебель">Ofis mebeli</option></select></label>
-<label><span data-uz>Xona o&#x27;lchami (taxminan)</span><span data-ru>Размер помещения (примерно)</span><input name="x" type="text" placeholder="3 × 4 m"></label>
-<label><span data-uz>Rang, material, tuman, savollar</span><span data-ru>Цвет, материал, район, вопросы</span><textarea name="note" rows="3"></textarea></label>
-<button class="btn" type="submit"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><span data-uz>Telegram&#x27;da hisob-kitob so&#x27;rash</span><span data-ru>Запросить расчёт в Telegram</span></button>
-<p class="hint" id="hint" role="status"><span data-uz>Matn nusxalanadi — Telegram ochilgach, chatga joylang.</span><span data-ru>Текст скопируется — вставьте его в чат Telegram.</span></p>
-</form>
- <aside class="contact"><h2><span data-uz>Manzil va aloqa</span><span data-ru>Адрес и контакты</span></h2>
- <ul class="info"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Talabalar ko&#x27;chasi 29a, Toshkent</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><a href="tel:+998711501525">+998 71 150 15 25</a></li>
- <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><span data-uz>Ish vaqtingizni shu yerga qo&#x27;yamiz</span><span data-ru>Здесь будет ваш график</span></span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg><a href="https://t.me/+998711501525" target="_blank" rel="noopener">Telegram</a></li></ul>
- <iframe loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=ETIQOD%20Mebel%2C%20Talabalar%2029a%2C%20Tashkent&z=16&output=embed"></iframe></aside>
-</section>
+<section class="spec"><h2>Showroom</h2><div><table><tr><td>MANZIL</td><td>Talabalar ko'chasi 29a, Toshkent</td></tr><tr><td>TELEFON</td><td><a href="tel:+998711501525">+998 71 150 15 25</a></td></tr><tr><td>ISH VAQTI</td><td>Sizning jadvalingiz qo'yiladi</td></tr><tr><td>KATALOG</td><td>Mebel rasmlaringiz shu yerga joylanadi</td></tr></table>
+<iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=ETIQOD%20Mebel%2C%20Talabalar%2029a%2C%20Tashkent&z=16&output=embed"></iframe></div></section>
 </main>
-<a class="fab" href="https://t.me/+998711501525" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg></a>
-<footer class="w"><p><span data-uz>Bu demo. Rasmlar, narxlar va ish vaqti sizniki bilan almashtiriladi.</span><span data-ru>Это демо. Фото, цены и график заменим на ваши.</span></p>
-<p>Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> <span data-uz>tomonidan tayyorlandi</span><span data-ru>подготовил</span></p></footer>
+<p class="sq-demo">Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> tomonidan tayyorlandi. O'lchamlar namuna, sizning modellaringiz qo'yiladi.</p>
+<script src="../_base/base.js"></script>
 <script>
-const TG="https://t.me/+998711501525",NAME="ETIQOD Mebel";
-function setLang(l){const ru=l?l==='ru':!document.body.classList.contains('ru');document.body.classList.toggle('ru',ru);document.documentElement.lang=ru?'ru':'uz';
- document.querySelectorAll('option[data-uz-v]').forEach(o=>o.textContent=ru?o.dataset.ruV:o.dataset.uzV);try{localStorage.setItem('lang',ru?'ru':'uz')}catch(e){}}
-try{const s=localStorage.getItem('lang');if(s)setLang(s);else if(document.body.classList.contains('ru'))setLang('ru')}catch(e){}
-async function send(ev){ev.preventDefault();const f=ev.target,ru=document.body.classList.contains('ru');
- const v=n=>{const el=f.querySelector('[name='+n+']:checked')||f.querySelector('select[name='+n+'],input[type=text][name='+n+']');if(!el)return'';if(el.tagName==='SELECT'){return el.options[el.selectedIndex].textContent}return el.value};
- const lines=[(ru?'Здравствуйте! Заказ с сайта ':'Assalomu alaykum! Saytdan buyurtma: ')+NAME,'— '+v('item')];const x=v('x');if(x)lines.push('— '+x);const n=f.note.value.trim();if(n)lines.push('— '+n);
- const text=lines.join('\n');const h=document.getElementById('hint');
- try{await navigator.clipboard.writeText(text);h.classList.add('ok');h.textContent=ru?'Текст скопирован. Вставьте его в чат.':'Matn nusxalandi. Chatga joylang.'}catch(e){h.textContent=text}
- window.open(TG,'_blank','noopener');return false}
+const svg=SQ.$('#svg');let items=[{n:'Divan',w:2.2,l:.95,x:.2,y:.2,r:0},{n:'Kreslo',w:.85,l:.85,x:2.8,y:.3,r:0}],sel=0,S=1,OX=40,OY=40;
+const NS='http://www.w3.org/2000/svg';
+function dim(){return[Math.min(12,Math.max(2,+SQ.$('#rw').value||4)),Math.min(12,Math.max(2,+SQ.$('#rl').value||3.5))]}
+function render(){const[W,L]=dim();S=Math.min(520/W,370/L);const pw=W*S,pl=L*S;svg.setAttribute('viewBox',`0 0 ${pw+80} ${pl+80}`);
+ let h=`<rect x="${OX}" y="${OY}" width="${pw}" height="${pl}" fill="none" stroke="#eef4fb" stroke-width="4"/>`;
+ for(let i=1;i<W;i++)h+=`<line x1="${OX+i*S}" y1="${OY}" x2="${OX+i*S}" y2="${OY+pl}" stroke="rgba(255,255,255,.08)"/>`;
+ for(let i=1;i<L;i++)h+=`<line x1="${OX}" y1="${OY+i*S}" x2="${OX+pw}" y2="${OY+i*S}" stroke="rgba(255,255,255,.08)"/>`;
+ h+=`<g font-family="Space Mono" font-size="12" fill="#a9bfd8"><line x1="${OX}" y1="22" x2="${OX+pw}" y2="22" stroke="#a9bfd8"/><line x1="${OX}" y1="16" x2="${OX}" y2="28" stroke="#a9bfd8"/><line x1="${OX+pw}" y1="16" x2="${OX+pw}" y2="28" stroke="#a9bfd8"/><text x="${OX+pw/2}" y="16" text-anchor="middle">${W} m</text>
+ <line x1="22" y1="${OY}" x2="22" y2="${OY+pl}" stroke="#a9bfd8"/><text x="14" y="${OY+pl/2}" text-anchor="middle" transform="rotate(-90 14 ${OY+pl/2})">${L} m</text></g>`;
+ h+=`<path d="M${OX+pw-70} ${OY+pl} a50 50 0 0 0 -50 -50" fill="none" stroke="#a9bfd8" stroke-dasharray="4 4"/><line x1="${OX+pw-70}" y1="${OY+pl}" x2="${OX+pw-120}" y2="${OY+pl}" stroke="${'#123a66'}" stroke-width="5"/>`;
+ svg.innerHTML=h;
+ items.forEach((it,i)=>{const w=(it.r?it.l:it.w),l=(it.r?it.w:it.l);const bad=it.x<0||it.y<0||it.x+w>W+1e-6||it.y+l>L+1e-6||items.some((o,j)=>j!==i&&ov(it,o));
+  const g=document.createElementNS(NS,'g');g.setAttribute('class','piece'+(bad?' bad':''));g.dataset.i=i;
+  g.innerHTML=`<rect x="${OX+it.x*S}" y="${OY+it.y*S}" width="${w*S}" height="${l*S}" ${i===sel?'stroke-dasharray="6 3" stroke-width="2.5"':''}/><text x="${OX+(it.x+w/2)*S}" y="${OY+(it.y+l/2)*S+4}" text-anchor="middle">${it.n}</text>`;svg.append(g)});
+ const area=W*L,used=items.reduce((s,it)=>s+it.w*it.l,0);SQ.$('#sa').textContent=area.toFixed(1)+' m²';SQ.$('#sf').textContent=used.toFixed(1)+' m²';SQ.$('#se').textContent=Math.max(0,100-used/area*100).toFixed(0)+'%'}
+function box(it){const w=it.r?it.l:it.w,l=it.r?it.w:it.l;return[it.x,it.y,it.x+w,it.y+l]}
+function ov(a,b){const[a1,a2,a3,a4]=box(a),[b1,b2,b3,b4]=box(b);return a1<b3-1e-6&&a3>b1+1e-6&&a2<b4-1e-6&&a4>b2+1e-6}
+function pt(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())}
+let drag=null;
+svg.addEventListener('pointerdown',e=>{const g=e.target.closest('.piece');if(!g)return;sel=+g.dataset.i;const p=pt(e),it=items[sel];drag={dx:(p.x-OX)/S-it.x,dy:(p.y-OY)/S-it.y,moved:false};svg.setPointerCapture(e.pointerId);render()});
+svg.addEventListener('pointermove',e=>{if(!drag)return;const p=pt(e),it=items[sel];const nx=Math.round(((p.x-OX)/S-drag.dx)*20)/20,ny=Math.round(((p.y-OY)/S-drag.dy)*20)/20;if(nx!==it.x||ny!==it.y){it.x=nx;it.y=ny;drag.moved=true;render()}});
+svg.addEventListener('pointerup',()=>{if(drag&&!drag.moved&&items[sel]){items[sel].r^=1;render()}drag=null});
+SQ.$$('#add button').forEach(b=>b.onclick=()=>{items.push({n:b.dataset.n,w:+b.dataset.w,l:+b.dataset.l,x:.1,y:.1,r:0});sel=items.length-1;render()});
+SQ.$('#rot').onclick=()=>{if(items[sel]){items[sel].r^=1;render()}};
+SQ.$('#del').onclick=()=>{if(items[sel]){items.splice(sel,1);sel=items.length-1;render()}};
+SQ.$('#rw').oninput=SQ.$('#rl').oninput=render;render();
+SQ.$('#go').onclick=()=>{const[W,L]=dim();SQ.send(['Xona: '+W+' × '+L+' m','Kerakli mebel: '+(items.map(i=>i.n+' ('+Math.round(i.w*100)+'×'+Math.round(i.l*100)+')').join(', ')||'—'),'Mos variantlarni tanlab bering']) };
 </script>
 </body></html>
