@@ -18,9 +18,11 @@ h1 em{font-style:normal;color:var(--pk)}
 .lede{font-size:19px;color:var(--mut);max-width:38ch}
 .build{display:grid;gap:26px;padding:34px 0 56px}
 .box{background:#1c0d07;border-radius:26px;padding:18px;align-self:start}
-.ph{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--ch2)}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.ph img.on{opacity:1;transform:none}
+.ph{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:#3a2219 url(../_img/choco-empty.webp) center/cover}
+.ph .grid{position:absolute;left:22%;top:21.5%;width:56.5%;height:56%;display:grid;padding:1% 1.5% 5.5%}
+.ph .grid span{display:grid;place-items:center;min-width:0;min-height:0}
+.ph .grid img{max-width:90%;max-height:88%;object-fit:contain;filter:drop-shadow(2px 5px 4px rgba(0,0,0,.55));transform:rotate(var(--r));animation:drop .45s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-30%) scale(1.25) rotate(var(--r))}}
 .ph .cnt{position:absolute;left:12px;top:12px;background:rgba(28,13,7,.78);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font:700 14px Onest}
 .ai{font-size:12px;color:var(--mut);margin-top:6px}
 .sets{padding:10px 0 50px}.sets h2{font:400 clamp(32px,6.5vw,54px)/1 Gloock;margin-bottom:18px}
@@ -60,7 +62,7 @@ input:focus,select:focus{outline:none;border-color:var(--gd)}
 <h1>Qutini <em>o'zingiz</em> yig'ing</h1>
 <p class="lede">O'lchamni, mevalarni va shokoladni tanlang, tabrik so'zini yozing. Buyurtma to'g'ridan-to'g'ri adminga Telegram'da boradi. Yetkazib berish shu kunning o'zida.</p>
 <section class="build">
- <div class="box" aria-live="polite"><div class="ph" id="ph"><img src="../_img/choco-mini.webp" data-n="9" alt="9 dona qulupnay oq va pushti shokoladda, krem qutida"><img class="on" src="../_img/choco-hero.webp" data-n="16" alt="16 dona shokoladli qulupnay kraft qutida"><img src="../_img/choco-mix.webp" data-n="25" alt="Shokoladli mevalar assortisi katta qutida" loading="lazy"><span class="cnt" id="cnt">16 dona</span></div><p class="ai">AI namuna rasm — sizning haqiqiy mahsulot fotolaringiz qo'yiladi</p>
+ <div class="box" aria-live="polite"><div class="ph" id="ph"><div class="grid" id="grid"></div><span class="cnt" id="cnt">16 dona</span></div><p class="ai">Tanlovingiz qutida shu zahoti ko'rinadi. AI namuna rasmlar — sizning haqiqiy fotolaringiz qo'yiladi</p>
   <p class="sum" id="sum"></p><div class="card" id="card"></div></div>
  <div class="q">
   <div><h2>1. Quti o'lchami</h2><div class="seg" data-k="n">
@@ -93,7 +95,9 @@ SQ.$$('#fr button').forEach(b=>b.onclick=()=>{const k=b.dataset.f;if(st.f.includ
 SQ.$$('[data-k]').forEach(g=>SQ.$$('button',g).forEach(b=>b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=g.dataset.k==='n'?+b.dataset.v:b.dataset.v;draw()}));
 const d=new Date();SQ.$('#dt').value=d.toISOString().slice(0,10);SQ.$('#dt').min=SQ.$('#dt').value;
 SQ.$('#msg').oninput=e=>SQ.$('#card').textContent=e.target.value;
-function draw(){const n=st.n;SQ.$$('#ph img').forEach(i=>i.classList.toggle('on',+i.dataset.n===n));SQ.$('#cnt').textContent=n+' dona';
+function draw(){const n=st.n,k=Math.sqrt(n),g=SQ.$('#grid'),cs=['sut','qora','oq'];g.style.gridTemplateColumns=g.style.gridTemplateRows=`repeat(${k},1fr)`;
+ g.innerHTML=Array.from({length:n},(_,i)=>{const rc=i%k+Math.floor(i/k),f=st.f[rc%st.f.length],c=st.c==='aral'?cs[(i%k+2*Math.floor(i/k))%3]:st.c,r=((i*37)%15)-7;return `<span><img src="../_img/choco/${f}-${c}.webp" alt="" style="--r:${r}deg;animation-delay:${i*22}ms"></span>`}).join('');
+ SQ.$('#cnt').textContent=n+' dona';
  SQ.$('#sum').innerHTML=`<b>${n} dona</b> · ${st.f.map(k=>F.find(x=>x[0]===k)[1].toLowerCase()).join(', ')} · ${({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c]} shokolad`}
 draw();
 SQ.$('#go').onclick=()=>SQ.send(['Quti: '+st.n+' dona','Mevalar: '+st.f.map(k=>F.find(x=>x[0]===k)[1]).join(', '),'Shokolad: '+({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c],SQ.$('#msg').value&&('Tabrik: '+SQ.$('#msg').value),'Sana: '+SQ.$('#dt').value+', '+SQ.$('#tm').value,SQ.$('#adr').value&&('Manzil: '+SQ.$('#adr').value)]);
