@@ -1,100 +1,150 @@
 <!doctype html>
-<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Flowers.uz — gullar yetkazish, Toshkent</title>
-<meta name="description" content="Flowers.uz — Toshkentda gul buyurtma va yetkazish. Bayramga necha kun qoldi, vaqtni tanlang, buyurtma Telegram'da. +998 93 509 97 98">
-<meta name="theme-color" content="#f4f1ea">
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flowers.uz — цветы и доставка, Ташкент</title>
+<meta name="description" content="Flowers.uz — витрина букетов с ценами, доставка по Ташкенту, заказы со всего мира. Садыка Азимова 44. +998 93 509 97 98">
+<meta name="theme-color" content="#143a30">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../_base/base.css">
 <style>
-:root{--g:#1d6b3a;--g2:#d6ecd0;--ink:#111;--paper:#fff;--red:#e8452c}
-body{background:var(--g2);color:var(--ink);font:500 16px/1.55 'Bricolage Grotesque',system-ui,sans-serif}
-.mono{font-family:'JetBrains Mono',monospace}
+:root{--g:#143a30;--g2:#1d4a3e;--gold:#c9a24a;--gold2:#e6cf8f;--cream:#f6f1e6;--ink:#17201c;--mut:#5d6a62}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.55 Manrope,system-ui,sans-serif}
 .w{width:min(1120px,100% - 32px);margin-inline:auto}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-header .ch{font:600 13px 'JetBrains Mono',monospace;background:var(--ink);color:var(--g2);padding:9px 12px;border-radius:6px;text-decoration:none}
-.word{font:800 clamp(64px,20vw,230px)/.82 'Bricolage Grotesque',sans-serif;letter-spacing:-.06em;color:var(--g);padding:10px 0 6px}
-.word span{color:var(--red)}
-.sub{font-size:clamp(18px,3.4vw,24px);max-width:30ch;margin:14px 0 36px}
-.grid{display:grid;gap:22px;padding-bottom:56px}
-.panel{background:var(--paper);border-radius:14px;padding:22px}
-.panel h2{font:800 26px/1.05 'Bricolage Grotesque';letter-spacing:-.02em;margin-bottom:14px}
-.occ{list-style:none;display:grid}
-.occ li{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px 0;border-top:1px dashed #cfd8cb}
-.occ li:first-child{border-top:0}
-.occ .d{font:600 13px 'JetBrains Mono',monospace;color:#555}
-.occ .n{font:800 28px/1 'Bricolage Grotesque';color:var(--g);font-variant-numeric:tabular-nums;text-align:right}
-.occ .n small{display:block;font:400 11px 'JetBrains Mono';color:#666}
-.occ button{grid-column:1/-1;justify-self:start;font:600 13px 'JetBrains Mono';color:var(--g);text-decoration:underline;text-underline-offset:.25em;padding:2px 0}
-.occ li.soon .n{color:var(--red)}
-.pick{display:grid;gap:16px}
-.pick>div>span{font:600 12px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.08em;color:#555;display:block;margin-bottom:8px}
+.top{background:var(--g);color:var(--cream)}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.mono{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font:700 24px 'Cormorant Garamond';color:var(--gold);flex:none}
+.brand b{font:400 28px/1 'Marck Script';color:var(--gold2);font-weight:400}
+header a.ph{color:var(--gold2);font-weight:500;text-decoration:none;font-size:14px;white-space:nowrap}
+.hero{padding:34px 0 40px}
+.hero .eye{font:500 12px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font:500 clamp(42px,10vw,92px)/.95 'Cormorant Garamond';letter-spacing:-.01em;margin:12px 0 16px}
+.hero h1 i{color:var(--gold2)}
+.hero p{max-width:38ch;color:#cfd8d2;font-size:17px}
+.today{margin-top:24px;display:flex;gap:14px;align-items:center;border:1px solid rgba(201,162,74,.45);border-radius:14px;padding:14px 16px}
+.today .n{font:700 40px/1 'Cormorant Garamond';color:var(--gold2);min-width:2ch;text-align:center}
+.today small{display:block;color:#aebdb4;font-size:13px}
+.occ{display:flex;gap:8px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:none}
+.occ button{flex:none;border:1px solid rgba(246,241,230,.25);border-radius:999px;padding:8px 14px;color:var(--cream);font:500 14px Manrope}
+.occ button b{color:var(--gold2);font-weight:700}
+.occ button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--g)}.occ button[aria-pressed=true] b{color:var(--g)}
+h2.s{font:500 clamp(32px,6vw,52px)/1 'Cormorant Garamond';margin:44px 0 6px}
+.lead{color:var(--mut);margin-bottom:18px;max-width:52ch}
+.flt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.flt button{border:1px solid var(--g);border-radius:999px;padding:8px 14px;font:500 14px Manrope;color:var(--g)}
+.flt button[aria-pressed=true]{background:var(--g);color:var(--cream)}
+.vit{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{position:relative;text-align:left;border-radius:16px;overflow:hidden;background:var(--g);aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;outline:3px solid transparent;outline-offset:-3px;transition:outline-color .2s,transform .2s}
+.card svg{position:absolute;inset:0;width:100%;height:100%}
+.card .tag{position:relative;margin:10px;align-self:flex-start;background:var(--cream);color:var(--g);border-radius:8px;padding:6px 10px;font:700 14px Manrope;font-variant-numeric:tabular-nums}
+.card .ph{position:absolute;top:10px;left:10px;font:500 11px Manrope;color:rgba(246,241,230,.7)}
+.card[aria-pressed=true]{outline-color:var(--gold);transform:translateY(-2px)}
+.card[aria-pressed=true]::after{content:"✓ выбран";position:absolute;top:10px;right:10px;background:var(--gold);color:var(--g);font:700 12px Manrope;border-radius:999px;padding:4px 9px}
+.empty{grid-column:1/-1;color:var(--mut);padding:20px 0}
+.order{display:grid;gap:22px;margin:44px 0 0}
+.form{display:grid;gap:18px}
+.form .k{font:700 12px Manrope;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:8px;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{border:1.5px solid var(--ink);border-radius:8px;padding:8px 12px;font-weight:500}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-textarea{width:100%;border:1.5px solid var(--ink);border-radius:8px;padding:10px 12px;min-height:72px;resize:vertical;background:#fff}
-.receipt{background:#fff;font:400 14px/1.6 'JetBrains Mono',monospace;padding:26px 22px 30px;position:relative;filter:drop-shadow(0 18px 24px rgba(20,60,30,.18))}
-.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(-45deg,transparent 8px,#fff 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,#fff 0) 0 0/16px 12px}
-.receipt h3{font:600 15px 'JetBrains Mono';text-align:center;letter-spacing:.2em}
-.receipt .c{text-align:center;color:#666;font-size:12px;margin-bottom:16px}
-.receipt .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted #bbb;padding:7px 0}
-.receipt .row b{font-weight:600;text-align:right}
-.receipt .tot{display:flex;justify-content:space-between;padding:14px 0 18px;font-weight:600}
-.receipt button{width:100%;background:var(--g);color:#fff;font:600 15px 'JetBrains Mono';padding:15px;border-radius:6px;transition:background .2s}
-.receipt button:hover{background:#155530}
-.info{display:grid;gap:22px;padding:48px 0;border-top:2px solid var(--ink)}
-.info h2{font:800 clamp(34px,7vw,60px)/.95 'Bricolage Grotesque';letter-spacing:-.04em;color:var(--g)}
-.info ul{list-style:none;display:grid;gap:8px;font-size:18px}
-.info a{text-underline-offset:.2em}
-.info iframe{border-radius:14px;border:2px solid var(--ink)}
-@media(min-width:900px){.grid{grid-template-columns:1fr 1.1fr .9fr;align-items:start}.info{grid-template-columns:1fr 1fr}}
+.chips button{border:1px solid #c9cfc6;background:#fff;border-radius:10px;padding:9px 13px;font:500 14px Manrope}
+.chips button[aria-pressed=true]{border-color:var(--g);background:var(--g);color:var(--cream)}
+.form textarea,.form input[type=text]{width:100%;border:1px solid #c9cfc6;border-radius:10px;padding:11px 12px;background:#fff;font:inherit}
+.form textarea{min-height:70px;resize:vertical}
+.check{background:var(--g);color:var(--cream);border-radius:20px;padding:24px 22px;align-self:start}
+.check h3{font:400 30px/1 'Marck Script';color:var(--gold2);font-weight:400}
+.check .c{font-size:12px;color:#aebdb4;margin:4px 0 14px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(246,241,230,.14);padding:8px 0;font-size:14px}
+.row b{font-weight:700;text-align:right}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 6px}
+.tot b{font:700 30px 'Cormorant Garamond';color:var(--gold2);font-variant-numeric:tabular-nums}
+.tot+small{display:block;color:#aebdb4;font-size:12px;margin-bottom:12px}
+.check .sq-opts{margin:6px 0 14px}
+.check .sq-opts small{color:#aebdb4}
+.go{width:100%;background:var(--gold);color:var(--g);font:700 16px Manrope;padding:15px;border-radius:12px}
+.go:hover{background:var(--gold2)}
+.pay{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pay span{border:1px solid rgba(246,241,230,.25);border-radius:6px;padding:3px 8px;font-size:12px;color:#cfd8d2}
+.info{display:grid;gap:22px;padding:48px 0;margin-top:48px;border-top:1px solid #d6d2c4}
+.info h2{font:500 clamp(32px,6vw,52px)/1 'Cormorant Garamond'}
+.info ul{list-style:none;display:grid;gap:8px;font-size:17px}
+.info iframe{border-radius:16px}
+.bb{display:inline-block;margin-top:14px;color:var(--g);font-weight:700}
+@media(min-width:760px){.vit{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.order{grid-template-columns:1.2fr .8fr;gap:40px}.check{position:sticky;top:16px}.info{grid-template-columns:1fr 1.3fr}}
 </style></head>
-<body data-tg="https://t.me/flowersuzvitrina" data-name="Flowers.uz">
-<header class="w"><span class="mono" style="font-weight:600">+998 93 509 97 98</span><a class="ch" href="https://t.me/flowersuzvitrina" target="_blank" rel="noopener">Vitrina kanal →</a></header>
+<body data-tg="https://t.me/flowersuzshop" data-name="Flowers.uz">
+<div class="top"><div class="w">
+<header><a class="brand" href="#"><span class="mono">F</span><b>Flowers.uz</b></a><a class="ph" href="tel:+998935099798">+998 93 509 97 98</a></header>
+<section class="hero">
+ <p class="eye">Цветы и доставка · Ташкент</p>
+ <h1>Пусть цветы <i>говорят</i> за вас</h1>
+ <p>Витрина с ценами — сразу видно, сколько стоит букет. Выберите, укажите дату — заказ придёт флористу в Telegram.</p>
+ <div class="today" aria-live="polite"><span class="n" id="dn"></span><div><b id="dt"></b><small id="dd"></small></div></div>
+ <div class="occ" id="occ" aria-label="Праздники"></div>
+</section>
+</div></div>
 <main class="w">
-<div class="word">flowers<span>.</span>uz</div>
-<p class="sub">Muhim kunni unutmang. Qancha qolganini ko'ring, vaqtni tanlang — gul o'z vaqtida eshik oldida.</p>
-<div class="grid">
- <section class="panel"><h2>Qancha qoldi?</h2><ul class="occ" id="occ"></ul></section>
- <section class="panel pick">
-  <h2>Nima va qachon</h2>
-  <div><span>Gul</span><div class="chips" data-k="gul"><button aria-pressed="true">Atirgul</button><button>Aralash buket</button><button>Qutida</button><button>Savatda</button><button>Florist tanlasin</button></div></div>
-  <div><span>Kun</span><div class="chips" data-k="kun"><button aria-pressed="true">Bugun</button><button>Ertaga</button><button>Bayram kuni</button></div></div>
-  <div><span>Vaqt</span><div class="chips" data-k="vaqt"><button>09–12</button><button aria-pressed="true">12–15</button><button>15–18</button><button>18–21</button></div></div>
-  <div><span>Kimga, manzil, otkritka</span><textarea id="note" placeholder="Masalan: Onamga, Chilonzor 9, “Tug'ilgan kuningiz bilan!”"></textarea></div>
- </section>
- <aside class="receipt" aria-live="polite">
-  <h3>FLOWERS.UZ</h3><p class="c">buyurtma cheki · <span id="now"></span></p>
-  <div class="row"><span>Gul</span><b id="r-gul"></b></div>
-  <div class="row"><span>Sabab</span><b id="r-occ">—</b></div>
-  <div class="row"><span>Kun</span><b id="r-kun"></b></div>
-  <div class="row"><span>Vaqt</span><b id="r-vaqt"></b></div>
-  <div class="tot"><span>NARX</span><span>florist aytadi</span></div>
-<div class="sq-opts"><label><input type="checkbox" value="Yuborishdan oldin buket rasmini Telegram'ga tashlang" checked><span>Yuborishdan oldin buket rasmi<small>Tayyor buketni kuryerga berishdan oldin sizga yuboramiz</small></span></label><label><input type="checkbox" value="Anonim yuborilsin"><span>Anonim yuborish<small>Oluvchiga kimdan ekanini aytmaymiz</small></span></label></div>
-  <button id="go">Telegram'da tasdiqlash</button>
+<h2 class="s">Витрина</h2>
+<p class="lead">Цены — из вашего канала @flowersuzvitrina. Вместо рисунков встанут ваши фото букетов.</p>
+<div class="flt" id="flt"><button aria-pressed="true" data-r="0-9e9">Все</button><button data-r="0-1600000">до 1,6 млн</button><button data-r="1600001-2500000">1,6–2,5 млн</button><button data-r="2500001-9e9">от 2,5 млн</button></div>
+<div class="vit" id="vit"></div>
+
+<section class="order">
+ <div class="form">
+  <h2 class="s" style="margin:0">Когда и кому</h2>
+  <div><span class="k">День</span><div class="chips" data-k="day"><button aria-pressed="true">Сегодня</button><button>Завтра</button><button>К празднику</button></div></div>
+  <div><span class="k">Время доставки</span><div class="chips" data-k="time"><button>09–12</button><button aria-pressed="true">12–15</button><button>15–18</button><button>18–21</button><button>21–00</button></div></div>
+  <div><span class="k">Заказ</span><div class="chips" data-k="from"><button aria-pressed="true">Я в Ташкенте</button><button>Заказываю из-за рубежа</button></div></div>
+  <div><span class="k">Кому и куда</span><input type="text" id="to" placeholder="Мама, Мирзо-Улугбек, ул. ..."></div>
+  <div><span class="k">Текст открытки</span><textarea id="card" placeholder="«Мама, спасибо за всё ♥»"></textarea></div>
+ </div>
+ <aside class="check" aria-live="polite">
+  <h3>Flowers.uz</h3><p class="c">ваш заказ · <span id="now"></span></p>
+  <div class="row"><span>Букет</span><b id="r-b">выберите в витрине</b></div>
+  <div class="row"><span>Повод</span><b id="r-o">—</b></div>
+  <div class="row"><span>Доставка</span><b id="r-d"></b></div>
+  <div class="tot"><span>Итого</span><b id="r-p">—</b></div><small>Стоимость доставки флорист уточнит в Telegram</small>
+  <div class="sq-opts"><label><input type="checkbox" value="Фото букета перед отправкой" checked><span>Фото букета перед отправкой<small>Покажем готовый букет до передачи курьеру</small></span></label><label><input type="checkbox" value="Анонимно"><span>Анонимная доставка<small>Не скажем получателю, от кого цветы</small></span></label></div>
+  <button class="go" id="go">Оформить в Telegram</button>
+  <div class="pay"><span>Payme</span><span>Mastercard</span><span>Visa</span><span>Сбер</span></div>
  </aside>
-</div>
-<figure class="sq-photo" style="border-radius:20px;overflow:hidden"><img src="../_img/flowers.webp" width="1200" height="896" loading="lazy" alt="Lola va romashka guldastasi (AI namuna)"><figcaption>AI namuna — bu yerga o'zingizning haqiqiy rasmingiz qo'yiladi</figcaption></figure>
+</section>
+
 <section class="info">
- <h2>Do'kon shu yerda</h2>
- <div><ul><li>Sodiq Azimov ko'chasi 44, Toshkent</li><li><a href="tel:+998935099798">+998 93 509 97 98</a></li><li>Ish vaqti: sizniki qo'yiladi</li><li>Google'da 4.2 · 89 ta sharh</li></ul>
- <iframe class="sq-map" style="margin-top:20px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=Flowers.uz%2C%20Sadik%20Azimov%2044%2C%20Tashkent&z=16&output=embed"></iframe></div>
+ <h2>Магазин</h2>
+ <div><ul><li>ул. Садыка Азимова, 44, Мирзо-Улугбекский р-н</li><li><a href="tel:+998935099798">+998 93 509 97 98</a></li><li><a href="https://t.me/flowersuzvitrina" target="_blank" rel="noopener">Витрина в Telegram</a> · <a href="https://www.instagram.com/flowers.uz/" target="_blank" rel="noopener">Instagram</a></li><li>Google: 4.2 · 89 отзывов</li></ul>
+ <a class="bb" href="brand.html">Мини-брендбук для сайта →</a>
+ <iframe class="sq-map" style="margin-top:20px" loading="lazy" title="Карта" src="https://maps.google.com/maps?q=Flowers.uz%2C%20Sadik%20Azimov%2044%2C%20Tashkent&z=16&output=embed"></iframe></div>
 </section>
 </main>
-<p class="sq-demo">Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> tomonidan tayyorlandi. Rasm va narxlar siznikiga almashtiriladi.</p>
+<p class="sq-demo">Демо — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a>. Сделано по открытым данным Flowers.uz (Instagram, витрина, Google); фото букетов будут ваши.</p>
 <script src="../_base/base.js"></script>
 <script>
-const OCC=[["Sevishganlar kuni",2,14],["8-mart",3,8],["Navro'z",3,21],["Xotira va qadrlash kuni",5,9],["Bilimlar kuni",9,1],["Ustoz va murabbiylar kuni",10,1],["Yangi yil",12,31]];
+const P=[1450000,1500000,1500000,1500000,1500000,1650000,1700000,2300000,2450000,2800000,3400000,4800000];
+const PAL=[["#e9a6b4","#f6d3d9","#c9576f"],["#f2efe6","#dcd6c4","#9fb49b"],["#e8794f","#f3b37a","#c94a3a"],["#b9a7d8","#e3daf2","#7e66b0"],["#f6d3d9","#fff","#e9a6b4"],["#c9576f","#8f2d44","#f0b6c0"]];
+function art(i){const[a,b,c]=PAL[i%PAL.length];let s=`<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><rect width="100" height="125" fill="#143a30"/><path d="M50 118 L38 70 M50 118 L50 66 M50 118 L62 70" stroke="#5f8a6c" stroke-width="1.6"/>`;
+ const r=(n)=>{let x=Math.sin(i*99+n*7)*1e4;return x-Math.floor(x)};
+ for(let k=0;k<14;k++){const ang=r(k)*6.28,d=r(k+20)*20,x=50+Math.cos(ang)*d,y=56+Math.sin(ang)*d*.8,rad=6+r(k+40)*6,col=[a,b,c][k%3];s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="${col}" opacity=".95"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(rad*.35).toFixed(1)}" fill="${c}" opacity=".5"/>`}
+ for(let k=0;k<5;k++){const x=28+k*11,y=40+r(k+60)*40;s+=`<ellipse cx="${x}" cy="${y}" rx="3" ry="8" fill="#5f8a6c" transform="rotate(${-40+k*20} ${x} ${y})" opacity=".8"/>`}
+ return s+`<path d="M30 92 L50 122 L70 92 Z" fill="#c9a24a" opacity=".9"/></svg>`}
+const fmt=n=>n.toLocaleString('ru-RU').replace(/ /g,' ')+' сум';
+const st={b:null,occ:null,range:[0,9e9]};
+function vit(){const v=P.map((p,i)=>({p,i})).filter(x=>x.p>=st.range[0]&&x.p<=st.range[1]);
+ SQ.$('#vit').innerHTML=v.length?v.map(x=>`<button class="card" data-i="${x.i}" aria-pressed="${st.b===x.i}" aria-label="Букет за ${fmt(x.p)}">${art(x.i)}<span class="ph">ваше фото №${x.i+1}</span><span class="tag">🏷 ${fmt(x.p)}</span></button>`).join(''):'<p class="empty">В этом диапазоне сейчас нет букетов.</p>';
+ SQ.$$('.card').forEach(c=>c.onclick=()=>{st.b=+c.dataset.i;vit();sync()})}
+SQ.$$('#flt button').forEach(b=>b.onclick=()=>{SQ.$$('#flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));st.range=b.dataset.r.split('-').map(Number);vit()});
+// праздники
+const OCC=[["День матери",11,29],["Новый год",12,31],["14 февраля",2,14],["8 Марта",3,8],["Навруз",3,21],["День учителя",10,1]];
 const today=new Date();today.setHours(0,0,0,0);
-const list=OCC.map(([n,m,d])=>{let t=new Date(today.getFullYear(),m-1,d);if(t<today)t=new Date(today.getFullYear()+1,m-1,d);return{n,t,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days).slice(0,5);
-const MO=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
-const st={occ:null};
-SQ.$('#occ').innerHTML=list.map((o,i)=>`<li class="${o.days<=14?'soon':''}"><div><b>${o.n}</b><div class="d">${o.t.getDate()}-${MO[o.t.getMonth()]}</div></div><div class="n">${o.days}<small>kun</small></div><button data-i="${i}">shu kunga buyurtma</button></li>`).join('');
-SQ.$$('#occ button').forEach(b=>b.onclick=()=>{const o=list[b.dataset.i];st.occ=o.n+' ('+o.t.getDate()+'-'+MO[o.t.getMonth()]+')';SQ.$$('[data-k=kun] button').forEach(x=>x.setAttribute('aria-pressed',x.textContent==='Bayram kuni'));sync();SQ.$('.receipt').scrollIntoView({behavior:'smooth',block:'center'})});
+const L=OCC.map(([n,m,d])=>{let t=new Date(today.getFullYear(),m-1,d);if(t<today)t=new Date(today.getFullYear()+1,m-1,d);return{n,t,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days);
+const MO=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const f=L[0];SQ.$('#dn').textContent=f.days===0?'♥':f.days;SQ.$('#dt').textContent=f.days===0?'Сегодня — '+f.n:f.n+' через '+f.days+' дн.';SQ.$('#dd').textContent=f.days===0?'Успейте поздравить: доставка до 00:00':f.t.getDate()+' '+MO[f.t.getMonth()]+' — закажите заранее';
+SQ.$('#occ').innerHTML=L.map((o,i)=>`<button data-i="${i}">${o.n} · <b>${o.days===0?'сегодня':o.days+' дн.'}</b></button>`).join('');
+SQ.$$('#occ button').forEach(b=>b.onclick=()=>{const o=L[b.dataset.i];SQ.$$('#occ button').forEach(x=>x.setAttribute('aria-pressed',x===b));st.occ=o.n+' ('+o.t.getDate()+' '+MO[o.t.getMonth()]+')';SQ.$$('[data-k=day] button').forEach(x=>x.setAttribute('aria-pressed',x.textContent===(o.days===0?'Сегодня':'К празднику')));sync()});
 SQ.$$('.chips').forEach(g=>SQ.$$('button',g).forEach(b=>b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));sync()}));
 const val=k=>(SQ.$(`[data-k=${k}] [aria-pressed=true]`)||{}).textContent||'';
-function sync(){['gul','kun','vaqt'].forEach(k=>SQ.$('#r-'+k).textContent=val(k));SQ.$('#r-occ').textContent=st.occ||'—'}
-SQ.$('#now').textContent=today.toLocaleDateString('ru-RU');sync();
-SQ.$('#go').onclick=()=>SQ.send([val('gul'),st.occ&&'Sabab: '+st.occ,val('kun')+', '+val('vaqt'),SQ.$('#note').value.trim()]);
+function sync(){SQ.$('#r-b').textContent=st.b===null?'выберите в витрине':'№'+(st.b+1);SQ.$('#r-o').textContent=st.occ||'—';SQ.$('#r-d').textContent=val('day')+', '+val('time');SQ.$('#r-p').textContent=st.b===null?'—':fmt(P[st.b])}
+SQ.$('#now').textContent=today.toLocaleDateString('ru-RU');vit();sync();
+SQ.$('#go').onclick=()=>{if(st.b===null){SQ.$('#vit').scrollIntoView({behavior:'smooth'});SQ.toast&&SQ.toast('Сначала выберите букет в витрине');return}
+ SQ.send(['Букет №'+(st.b+1)+' — '+fmt(P[st.b]),st.occ&&'Повод: '+st.occ,val('day')+', '+val('time'),val('from'),SQ.$('#to').value.trim()&&'Кому: '+SQ.$('#to').value.trim(),SQ.$('#card').value.trim()&&'Открытка: '+SQ.$('#card').value.trim()])};
 </script>
 </body></html>
