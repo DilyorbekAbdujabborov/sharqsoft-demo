@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chocotam — shokoladdagi mevalar qutisini o'zingiz yig'ing, Toshkent</title>
+<meta name="description" content="Chocotam: shokoladdagi mevalar, buketlar, sovg'alar. Qutini saytda yig'ing: o'lcham, mevalar, shokolad, tabrik so'zi. Yunusobod, Toshkent. +998 93 506 17 71">
+<meta name="theme-color" content="#2a140c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_base/base.css">
+<style>
+:root{--ch:#2a140c;--ch2:#3d1f13;--cr:#f7ead9;--pk:#e8476b;--gd:#d9a441;--mut:#c9b3a0}
+body{background:var(--ch);color:var(--cr);font:400 16px/1.55 Onest,system-ui,sans-serif}
+.w{width:min(1100px,100% - 32px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 24px Fraunces;letter-spacing:-.02em}.logo span{color:var(--pk)}
+header a{color:var(--cr);font-weight:700;text-decoration:none;border-bottom:2px solid var(--pk)}
+h1{font:800 clamp(40px,9.5vw,92px)/.95 Fraunces;letter-spacing:-.035em;margin:20px 0 14px}
+h1 em{font-style:normal;color:var(--pk)}
+.lede{font-size:19px;color:var(--mut);max-width:38ch}
+.build{display:grid;gap:26px;padding:34px 0 56px}
+.box{background:#1c0d07;border-radius:26px;padding:18px;align-self:start}
+.tray{display:grid;gap:8px;max-width:300px;margin-inline:auto;background:var(--ch2);border-radius:16px;padding:14px;aspect-ratio:1}
+.tray i{border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,.25);transition:background .3s,transform .3s;animation:pop .35s both}
+.tray i::after{content:"";width:34%;height:34%;border-radius:50%;background:var(--fr);opacity:.9}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.sum{margin-top:16px;font-size:15px;color:var(--mut)}.sum b{color:var(--cr)}
+.card{margin-top:12px;background:var(--cr);color:var(--ch);border-radius:10px;padding:12px 14px;font:600 17px Fraunces;min-height:48px;transform:rotate(-1.5deg)}
+.card:empty::before{content:"Tabrik so'zingiz shu yerda chiqadi";opacity:.6}
+.q{display:grid;gap:24px;align-content:start}
+.q h2{font:600 14px Onest;letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:10px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button,.fr button{background:var(--ch2);color:var(--cr);border:2px solid transparent;border-radius:14px;padding:12px 16px;font:500 16px Onest}
+.seg button[aria-pressed=true],.fr button[aria-pressed=true]{border-color:var(--pk);background:#4a2316}
+.seg small{display:block;font-size:12px;color:var(--mut)}
+.fr{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.fr button{display:flex;gap:10px;align-items:center;text-align:left}
+.fr button i{width:18px;height:18px;border-radius:50%;flex:none}
+input,select{width:100%;background:var(--ch2);color:var(--cr);border:2px solid transparent;border-radius:12px;padding:13px;font:inherit}
+input:focus,select:focus{outline:none;border-color:var(--gd)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.go{width:100%;background:#c42d4c;color:#fff;font:700 18px Onest;padding:17px;border-radius:14px;margin-top:6px}
+.go:hover{background:#a8213d}
+.small{font-size:13px;color:var(--mut)}
+.where{display:grid;gap:22px;padding:40px 0;border-top:1px solid #4a2a1c}
+.where h2{font:800 clamp(30px,6vw,50px)/1 Fraunces}
+.where ul{list-style:none;display:grid;gap:8px;font-size:17px}.where a{color:var(--cr)}
+.where iframe{border-radius:20px}
+@media(min-width:900px){.box{position:sticky;top:12px;padding:22px}.tray{max-width:none}.build{grid-template-columns:.9fr 1.1fr;gap:44px}.where{grid-template-columns:1fr 1.3fr}}
+</style></head>
+<body data-tg="https://t.me/chocotam_uzb" data-name="Chocotam">
+<header class="w"><span class="logo">Choco<span>tam</span></span><a href="tel:+998935061771">+998 93 506 17 71</a></header>
+<main class="w">
+<h1>Qutini <em>o'zingiz</em> yig'ing</h1>
+<p class="lede">O'lchamni, mevalarni va shokoladni tanlang, tabrik so'zini yozing. Buyurtma to'g'ridan-to'g'ri adminga Telegram'da boradi. Yetkazib berish shu kunning o'zida.</p>
+<section class="build">
+ <div class="box" aria-live="polite"><div class="tray" id="tray"></div>
+  <p class="sum" id="sum"></p><div class="card" id="card"></div></div>
+ <div class="q">
+  <div><h2>1. Quti o'lchami</h2><div class="seg" data-k="n">
+   <button data-v="9">9 dona<small>kichik sovg'a</small></button><button data-v="16" aria-pressed="true">16 dona<small>o'rtacha</small></button><button data-v="25">25 dona<small>katta quti</small></button></div></div>
+  <div><h2>2. Mevalar <span class="small" style="text-transform:none;letter-spacing:0">(bir nechtasini tanlang)</span></h2><div class="fr" id="fr"></div></div>
+  <div><h2>3. Shokolad</h2><div class="seg" data-k="c">
+   <button data-v="sut" aria-pressed="true">Sutli</button><button data-v="qora">Qora</button><button data-v="oq">Oq</button><button data-v="aral">Aralash</button></div></div>
+  <div><h2>4. Tabrik so'zi</h2><input id="msg" maxlength="60" placeholder="Masalan: Onajonim, tug'ilgan kuningiz bilan!"></div>
+  <div><h2>5. Qachon va qayerga</h2><div class="two"><input type="date" id="dt"><select id="tm"><option>10:00–13:00</option><option>13:00–17:00</option><option selected>17:00–21:00</option><option>21:00–00:00</option></select></div>
+   <input id="adr" style="margin-top:8px" placeholder="Manzil (Toshkent shahri ichida)"></div>
+  <button class="go" id="go">Buyurtmani Telegram'da yuborish</button>
+  <p class="small">Narxni admin tanlovingizga qarab aytadi. Mevalar va o'lchamlar namuna, sizning assortimentingiz qo'yiladi.</p>
+ </div>
+</section>
+<section class="where"><h2>Bizni topish oson</h2><div><ul><li>Yunusota ko'chasi 6B, Yunusobod, Toshkent</li><li>Har kuni 00:00 gacha ochiq</li><li><a href="tel:+998935061771">+998 93 506 17 71</a></li><li><a href="https://t.me/chocotam_uz" target="_blank" rel="noopener">Telegram kanal</a> · Google'da 4.7 · 23 ta sharh</li></ul>
+<iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=41.3747186,69.3049814&z=16&output=embed"></iframe></div></section>
+</main>
+<p class="sq-demo">Demo — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> tomonidan tayyorlandi. Mahsulotlar, narx va rasmlar siznikiga almashtiriladi.</p>
+<script src="../_base/base.js"></script>
+<script>
+const F=[['qulupnay',"Qulupnay",'#e23b4e'],['banan',"Banan",'#f2d35b'],['ananas',"Ananas",'#f0b429'],['olcha',"Olcha",'#8e1630'],['uzum',"Uzum",'#7cb342'],['kivi',"Kivi",'#6aa84f'],['malina',"Malina",'#d6336c'],['golubika',"Golubika",'#3b4f9e']];
+const C={sut:'#7b4a2d',qora:'#3a1d10',oq:'#efe2c8',aral:null};
+const st={n:16,c:'sut',f:['qulupnay','banan']};
+SQ.$('#fr').innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${st.f.includes(f[0])}"><i style="background:${f[2]}"></i>${f[1]}</button>`).join('');
+SQ.$$('#fr button').forEach(b=>b.onclick=()=>{const k=b.dataset.f;if(st.f.includes(k)){if(st.f.length>1)st.f=st.f.filter(x=>x!==k)}else st.f.push(k);SQ.$$('#fr button').forEach(x=>x.setAttribute('aria-pressed',st.f.includes(x.dataset.f)));draw()});
+SQ.$$('[data-k]').forEach(g=>SQ.$$('button',g).forEach(b=>b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=g.dataset.k==='n'?+b.dataset.v:b.dataset.v;draw()}));
+const d=new Date();SQ.$('#dt').value=d.toISOString().slice(0,10);SQ.$('#dt').min=SQ.$('#dt').value;
+SQ.$('#msg').oninput=e=>SQ.$('#card').textContent=e.target.value;
+function draw(){const n=st.n,s=Math.sqrt(n),t=SQ.$('#tray');t.style.gridTemplateColumns=`repeat(${s},1fr)`;
+ const cs=['#7b4a2d','#3a1d10','#efe2c8'];
+ t.innerHTML=Array.from({length:n},(_,i)=>{const f=F.find(x=>x[0]===st.f[i%st.f.length]);const c=C[st.c]||cs[i%3];return `<i style="background:${c};--fr:${f[2]};animation-delay:${i*18}ms"></i>`}).join('');
+ SQ.$('#sum').innerHTML=`<b>${n} dona</b> · ${st.f.map(k=>F.find(x=>x[0]===k)[1].toLowerCase()).join(', ')} · ${({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c]} shokolad`}
+draw();
+SQ.$('#go').onclick=()=>SQ.send(['Quti: '+st.n+' dona','Mevalar: '+st.f.map(k=>F.find(x=>x[0]===k)[1]).join(', '),'Shokolad: '+({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c],SQ.$('#msg').value&&('Tabrik: '+SQ.$('#msg').value),'Sana: '+SQ.$('#dt').value+', '+SQ.$('#tm').value,SQ.$('#adr').value&&('Manzil: '+SQ.$('#adr').value)]);
+</script>
+</body></html>
