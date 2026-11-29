@@ -18,10 +18,18 @@ h1 em{font-style:normal;color:var(--pk)}
 .lede{font-size:19px;color:var(--mut);max-width:38ch}
 .build{display:grid;gap:26px;padding:34px 0 56px}
 .box{background:#1c0d07;border-radius:26px;padding:18px;align-self:start}
-.tray{display:grid;gap:8px;max-width:300px;margin-inline:auto;background:var(--ch2);border-radius:16px;padding:14px;aspect-ratio:1}
-.tray i{border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,.25);transition:background .3s,transform .3s;animation:pop .35s both}
-.tray i::after{content:"";width:34%;height:34%;border-radius:50%;background:var(--fr);opacity:.9}
-@keyframes pop{from{transform:scale(.4);opacity:0}}
+.ph{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--ch2)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph img.on{opacity:1;transform:none}
+.ph .cnt{position:absolute;left:12px;top:12px;background:rgba(28,13,7,.78);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font:700 14px Onest}
+.ai{font-size:12px;color:var(--mut);margin-top:6px}
+.sets{padding:10px 0 50px}.sets h2{font:400 clamp(32px,6.5vw,54px)/1 Gloock;margin-bottom:18px}
+.sets ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sets li{background:#1c0d07;border-radius:20px;overflow:hidden}
+.sets img{width:100%;aspect-ratio:1;object-fit:cover;display:block;transition:transform .8s}
+.sets li:hover img{transform:scale(1.05)}
+.sets div{padding:14px 16px 18px}.sets b{font:400 22px Gloock;display:block}.sets p{color:var(--mut);font-size:15px;margin:4px 0 12px}
+.sets button{background:none;color:var(--cr);border:2px solid var(--pk);border-radius:12px;padding:10px 14px;font:600 15px Onest}
 .sum{margin-top:16px;font-size:15px;color:var(--mut)}.sum b{color:var(--cr)}
 .card{margin-top:12px;background:var(--cr);color:var(--ch);border-radius:10px;padding:12px 14px;font:400 18px Gloock;min-height:48px;transform:rotate(-1.5deg)}
 .card:empty::before{content:"Tabrik so'zingiz shu yerda chiqadi";opacity:.6}
@@ -44,7 +52,7 @@ input:focus,select:focus{outline:none;border-color:var(--gd)}
 .where h2{font:400 clamp(32px,6.5vw,54px)/1 Gloock}
 .where ul{list-style:none;display:grid;gap:8px;font-size:17px}.where a{color:var(--cr)}
 .where iframe{border-radius:20px}
-@media(min-width:900px){.box{position:sticky;top:12px;padding:22px}.tray{max-width:none}.build{grid-template-columns:.9fr 1.1fr;gap:44px}.where{grid-template-columns:1fr 1.3fr}}
+@media(min-width:900px){.box{position:sticky;top:12px;padding:22px}.build{grid-template-columns:.9fr 1.1fr;gap:44px}.where{grid-template-columns:1fr 1.3fr}}
 </style></head>
 <body data-tg="https://t.me/chocotam_uzb" data-name="Chocotam">
 <header class="w"><span class="logo">Choco<span>tam</span></span><a href="tel:+998935061771">+998 93 506 17 71</a></header>
@@ -52,7 +60,7 @@ input:focus,select:focus{outline:none;border-color:var(--gd)}
 <h1>Qutini <em>o'zingiz</em> yig'ing</h1>
 <p class="lede">O'lchamni, mevalarni va shokoladni tanlang, tabrik so'zini yozing. Buyurtma to'g'ridan-to'g'ri adminga Telegram'da boradi. Yetkazib berish shu kunning o'zida.</p>
 <section class="build">
- <div class="box" aria-live="polite"><div class="tray" id="tray"></div>
+ <div class="box" aria-live="polite"><div class="ph" id="ph"><img src="../_img/choco-mini.webp" data-n="9" alt="9 dona qulupnay oq va pushti shokoladda, krem qutida"><img class="on" src="../_img/choco-hero.webp" data-n="16" alt="16 dona shokoladli qulupnay kraft qutida"><img src="../_img/choco-mix.webp" data-n="25" alt="Shokoladli mevalar assortisi katta qutida" loading="lazy"><span class="cnt" id="cnt">16 dona</span></div><p class="ai">AI namuna rasm — sizning haqiqiy mahsulot fotolaringiz qo'yiladi</p>
   <p class="sum" id="sum"></p><div class="card" id="card"></div></div>
  <div class="q">
   <div><h2>1. Quti o'lchami</h2><div class="seg" data-k="n">
@@ -67,6 +75,11 @@ input:focus,select:focus{outline:none;border-color:var(--gd)}
   <p class="small">Narxni admin tanlovingizga qarab aytadi. Mevalar va o'lchamlar namuna, sizning assortimentingiz qo'yiladi.</p>
  </div>
 </section>
+<section class="sets"><h2>Tayyor to'plamlar</h2><ul>
+ <li><img src="../_img/choco-buket.webp" loading="lazy" alt="Shokoladli qulupnay va atirgullardan buket"><div><b>Qulupnay buketi</b><p>15 dona qulupnay, atirgullar, qora-kraft qog'oz</p><button data-set="Qulupnay buketi">Shuni xohlayman</button></div></li>
+ <li><img src="../_img/choco-mix.webp" loading="lazy" alt="Shokoladli mevalar assortisi"><div><b>Mevalar assortisi</b><p>Banan, ananas, kivi, uzum, mandarin, qulupnay</p><button data-set="Mevalar assortisi">Shuni xohlayman</button></div></li>
+ <li><img src="../_img/choco-mini.webp" loading="lazy" alt="Kichik qutida pushti shokoladli qulupnay"><div><b>Romantik mini</b><p>9 dona, oq va pushti shokolad, malina uvoqlari</p><button data-set="Romantik mini">Shuni xohlayman</button></div></li>
+</ul></section>
 <section class="where"><h2>Bizni topish oson</h2><div><ul><li>Yunusota ko'chasi 6B, Yunusobod, Toshkent</li><li>Har kuni 00:00 gacha ochiq</li><li><a href="tel:+998935061771">+998 93 506 17 71</a></li><li><a href="https://t.me/chocotam_uz" target="_blank" rel="noopener">Telegram kanal</a> · Google'da 4.7 · 23 ta sharh</li></ul>
 <iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=41.3747186,69.3049814&z=16&output=embed"></iframe></div></section>
 </main>
@@ -74,18 +87,16 @@ input:focus,select:focus{outline:none;border-color:var(--gd)}
 <script src="../_base/base.js"></script>
 <script>
 const F=[['qulupnay',"Qulupnay",'#e23b4e'],['banan',"Banan",'#f2d35b'],['ananas',"Ananas",'#f0b429'],['olcha',"Olcha",'#8e1630'],['uzum',"Uzum",'#7cb342'],['kivi',"Kivi",'#6aa84f'],['malina',"Malina",'#d6336c'],['golubika',"Golubika",'#3b4f9e']];
-const C={sut:'#7b4a2d',qora:'#3a1d10',oq:'#efe2c8',aral:null};
 const st={n:16,c:'sut',f:['qulupnay','banan']};
 SQ.$('#fr').innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${st.f.includes(f[0])}"><i style="background:${f[2]}"></i>${f[1]}</button>`).join('');
 SQ.$$('#fr button').forEach(b=>b.onclick=()=>{const k=b.dataset.f;if(st.f.includes(k)){if(st.f.length>1)st.f=st.f.filter(x=>x!==k)}else st.f.push(k);SQ.$$('#fr button').forEach(x=>x.setAttribute('aria-pressed',st.f.includes(x.dataset.f)));draw()});
 SQ.$$('[data-k]').forEach(g=>SQ.$$('button',g).forEach(b=>b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=g.dataset.k==='n'?+b.dataset.v:b.dataset.v;draw()}));
 const d=new Date();SQ.$('#dt').value=d.toISOString().slice(0,10);SQ.$('#dt').min=SQ.$('#dt').value;
 SQ.$('#msg').oninput=e=>SQ.$('#card').textContent=e.target.value;
-function draw(){const n=st.n,s=Math.sqrt(n),t=SQ.$('#tray');t.style.gridTemplateColumns=`repeat(${s},1fr)`;
- const cs=['#7b4a2d','#3a1d10','#efe2c8'];
- t.innerHTML=Array.from({length:n},(_,i)=>{const f=F.find(x=>x[0]===st.f[i%st.f.length]);const c=C[st.c]||cs[i%3];return `<i style="background:${c};--fr:${f[2]};animation-delay:${i*18}ms"></i>`}).join('');
+function draw(){const n=st.n;SQ.$$('#ph img').forEach(i=>i.classList.toggle('on',+i.dataset.n===n));SQ.$('#cnt').textContent=n+' dona';
  SQ.$('#sum').innerHTML=`<b>${n} dona</b> · ${st.f.map(k=>F.find(x=>x[0]===k)[1].toLowerCase()).join(', ')} · ${({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c]} shokolad`}
 draw();
 SQ.$('#go').onclick=()=>SQ.send(['Quti: '+st.n+' dona','Mevalar: '+st.f.map(k=>F.find(x=>x[0]===k)[1]).join(', '),'Shokolad: '+({sut:'sutli',qora:'qora',oq:'oq',aral:'aralash'})[st.c],SQ.$('#msg').value&&('Tabrik: '+SQ.$('#msg').value),'Sana: '+SQ.$('#dt').value+', '+SQ.$('#tm').value,SQ.$('#adr').value&&('Manzil: '+SQ.$('#adr').value)]);
+SQ.$$('[data-set]').forEach(b=>b.onclick=()=>SQ.send(['To\'plam: '+b.dataset.set,'Sana: '+SQ.$('#dt').value+', '+SQ.$('#tm').value]));
 </script>
 </body></html>
