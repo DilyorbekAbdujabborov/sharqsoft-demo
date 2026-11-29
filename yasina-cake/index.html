@@ -16,6 +16,13 @@ header a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--ch)}
 h1{font:800 clamp(42px,10vw,96px)/.92 'Lilita One',sans-serif;letter-spacing:-.035em;margin:18px 0 14px}
 h1 em{font-style:normal;color:var(--ch)}
 .lede{font-size:19px;max-width:36ch;color:var(--mut)}
+.hero{display:grid;gap:18px;align-items:end;margin-bottom:8px}
+.hero figure{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:72vh}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero figcaption{position:absolute;left:12px;bottom:12px;background:rgba(59,32,21,.78);color:var(--bt);font:600 12px Figtree;padding:6px 10px;border-radius:999px}
+.hero .st{display:inline-block;margin-top:14px;background:var(--pa);border-radius:12px;padding:10px 14px;font-weight:700}
+.hero .st b{color:var(--ch)}
+@media(min-width:880px){.hero{grid-template-columns:1.1fr .9fr;gap:40px}}
 .lab{display:grid;gap:26px;padding:36px 0 64px}
 .cake{background:var(--pa);border-radius:28px;position:relative;padding:20px;display:grid;place-items:center;min-height:360px}
 .cake svg{width:100%;max-width:440px}
@@ -40,12 +47,30 @@ input[type=range]{width:100%;accent-color:var(--ch);margin:14px 0 6px}
 .where ul{list-style:none;display:grid;gap:8px;font-size:17px}
 .where iframe{border-radius:20px}
 @media(min-width:880px){.lab{grid-template-columns:1.1fr 1fr;align-items:start}.cake{position:sticky;top:20px;min-height:520px}.where{grid-template-columns:1fr 1.3fr}}
+
+/* animatsiya */
+.cake{transition:background-color .6s ease;overflow:hidden;background-image:radial-gradient(rgba(59,32,21,.06) 1.5px,transparent 1.6px);background-size:22px 22px}
+.cake svg g{transform-box:view-box}
+.drop .tier{animation:fall .75s cubic-bezier(.3,1.5,.55,1) both;animation-delay:calc(var(--d)*170ms)}
+.drop .fr{animation:fall .6s cubic-bezier(.3,1.7,.5,1) both;animation-delay:calc(var(--d)*90ms + var(--base,0ms))}
+.drop .plate{animation:squash .5s ease-out both}
+@keyframes fall{0%{transform:translateY(-420px);opacity:0}60%{opacity:1}100%{transform:none}}
+@keyframes squash{0%{transform:scaleY(1)}40%{transform:scaleY(.9)}100%{transform:none}}
+.hero figure .b{position:absolute;border-radius:50%;animation:bob 4s ease-in-out infinite;box-shadow:inset -4px -5px 0 rgba(0,0,0,.18)}
+@keyframes bob{50%{transform:translateY(-14px) rotate(12deg)}}
+.hero .st{transform:rotate(-3deg);background:var(--ch);color:#fff;box-shadow:4px 4px 0 var(--co)}
+.hero .st b{color:#fff3c4}
+.wave{display:block;width:100%;height:40px;margin-top:20px}
+@media(prefers-reduced-motion:reduce){.drop .tier,.drop .fr,.drop .plate,.hero figure .b{animation:none}}
 </style></head>
 <body data-tg="https://t.me/+998935044033" data-name="Yasina Cake">
 <header class="w"><span class="logo">Yasina Cake</span><a href="tel:+998935044033">+998 93 504 40 33</a></header>
 <main class="w">
+<section class="hero"><div>
 <h1>Tortingizni <em>o'zingiz</em> yig'ing</h1>
 <p class="lede">Qavat, biskvit, krem va yozuvni tanlang — biz aynan shuni pishiramiz. Rasmini ko'rib turib buyurtma bering.</p>
+<span class="st"><b>4.7 ★</b> · Google'da 29 ta sharh</span></div>
+<figure><img src="../_img/yasina-1.webp" width="928" height="1152" alt="Gilos va qorag'atli ikki qavatli tort (AI namuna)"><figcaption>AI namuna — o'rniga sizning tortingiz rasmi</figcaption></figure></section>
 <section class="lab">
  <div class="cake" aria-label="Tort ko'rinishi"><span class="kg" id="kgtag">~1,5 kg</span><svg id="cake" viewBox="0 0 400 400"></svg></div>
  <div class="ctl">
@@ -59,7 +84,8 @@ input[type=range]{width:100%;accent-color:var(--ch);margin:14px 0 6px}
   <button class="go" id="go">Shu tortni Telegram'da buyurtma qilish</button>
  </div>
 </section>
-<figure class="sq-photo" style="border-radius:28px;overflow:hidden"><img src="../_img/yasina.webp" width="1200" height="896" loading="lazy" alt="Rezavor mevali ikki qavatli tort (AI namuna)"><figcaption>AI namuna — bu yerga o'zingizning haqiqiy rasmingiz qo'yiladi</figcaption></figure>
+<figure class="sq-photo" style="border-radius:28px;overflow:hidden"><img src="../_img/yasina-2.webp" width="1024" height="1024" loading="lazy" alt="Uyda tort bezash jarayoni (AI namuna)"><figcaption>AI namuna — bu yerga o'zingizning haqiqiy rasmingiz qo'yiladi</figcaption></figure>
+<svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C150 0 250 40 400 20 S650 0 800 20 1050 40 1200 20 V40 H0Z" fill="#fffaf0"/></svg>
 <section class="where"><h2>Olmazorda, Nabiyev 46</h2><div><ul><li>A. Nabiyev ko'chasi 46, Olmazor, Toshkent</li><li><a href="tel:+998935044033">+998 93 504 40 33</a></li><li>Ish vaqti: sizniki qo'yiladi</li><li>Google'da 4.7 · 29 ta sharh</li></ul>
 <iframe class="sq-map" style="margin-top:20px" loading="lazy" title="Xarita" src="https://maps.google.com/maps?q=Yasina%20Cake%2C%20A.Nabiev%2046%2C%20Tashkent&z=16&output=embed"></iframe></div></section>
 </main>
@@ -67,24 +93,28 @@ input[type=range]{width:100%;accent-color:var(--ch);margin:14px 0 6px}
 <script src="../_base/base.js"></script>
 <script>
 const st={};
-SQ.$$('.seg').forEach(g=>{SQ.$$('button',g).forEach(b=>{if(b.getAttribute('aria-pressed')==='true')st[g.dataset.k]=b.dataset;b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=b.dataset;draw()}})});
+SQ.$$('.seg').forEach(g=>{SQ.$$('button',g).forEach(b=>{if(b.getAttribute('aria-pressed')==='true')st[g.dataset.k]=b.dataset;b.onclick=()=>{SQ.$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=b.dataset;draw(g.dataset.k==='tier'||g.dataset.k==='top'?'all':g.dataset.k==='sponge'?'all':'')}})});
 function kg(n){return Math.max(1,Math.round(n*.15*2)/2)}
-function draw(){const t=+st.tier.v,s=st.sponge.c,c=st.cream.c,out=[];let y=350;const ws=[260,200,140].slice(0,t),hs=t===1?110:t===2?90:72;
- out.push('<ellipse cx="200" cy="356" rx="175" ry="18" fill="#e8dcc0"/><ellipse cx="200" cy="352" rx="165" ry="14" fill="#fff"/>');
- ws.forEach((w,i)=>{const x=200-w/2,top=y-hs;out.push(`<rect x="${x}" y="${top}" width="${w}" height="${hs}" rx="10" fill="${s}"/>`);
+const TINT={'#f1d48f':'#fff6dc','#5a3424':'#f3e3d6','#a3243a':'#fbe3e6'};
+function draw(anim){const t=+st.tier.v,s=st.sponge.c,c=st.cream.c,out=[];let y=350;const ws=[260,200,140].slice(0,t),hs=t===1?110:t===2?90:72;
+ out.push('<g class="plate" style="transform-origin:200px 356px"><ellipse cx="200" cy="356" rx="175" ry="18" fill="#e8dcc0"/><ellipse cx="200" cy="352" rx="165" ry="14" fill="#fff"/></g>');
+ ws.forEach((w,i)=>{const x=200-w/2,top=y-hs;out.push(`<g class="tier" style="--d:${i}">`);out.push(`<rect x="${x}" y="${top}" width="${w}" height="${hs}" rx="10" fill="${s}"/>`);
   out.push(`<rect x="${x}" y="${top+hs*.48}" width="${w}" height="7" fill="${c}" opacity=".9"/>`);
   let d=`M${x} ${top+6} `;for(let k=0;k<=10;k++){const px=x+w*k/10;d+=`L${px} ${top+(k%2?22+((k*7)%9):12)} `}d+=`L${x+w} ${top+6} L${x+w} ${top} L${x} ${top}Z`;
-  out.push(`<rect x="${x-4}" y="${top-8}" width="${w+8}" height="16" rx="8" fill="${c}"/><path d="${d}" fill="${c}"/>`);y=top-8});
+  out.push(`<rect x="${x-4}" y="${top-8}" width="${w+8}" height="16" rx="8" fill="${c}"/><path d="${d}" fill="${c}"/></g>`);y=top-8});
+ const base=`--base:${ws.length*170+250}ms`;
  const tw=ws[ws.length-1],tx=200-tw/2,ty=y;
- if(st.top.v==='Mevalar')for(let k=0;k<6;k++)out.push(`<circle cx="${tx+18+k*(tw-36)/5}" cy="${ty-4-(k%2)*6}" r="9" fill="${k%2?'#b3122e':'#4b2a6b'}"/><path d="M${tx+18+k*(tw-36)/5} ${ty-12-(k%2)*6} l3 -6" stroke="#3f7a3a" stroke-width="2"/>`);
- if(st.top.v==="Shokolad bo'laklari")for(let k=0;k<5;k++)out.push(`<rect x="${tx+16+k*(tw-40)/4}" y="${ty-24}" width="12" height="26" rx="2" fill="#3b2015" transform="rotate(${(k%2?14:-12)} ${tx+22+k*(tw-40)/4} ${ty-10})"/>`);
- if(st.top.v==='Krem gullar')for(let k=0;k<4;k++){const cx=tx+26+k*(tw-52)/3;out.push(`<circle cx="${cx}" cy="${ty-6}" r="11" fill="#f7a8b8"/><circle cx="${cx}" cy="${ty-6}" r="5" fill="#fff3c4"/>`)}
+ if(st.top.v==='Mevalar')for(let k=0;k<6;k++)out.push(`<g class="fr" style="--d:${k};${base}"><circle cx="${tx+18+k*(tw-36)/5}" cy="${ty-4-(k%2)*6}" r="9" fill="${k%2?'#b3122e':'#4b2a6b'}"/><path d="M${tx+18+k*(tw-36)/5} ${ty-12-(k%2)*6} l3 -6" stroke="#3f7a3a" stroke-width="2"/></g>`);
+ if(st.top.v==="Shokolad bo'laklari")for(let k=0;k<5;k++)out.push(`<g class="fr" style="--d:${k};${base}"><rect x="${tx+16+k*(tw-40)/4}" y="${ty-24}" width="12" height="26" rx="2" fill="#3b2015" transform="rotate(${(k%2?14:-12)} ${tx+22+k*(tw-40)/4} ${ty-10})"/></g>`);
+ if(st.top.v==='Krem gullar')for(let k=0;k<4;k++){const cx=tx+26+k*(tw-52)/3;out.push(`<g class="fr" style="--d:${k};${base}"><circle cx="${cx}" cy="${ty-6}" r="11" fill="#f7a8b8"/><circle cx="${cx}" cy="${ty-6}" r="5" fill="#fff3c4"/></g>`)}
  const txt=SQ.$('#txt').value.trim();const fy=350-hs*.28;
  if(txt)out.push(`<text x="200" y="${fy}" text-anchor="middle" font-family="'Lilita One',sans-serif"  font-size="${Math.min(26,320/txt.length+4)}" fill="${c==='#fffaf0'||c==='#c9dca6'||c==='#f7c3cf'?'#fffaf0':'#fff'}" stroke="#3b2015" stroke-width=".6" paint-order="stroke">${txt.replace(/[<&>]/g,'')}</text>`);
+ const box=SQ.$('.cake');box.style.backgroundColor=TINT[s]||'';box.classList.remove('drop');if(anim){void box.offsetWidth;box.classList.add('drop')}
  SQ.$('#cake').innerHTML=out.join('');calc()}
 function calc(){const n=+SQ.$('#g').value,k=kg(n);SQ.$('#gv').textContent=n;SQ.$('#kgtag').textContent='~'+String(k).replace('.',',')+' kg';
  const rec=k<=2?1:k<=4?2:3;SQ.$('#adv').textContent=`Taxminan ${String(k).replace('.',',')} kg kerak (kishi boshiga ~150 g). ${rec!=+st.tier.v?'Bu hajmga '+rec+' qavat qulayroq.':'Tanlagan qavatingiz mos.'}`}
-SQ.$('#g').oninput=calc;SQ.$('#txt').oninput=draw;draw();
+SQ.$('#g').oninput=calc;SQ.$('#txt').oninput=()=>draw();
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){draw('all');io.disconnect()}},{threshold:.35});draw();io.observe(SQ.$('.cake'));
 SQ.$('#go').onclick=()=>SQ.send([`${st.tier.v} qavat, biskvit: ${st.sponge.v}, krem: ${st.cream.v}, ustiga: ${st.top.v}`,'Yozuv: '+(SQ.$('#txt').value.trim()||'yo\'q'),SQ.$('#g').value+' mehmon (~'+kg(+SQ.$('#g').value)+' kg)',SQ.$('#date').value.trim()]);
 </script>
 </body></html>
