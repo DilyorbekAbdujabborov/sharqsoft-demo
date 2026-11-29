@@ -17,6 +17,12 @@ header a{font:500 13px 'IBM Plex Mono';text-decoration:none}
 .intro{display:grid;gap:18px;padding:44px 0 36px}
 .intro h1{font:700 clamp(40px,9vw,84px)/.95 Onest;letter-spacing:-.045em}
 .intro h1 span{color:var(--co)}
+.intro figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:70vh;margin:0}
+.intro figure img{width:100%;height:100%;object-fit:cover;display:block;animation:zoom 14s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}}
+.intro figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,20,20,.7);color:#fff;font:500 11px 'IBM Plex Mono';padding:5px 9px;border-radius:6px}
+@media(min-width:880px){.intro{grid-template-columns:1.1fr .9fr;align-items:end}}
+@media(prefers-reduced-motion:reduce){.intro figure img{animation:none}}
 .intro p{color:var(--mut);max-width:44ch;font-size:18px}
 .lab{display:grid;gap:24px;padding-bottom:60px}
 .quiz{border:1px solid var(--line);border-radius:16px;padding:22px}
@@ -48,12 +54,12 @@ header a{font:500 13px 'IBM Plex Mono';text-decoration:none}
 <body data-tg="https://t.me/+998940003363" data-name="Pretty Skin">
 <header class="w"><span class="logo">Pretty Skin<span>.</span></span><a href="tel:+998940003363">+998 94 000 33 63</a></header>
 <main class="w">
-<section class="intro"><h1>Сначала кожа.<br><span>Потом баночки.</span></h1><p>Четыре вопроса — и вы знаете свой тип кожи и порядок ухода. С этим результатом консультант Pretty Skin подберёт оригинальную корейскую косметику.</p></section>
+<section class="intro"><div><h1>Сначала кожа.<br><span>Потом баночки.</span></h1><p>Четыре вопроса — и вы знаете свой тип кожи и порядок ухода. С этим результатом консультант Pretty Skin подберёт оригинальную корейскую косметику.</p></div><figure><img src="../_img/pretty-1.webp" width="928" height="1152" alt="Рука с флаконом сыворотки без бренда (AI-образец)"><figcaption>AI-образец — здесь ваше фото</figcaption></figure></section>
 <section class="lab">
  <div class="quiz" id="quiz"><div class="meta"><span id="qn">Вопрос 1 / 4</span><span>~1 минута</span></div><div class="bar"><i id="bar"></i></div><h2 id="q"></h2><div class="ans" id="ans"></div></div>
  <aside class="report empty" id="rep" aria-live="polite"><h3><span>Результат</span><span>PS-01</span></h3><p>Ответьте на вопросы слева — здесь появится ваша карта кожи.</p></aside>
 </section>
-<figure class="sq-photo"><img src="../_img/pretty.webp" width="1200" height="896" loading="lazy" alt="Флаконы уходовой косметики без брендов (AI-образец)"><figcaption>AI-образец — здесь будет ваше настоящее фото</figcaption></figure>
+<figure class="sq-photo"><img src="../_img/pretty-2.webp" width="1024" height="1024" loading="lazy" alt="Текстуры геля, лосьона, крема и сыворотки (AI-образец)"><figcaption>AI-образец — здесь будет ваше настоящее фото</figcaption></figure>
 <section class="shop"><h2>Магазин на Бобура</h2><div><dl><dt>Адрес</dt><dd>Bobur ko'chasi 8, Ташкент</dd><dt>Телефон</dt><dd><a href="tel:+998940003363">+998 94 000 33 63</a></dd><dt>Часы</dt><dd>Впишем ваш график</dd><dt>Google</dt><dd>4.0 · 23 отзыва</dd></dl>
 <iframe class="sq-map" style="margin-top:22px" loading="lazy" title="Карта" src="https://maps.google.com/maps?q=Pretty%20Skin%2C%20Babur%20Street%208%2C%20Tashkent&z=16&output=embed"></iframe></div></section>
 </main>
