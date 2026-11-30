@@ -33,7 +33,12 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .ny h2{font-size:clamp(26px,5vw,38px)}
 .ny p{color:#f1f3ec;max-width:46ch}
 .ny .row{display:flex;gap:8px;flex-wrap:wrap}
-.ny img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;width:100%}
+.ny .pr{font-size:15px;color:#e4e8dc;margin-top:12px}.ny .pr b{font-size:26px;color:#fff;font-variant-numeric:tabular-nums;margin-right:6px}.ny .pr s{color:#e4e8dc}
+.ny .four{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ny .four button{border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:pointer;display:grid;text-align:left;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.ny .four button:hover{transform:translateY(-3px)}
+.ny .four img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.ny .four span{font-size:12.5px;font-weight:700;color:var(--ink);padding:5px 7px 6px}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font-weight:800;cursor:pointer;text-decoration:none;transition:background .2s,transform .12s}
 .b:active{transform:scale(.97)}
 .b-w{background:#fff;color:var(--sage-d)}
@@ -43,7 +48,7 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 
 /* filters */
 .fl{position:sticky;top:0;z-index:15;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line)}
-.fl .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:2px 0 6px}
+.fl .k{font-size:14px;font-weight:700;color:var(--ink);margin:2px 0 6px}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .chips::-webkit-scrollbar{display:none}
 .chips button{flex:none;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
@@ -89,8 +94,8 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .pr2 b{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
 .pr2 s{color:var(--mut)}
 .pr2 em{font-style:normal;font-size:13px;font-weight:800;color:#fff;background:var(--rose);border-radius:6px;padding:2px 8px}
-.k{font-size:13px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;display:flex;justify-content:space-between;gap:8px}
-.k span{text-transform:none;letter-spacing:0;font-weight:600;color:var(--rose)}
+.k{font-size:15px;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.k span{font-size:13.5px;font-weight:600;color:var(--rose)}
 .sizes{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-top:8px}
 .sizes button{min-height:58px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;display:grid;place-content:center;line-height:1.15;transition:border-color .15s,background .15s}
 .sizes button b{font-size:17px;font-variant-numeric:tabular-nums}
@@ -166,31 +171,27 @@ input{caret-color:var(--rose)}
  .sh.wide .gal img{height:calc(88vh - 96px)}
 }
 
-.how{padding:44px 0 10px;display:grid;gap:10px}
+.how{padding:48px 0 16px;display:grid;gap:8px;max-width:62ch}
+.how p{color:var(--mut);font-size:16px;line-height:1.6}
+.how a{color:var(--sage-d);font-weight:700;text-underline-offset:3px}
 .how h2{font-size:28px;color:var(--sage-d);margin-bottom:4px}
-.steps{display:grid;gap:8px;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 56px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:30px;height:30px;border-radius:50%;background:var(--rose-l);color:#7a4a38;font-weight:800;display:grid;place-items:center}
-.steps b{display:block}
-.steps span{color:var(--mut);font-size:14.5px}
 footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0;font-size:14px;color:var(--mut)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
 footer a{color:var(--sage-d);font-weight:700}
 
 @media(min-width:700px){
  .grid{grid-template-columns:repeat(3,1fr);gap:14px}
- .ny{grid-template-columns:1.3fr 1fr;padding:30px}.ny img{aspect-ratio:1;max-width:300px;justify-self:end}
- .steps{grid-template-columns:repeat(3,1fr)}
- .ov{align-items:center}.sh{border-radius:22px}
+ .ny{grid-template-columns:1fr 1.25fr;padding:30px;gap:28px}.ny .four span{font-size:13.5px;padding:7px 9px 8px}
+  .ov{align-items:center}.sh{border-radius:22px}
 }
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
 <body>
-<div class="strip">Barika Kidss uchun onlayn katalog namunasi · <a href="https://t.me/barika_kidss" target="_blank" rel="noopener">hozirgi kanal ↗</a></div>
+<div class="strip">Barika Kidss uchun onlayn katalog namunasi · <a href="https://t.me/barika_kidss" target="_blank" rel="noopener">hozirgi kanal</a></div>
 <header><div class="wrap top">
  <img src="i/logo.webp" alt="Barika Kidss logotipi" width="58" height="58">
- <div><h1>Barika Kidss</h1><p>Turkiyadan bolalar kiyimi · Samarqand · BTS orqali butun O'zbekistonga</p></div>
+ <div><h1>Barika Kidss</h1><p>Turkiya va Xitoy bolalar kiyimi · Samarqand · BTS orqali butun O'zbekistonga</p></div>
  <div class="soc">
   <a href="https://t.me/barika_kidss" target="_blank" rel="noopener" aria-label="Telegram kanal"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></a>
   <a href="https://www.instagram.com/_barika_kidss/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
@@ -201,10 +202,16 @@ footer a{color:var(--sage-d);font-weight:700}
 <section class="wrap hero"><div class="ny">
  <div>
   <h2>Yangi yil pijamalari keldi</h2>
-  <p style="margin:8px 0 16px">Oila bilan bir xil pijama: 1 yoshdan 12 yoshgacha, 150 000 so'm. Tez tugaydi, razmeringizni oldindan bron qiling.</p>
-  <div class="row"><button class="b b-w" data-jump="ny">Yangi yil to'plamini ko'rish</button></div>
+  <p style="margin-top:8px">To'rt xil rang, razmerlari 1 yoshdan 12 yoshgacha.</p>
+  <p class="pr"><b>150 000 so'm</b><s>165 000</s></p>
+  <div class="row" style="margin-top:16px"><button class="b b-w" data-jump="ny">Razmerlarini ko'rish</button></div>
  </div>
- <img src="i/4945.webp" alt="Qizil yangi yil pijamasidagi qiz va o'g'il" width="300" height="300">
+ <div class="four">
+  <button type="button" data-open="4951"><img src="i/4951.webp" alt="" width="150" height="188"><span>Qizil</span></button>
+  <button type="button" data-open="4949"><img src="i/4949.webp" alt="" width="150" height="188"><span>Yashil</span></button>
+  <button type="button" data-open="4947"><img src="i/4947.webp" alt="" width="150" height="188"><span>To'q ko'k</span></button>
+  <button type="button" data-open="4945"><img src="i/4945.webp" alt="" width="150" height="188"><span>Qorbobo</span></button>
+ </div>
 </div></section>
 
 <div class="fl" id="kat"><div class="wrap">
@@ -220,16 +227,12 @@ footer a{color:var(--sage-d);font-weight:700}
 </section>
 
 <section class="wrap how">
- <h2>Qanday buyurtma beriladi</h2>
- <ol class="steps">
-  <li><b>Yoshni tanlang</b><span>Faqat farzandingizga mos razmerdagi kiyimlar qoladi.</span></li>
-  <li><b>Razmerni belgilang va savatga qo'shing</b><span>Bir nechta kiyimni birga bron qilsa bo'ladi.</span></li>
-  <li><b>Raqamingizni qoldiring</b><span>Biz qo'ng'iroq qilib tasdiqlaymiz va BTS orqali jo'natamiz.</span></li>
- </ol>
+ <h2>To'lov bron qilganda emas</h2>
+ <p>Kiyimni savatga solib, ism va raqamingizni qoldirasiz. Administrator qo'ng'iroq qilib razmerni tasdiqlaydi, keyin BTS orqali jo'natadi. Savol bo'lsa, <a href="https://t.me/barika_kidss" target="_blank" rel="noopener">Telegram kanalda</a> yozing.</p>
 </section>
 </main>
 
-<footer><div class="wrap"><span>© Barika Kidss · Samarqand</span><span>Namuna: <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> · <a href="../_crm/?s=barika-kids">Egasi paneli (demo) →</a></span></div></footer>
+<footer><div class="wrap"><span>© Barika Kidss · Samarqand</span><span>Namuna: <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> · <a href="../_crm/?s=barika-kids">egasi paneli (demo)</a></span></div></footer>
 
 <button class="bag off" id="bag" type="button" aria-label="Savatni ochish"><span class="stack" id="stack"></span><span class="t"><b id="bagN"></b><span id="bagS"></span></span><span class="go">Savat</span></button>
 <div class="ov" id="ov" hidden><div class="sh" role="dialog" aria-modal="true" aria-label="Tovar" id="sh" tabindex="-1"></div></div>
@@ -280,6 +283,7 @@ function draw(){const L=P.filter(it=>(st.cat==='all'||it.c.includes(st.cat))&&fi
  $('#grid').innerHTML=L.length?L.map(it=>`<button class="it" type="button" data-id="${it.id}"><div class="ph"><img src="i/${it.im[0]}.webp" alt="" loading="lazy" width="360" height="450">${it.c.includes('xit')?'<span class="tag cn">Xitoy</span>':it.c.includes('ny')?'<span class="tag">Yangi yil</span>':''}</div><div class="bd"><h3>${it.n}</h3><span class="sz">${it.s.length?it.s.map(z=>/oy/.test(z)?z:z+' yosh').join(' · '):'Razmerni so\'rang'}</span><span class="pr">${money(it.p)}</span></div></button>`).join(''):'<p class="empty">Bu yoshga hozircha tovar yo\'q. Yangi kargo kelganda qo\'shiladi.</p>'}
 draw();
 $('#grid').onclick=e=>{const b=e.target.closest('.it');if(b)open(+b.dataset.id)};
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>open(+b.dataset.open));
 document.querySelector('[data-jump=ny]').onclick=()=>{st.cat='ny';[...$('#cat').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='ny'));draw();$('#kat').scrollIntoView({behavior:'smooth'})};
 const ov=$('#ov'),sh=$('#sh');let last=null;
 const I={x:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
@@ -305,7 +309,7 @@ function open(id){if(ov.hidden)last=document.activeElement;const it=find(id),fit
   ${it.s.length?`<div><p class="k">Razmer${fit?`<span>${AGE.find(a=>a[0]===st.age)[1].replace(' yosh','')} yoshga mosi belgilandi</span>`:''}</p><div class="sizes">${it.s.map(z=>{const m=z.match(/^([\d.\-]+)\s*(oy)?/);return`<button type="button" data-z="${z}" aria-pressed="${z===sel}" class="${z===fit?'fit':''}"><b>${m[1]}</b><small>${m[2]?'oy':'yosh'}</small></button>`}).join('')}</div></div>`:''}
   <ul class="facts">${it.s.length?'':`<li>${I.ok}<span>Razmerlar har xil, administrator qolganini aytadi.</span></li>`}<li>${I.ok}<span>${it.c.includes('xit')?'Xitoy tovari, har razmerdan bittadan.':'Turkiya tovari. Razmer yosh bo\'yicha yozilgan.'}</span></li><li>${I.box}<span>Samarqand va butun O'zbekistonga BTS orqali.</span></li></ul>
   <p class="err" role="alert"></p><div id="slot"></div>
-  ${more.length?`<div class="more"><h3>Shu bilan birga ko'rishadi</h3><div class="mrow">${more.map(m=>`<button type="button" data-id="${m.id}"><img src="i/${m.im[0]}.webp" alt="" loading="lazy">${m.n}<b>${money(m.p)}</b></button>`).join('')}</div></div>`:''}
+  ${more.length?`<div class="more"><h3>Shu yoshga yana</h3><div class="mrow">${more.map(m=>`<button type="button" data-id="${m.id}"><img src="i/${m.im[0]}.webp" alt="" loading="lazy">${m.n}<b>${money(m.p)}</b></button>`).join('')}</div></div>`:''}
  </div>
  <div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="Kamaytirish" disabled>−</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Ko'paytirish">+</button></div><button class="b b-s" type="button" id="add"></button></div></div>`,true);
  const g=sh.querySelector('.gal'),th=[...sh.querySelectorAll('.th button')],ar=sh.querySelectorAll('.ar'),btn=sh.querySelector('#add'),err=sh.querySelector('.err');
