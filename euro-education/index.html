@@ -2,63 +2,73 @@
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Euro Education — maqsadingizgacha yo'l xaritasi, Farg'ona</title>
 <meta name="description" content="Euro Education, Sayilgoh 50/38, Farg'ona. Ingliz, IELTS, CEFR, nemis, koreys, rus tillari, abituriyent fanlari, SAT va IT. Maqsadingizni tanlang — yo'l xaritangizni oling. +998 99 610 90 10">
-<meta name="theme-color" content="#e8f3f0">
+<meta name="theme-color" content="#582a78">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@600;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../_base/base.css">
 <style>
-:root{--bg:#e8f3f0;--ink:#0e2a2a;--mut:#4e6766;--t:#0f766e;--o:#c2410c;--pa:#fff}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Rubik,system-ui,sans-serif}
+:root{--bg:#f8f4fc;--ink:#24112f;--mut:#5f4d6d;--t:#582a78;--li:#cab9d6;--mid:#7d5b96;--pa:#fff;--ln:#e7dcf0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Manrope,system-ui,sans-serif}
 .w{width:min(1100px,100% - 32px);margin-inline:auto}
 header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.logo{font:800 20px 'Montserrat Alternates'}.logo span{color:var(--o)}
+.logo{display:grid;line-height:1;color:var(--t)}.logo b{font:800 24px Manrope;letter-spacing:.14em}.logo small{font:700 8.5px Manrope;letter-spacing:.32em;margin-top:3px}
 header a{font-weight:600;text-decoration:none;color:var(--t)}
-h1{font:800 clamp(28px,8vw,84px)/.98 'Montserrat Alternates';overflow-wrap:anywhere;letter-spacing:-.03em;margin:26px 0 14px}
-h1 span{color:var(--t)}
+h1{font:600 clamp(34px,8vw,80px)/1.02 Fraunces,serif;overflow-wrap:anywhere;letter-spacing:-.02em;margin:26px 0 14px;color:var(--t)}
+h1 span{font-style:italic;color:var(--mid)}
 .lede{font-size:19px;color:var(--mut);max-width:40ch}
 .plan{display:grid;gap:22px;padding:36px 0 60px}
 .ask{display:grid;gap:22px;align-content:start}
-.ask .k{font:600 14px Rubik;color:var(--mut);margin-bottom:10px}
+.ask .k{font:600 14px Manrope;color:var(--mut);margin-bottom:10px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.tiles button{background:var(--pa);border:2px solid transparent;border-radius:16px;padding:16px 14px;text-align:left;font:600 16px Rubik;line-height:1.25;transition:border-color .2s,transform .2s}
+.tiles button{background:var(--pa);border:2px solid var(--ln);border-radius:16px;padding:16px 14px;text-align:left;font:600 16px Manrope;line-height:1.25;transition:border-color .2s,transform .2s}
 .tiles button small{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:4px}
 .tiles button[aria-pressed=true]{border-color:var(--t);transform:translateY(-2px)}
-.lvl{display:flex;background:var(--pa);border-radius:999px;padding:4px}
-.lvl button{flex:1;padding:11px 6px;border-radius:999px;font:500 15px Rubik}
-.lvl button[aria-pressed=true]{background:var(--ink);color:#fff}
-.map{background:var(--pa);border-radius:24px;padding:26px 22px}
-.map h2{font:800 24px/1.1 'Montserrat Alternates';margin-bottom:4px}
+.lvl{display:flex;background:var(--pa);border:1px solid var(--ln);border-radius:999px;padding:4px}
+.lvl button{flex:1;padding:11px 6px;border-radius:999px;font:500 15px Manrope}
+.lvl button[aria-pressed=true]{background:var(--t);color:#fff}
+.map{background:var(--pa);border:1px solid var(--ln);border-radius:24px;padding:26px 22px}
+.map h2{font:800 24px/1.1 Fraunces,serif;margin-bottom:4px}
 .map .sub{color:var(--mut);font-size:14px;margin-bottom:22px}
 .line{list-style:none;position:relative;padding-left:34px}
-.line::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:6px;border-radius:3px;background:var(--t)}
+.line::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:6px;border-radius:3px;background:var(--li)}
 .line li{position:relative;padding:0 0 22px;animation:st .4s both}
 .line li:last-child{padding-bottom:0}
 .line li::before{content:"";position:absolute;left:-30px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--t)}
-.line li.you::before{background:var(--o);border-color:var(--o)}
-.line li.end::before{width:22px;height:22px;left:-34px;top:-1px;border-color:var(--o);border-width:5px}
-.line b{display:block;font:600 17px Rubik}
+.line li.you::before{background:var(--t);border-color:var(--li)}
+.line li.end::before{width:22px;height:22px;left:-34px;top:-1px;border-color:var(--t);background:var(--li);border-width:5px}
+.line b{display:block;font:600 17px Manrope}
 .line span{color:var(--mut);font-size:14px}
-.line .tag{display:inline-block;font:600 11px Rubik;letter-spacing:.06em;text-transform:uppercase;color:var(--o);margin-bottom:2px}
+.line .tag{display:inline-block;font:600 11px Manrope;letter-spacing:.06em;text-transform:uppercase;color:var(--mid);margin-bottom:2px}
 @keyframes st{from{opacity:0;transform:translateX(-6px)}}
-.go{margin-top:24px;width:100%;background:var(--o);color:#fff;font:600 17px Rubik;padding:16px;border-radius:14px}
-.go:hover{background:#9a3412}
+.go{margin-top:4px;width:100%;background:var(--t);color:#fff;font:700 17px Manrope;padding:16px;border-radius:999px;cursor:pointer;transition:background .2s,transform .15s}
+.go:hover{background:#43195f}.go:active{transform:scale(.98)}.go:disabled{opacity:.6;cursor:progress}
+.lead{margin-top:24px;padding-top:22px;border-top:1px dashed var(--li);display:grid;gap:12px}
+.lead .h{font:600 21px/1.2 Fraunces,serif;color:var(--t)}
+.lead label{display:grid;gap:5px;font:600 13px Manrope;color:var(--mut)}
+.lead input{font:500 17px Manrope;padding:12px 14px;border:1.5px solid var(--ln);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.lead input:focus{outline:none;border-color:var(--t);box-shadow:0 0 0 3px rgba(88,42,120,.18)}
+.lead .err{color:#b42318;font-size:13px;min-height:18px;margin:-4px 0}
+[hidden]{display:none!important}
+.ok{margin-top:24px;padding:22px;border-radius:18px;background:var(--bg);display:grid;gap:6px;animation:st .3s both}
+.ok b{font:600 23px Fraunces,serif;color:var(--t)}.ok p{color:var(--mut)}.ok a{color:var(--t);font-weight:700}
 .small{font-size:13px;color:var(--mut);margin-top:10px}
-.where{display:grid;gap:22px;padding:44px 0;border-top:2px solid var(--ink)}
-.where h2{font:800 clamp(30px,6vw,52px)/1 'Montserrat Alternates';letter-spacing:-.02em}
+.where{display:grid;gap:22px;padding:44px 0;border-top:1px solid var(--li)}
+.where h2{font:800 clamp(30px,6vw,52px)/1 Fraunces,serif;letter-spacing:-.02em}
 .where ul{list-style:none;display:grid;gap:8px;font-size:17px}
 .where iframe{border-radius:20px}
-.res{padding:10px 0 44px}.res h2,.coin h2{font:800 clamp(26px,5vw,40px)/1.05 'Montserrat Alternates';letter-spacing:-.02em;margin-bottom:18px}
+.res{padding:10px 0 44px}.res h2,.coin h2{font:800 clamp(26px,5vw,40px)/1.05 Fraunces,serif;letter-spacing:-.02em;margin-bottom:18px}
 .res ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .res li{background:var(--pa);border-radius:18px;padding:18px 16px;display:grid;gap:2px}
-.res b{font:800 28px/1 'Montserrat Alternates';color:var(--t);margin-bottom:6px}.res span{font-weight:600;line-height:1.25}.res small{color:var(--mut);font-size:13px}
-.coin{display:flex;gap:18px;align-items:center;background:var(--ink);color:#fff;border-radius:24px;padding:24px 22px;margin-bottom:40px}
-.coin .c{flex:none;width:64px;height:64px;border-radius:50%;background:#f5b301;color:var(--ink);display:grid;place-items:center;font:800 32px 'Montserrat Alternates';box-shadow:inset 0 -4px 0 #c98f00}
-.coin h2{margin-bottom:6px}.coin p{color:#cfe3df;font-size:16px;max-width:52ch}
+.res b{font:800 28px/1 Fraunces,serif;color:var(--t);margin-bottom:6px}.res span{font-weight:600;line-height:1.25}.res small{color:var(--mut);font-size:13px}
+.coin{display:flex;gap:18px;align-items:center;background:var(--t);color:#fff;border-radius:24px;padding:24px 22px;margin-bottom:40px}
+.coin .c{flex:none;width:64px;height:64px;border-radius:50%;background:#f5b301;color:var(--ink);display:grid;place-items:center;font:800 32px Fraunces,serif;box-shadow:inset 0 -4px 0 #c98f00}
+.coin h2{margin-bottom:6px}.coin p{color:#e6dcef;font-size:16px;max-width:52ch}
 @media(min-width:900px){.res ul{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(min-width:900px){.plan{grid-template-columns:1fr 1fr;gap:40px;align-items:start}.map{position:sticky;top:16px}.where{grid-template-columns:1fr 1.3fr}}
 </style></head>
 <body data-tg="https://t.me/euro_education1" data-name="Euro Education">
-<header class="w"><span class="logo">Euro<span>·</span>Education</span><a href="tel:+998996109010">+998 99 610 90 10</a></header>
+<header class="w"><span class="logo" aria-label="Euro Education"><b>EURO</b><small>EDUCATION</small></span><a href="tel:+998996109010">+998 99 610 90 10</a></header>
 <main class="w">
 <h1>Maqsadingizgacha <span>yo'l xaritasi</span></h1>
 <p class="lede">Qayerga borishni va hozir qayerdaligingizni tanlang — bosqichma-bosqich yo'lingizni ko'rsatamiz. Birinchi bekat — bepul sinov darsi.</p>
@@ -72,7 +82,13 @@ h1 span{color:var(--t)}
   <div><h2 class="k">2. Hozirgi darajangiz</h2><div class="lvl" data-k="lvl"><button data-v="0">Noldan</button><button aria-pressed="true" data-v="1">O'rtacha</button><button data-v="2">Yaxshi</button></div></div>
  </div>
  <div class="map" aria-live="polite"><h2 id="mt"></h2><p class="sub" id="ms"></p><ol class="line" id="line"></ol>
-  <button class="go" id="go">Birinchi bekat: sinov darsiga yozilish</button><p class="small">Bosqichlar namuna — kurslaringiz va muddatlaringiz qo'yiladi.</p></div>
+  <form class="lead" id="lead" novalidate><p class="h">Birinchi bekatga yoziling — bepul</p>
+   <label for="ln">Ismingiz<input id="ln" name="name" autocomplete="given-name" required placeholder="Masalan, Dilnoza"></label>
+   <label for="lp">Telefon raqamingiz<input id="lp" name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+998 90 123 45 67"></label>
+   <p class="err" id="le" role="alert"></p>
+   <button class="go" id="go" type="submit">Sinov darsiga yozilish</button>
+   <p class="small">Administrator qo'ng'iroq qilib, qulay vaqtni kelishadi.</p></form>
+  <div class="ok" id="ok" hidden tabindex="-1"></div></div>
 </section>
 <section class="res"><h2>O'quvchilarimiz natijalari</h2><ul>
 <li><b>B2</b><span>Qodirov Nodirbek</span><small>ingliz tili · 52 ball</small></li>
@@ -98,6 +114,13 @@ function draw(){const[t,s]=G[st.goal],skip=+st.lvl,steps=[["Bepul sinov darsi","
  SQ.$('#mt').textContent=t+' sari';SQ.$('#ms').textContent=steps.length+' ta bekat · '+['noldan','o\'rtacha darajadan','yaxshi darajadan'][skip]+' boshlab';
  SQ.$('#line').innerHTML=steps.map((x,i)=>`<li class="${i===0?'you':i===steps.length-1?'end':''}" style="animation-delay:${i*60}ms">${i===0?'<span class="tag">Siz shu yerdasiz</span>':i===steps.length-1?'<span class="tag">Maqsad</span>':''}<b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}
 draw();
-SQ.$('#go').onclick=()=>SQ.send(['Sinov darsiga yozilmoqchiman','Maqsad: '+G[st.goal][0],'Daraja: '+['noldan','o\'rtacha','yaxshi'][+st.lvl]]);
+const tel=SQ.$('#lp');tel.addEventListener('focus',()=>{if(!tel.value)tel.value='+998 '});
+SQ.$('#lead').onsubmit=e=>{e.preventDefault();const n=SQ.$('#ln').value.trim(),d=tel.value.replace(/\D/g,'').replace(/^998/,''),er=SQ.$('#le');
+ if(n.length<2){er.textContent='Ismingizni yozing';SQ.$('#ln').focus();return}
+ if(d.length!==9){er.textContent='Raqam to\'liq emas: +998 dan keyin 9 ta raqam';tel.focus();return}
+ er.textContent='';const ph='+998 '+d.replace(/(\d{2})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4'),goal=G[st.goal][0],lv=['noldan','o\'rtacha','yaxshi'][+st.lvl];
+ try{const k='sq:'+SQ.slug,a=JSON.parse(localStorage.getItem(k)||'[]');a.unshift({id:'m'+Date.now(),n:n+' · '+ph,l:['Sinov darsi','Maqsad: '+goal,'Daraja: '+lv,'Tel: '+ph],st:0,t:Date.now()});localStorage.setItem(k,JSON.stringify(a.slice(0,30)))}catch(_){}
+ SQ.$('#lead').hidden=true;const ok=SQ.$('#ok');ok.hidden=false;
+ ok.innerHTML='<b>Rahmat, '+n.replace(/[<>&]/g,'')+'!</b><p>Arizangiz qabul qilindi: '+goal+', '+lv+' darajadan. Administrator '+ph+' raqamiga qo\'ng\'iroq qiladi.</p><p>Shoshilinch bo\'lsa: <a href="tel:+998996109010">+998 99 610 90 10</a></p>';ok.focus()};
 </script>
 </body></html>
