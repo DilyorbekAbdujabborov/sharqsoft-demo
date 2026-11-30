@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EURO EDUCATION — Farg'ona · yangilangan sayt namunasi</title>
+<meta name="description" content="EURO EDUCATION, Farg'ona, Sayilgoh 50/38. Xorijiy tillar, abituriyent fanlari, SAT va IT. Bepul sinov darsiga yoziling: +998 99 610 90 10">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#582a78">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#582a78;--navy-2:#7a45a3;--deep:#43195f;--gold:#d9b8f5;--ink:#25133a;--paper:#f8f4fc;--white:#fff;--muted:#5f4d73;--line:#e4d9ee;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--navy-2);outline-offset:3px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--navy-2)}
+h2{font-size:clamp(30px,4.6vw,46px);color:var(--navy);margin-bottom:12px}
+h3{font-size:18px;color:var(--navy);line-height:1.3}
+.lead{color:var(--muted);max-width:58ch;font-size:17px}
+section{padding:72px 0}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-2);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--navy);color:#fff}.btn-p:hover{background:var(--deep)}
+.btn-g{background:var(--gold);color:var(--ink)}.btn-g:hover{background:#cba3f0}
+.btn-o{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:none}.btn-o:hover{background:rgba(255,255,255,.1)}
+
+/* demo strip */
+.strip{background:var(--ink);color:#fff;font-size:14px}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;padding:9px 0}
+.strip a{color:var(--gold);font-weight:700}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(248,244,252,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.nav img{height:42px;width:auto}
+.nav ul{display:none;gap:24px;list-style:none;font-weight:500;font-size:15px}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--navy-2)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:44px 0 56px;overflow:hidden}
+.hero-g{display:grid;gap:28px}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(40px,7vw,72px)}
+.hero h1 em{color:var(--gold)}
+.hero p.sub{color:#fff;font-size:18px;max-width:46ch;margin:16px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.stats b{display:block;font:600 34px/1 Fraunces,serif}
+.stats span{font-size:14px;color:#fff}
+.photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--deep)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(37,19,58,.78);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+
+/* lead card */
+.card{background:#fff;color:var(--ink);border-radius:22px;padding:24px 20px;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.card h2{font-size:26px;margin-bottom:4px}
+.card .note{font-size:14px;color:var(--muted);margin-bottom:16px}
+.f{display:grid;gap:12px}
+.f label{display:grid;gap:5px;font-size:14px;font-weight:700;color:var(--muted)}
+.f input,.f select{min-height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);font-size:17px;font-weight:500;width:100%}
+.f select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+.f input:focus,.f select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(88,42,120,.18)}
+.f .err{color:#b42318;font-size:14px;min-height:20px;margin:-4px 0}
+.f .btn{width:100%;font-size:17px}
+.f small{font-size:13px;color:var(--muted)}
+.ok{display:grid;gap:8px;padding:8px 0}
+.ok b{font:600 26px Fraunces,serif;color:var(--navy)}
+.ok p{color:var(--muted)}
+.ok a{color:var(--navy);font-weight:700}
+[hidden]{display:none!important}
+
+/* results */
+.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.res li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 16px;display:grid;gap:2px;align-content:start}
+.res b{font:600 32px/1 Fraunces,serif;color:var(--navy);margin-bottom:8px}
+.res span{font-weight:700;line-height:1.3}
+.res small{font-size:14px;color:var(--muted)}
+.src{font-size:14px;color:var(--muted);margin-top:12px}
+
+/* roadmap */
+.rm{display:grid;gap:22px;margin-top:26px}
+.rm .k{font-size:14px;font-weight:800;color:var(--muted);margin-bottom:10px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles button{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;text-align:left;font-weight:700;line-height:1.25;cursor:pointer;min-height:72px;transition:border-color .2s}
+.tiles button small{display:block;font-weight:500;font-size:14px;color:var(--muted);margin-top:4px}
+.tiles button[aria-pressed=true]{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy)}
+.lvl{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
+.lvl button{flex:1;min-height:44px;border:0;background:none;border-radius:999px;font-weight:600;cursor:pointer}
+.lvl button[aria-pressed=true]{background:var(--navy);color:#fff}
+.map{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px}
+.map h3{font:600 26px/1.1 Fraunces,serif}
+.map .sub{color:var(--muted);font-size:14px;margin:4px 0 20px}
+.line{list-style:none;position:relative;padding-left:34px}
+.line::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:6px;border-radius:3px;background:var(--gold)}
+.line li{position:relative;padding-bottom:20px;animation:st .35s both}
+.line li:last-child{padding-bottom:0}
+.line li::before{content:"";position:absolute;left:-30px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--navy)}
+.line li.you::before{background:var(--navy);border-color:var(--gold)}
+.line li.end::before{width:22px;height:22px;left:-34px;top:-1px;background:var(--gold);border:5px solid var(--navy)}
+.line b{display:block;font-weight:700;font-size:17px}
+.line span{color:var(--muted);font-size:14px}
+.line .tag{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-2)}
+.map .btn{width:100%;margin-top:22px}
+@keyframes st{from{opacity:0;transform:translateX(-6px)}}
+
+/* directions */
+.dir{display:grid;gap:12px;margin-top:26px}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.box h3{font:600 24px Fraunces,serif;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+
+/* teachers */
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.t{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.t .ph{aspect-ratio:1;background:var(--paper);display:grid;place-items:center;border-bottom:1px dashed var(--gold)}
+.t .ph svg{width:40%;height:auto;color:var(--gold)}
+.t div.b{padding:14px}
+.t h3{font-size:16px}
+.t p{font-size:14px;color:var(--muted)}
+.t .bd{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--navy);background:var(--paper);border-radius:6px;padding:3px 8px}
+.hint{margin-top:14px;font-size:14px;color:var(--muted);background:#fff;border:1px dashed var(--navy-2);border-radius:12px;padding:12px 14px}
+
+/* coin */
+.coin{background:var(--navy);color:#fff;border-radius:26px;padding:30px 22px;display:grid;gap:22px;align-items:center}
+.coin h2{color:#fff}
+.coin p{color:#fff;max-width:52ch}
+.coin ol{list-style:none;display:grid;gap:10px;counter-reset:c}
+.coin li{counter-increment:c;display:flex;gap:12px;align-items:center;font-weight:600}
+.coin li::before{content:counter(c);flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.medal{width:120px;height:120px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:600 46px Fraunces,serif;box-shadow:inset 0 -6px 0 #c49be6}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact h2{color:#fff}.contact h2 em{color:var(--gold)}
+.cg{display:grid;gap:26px}
+.cl{list-style:none;display:grid;gap:14px;margin-top:20px}
+.cl small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.cl a,.cl span{font-size:18px;font-weight:600;color:#fff}
+.contact iframe{width:100%;height:300px;border:0;border-radius:20px;background:#3a2650}
+footer{background:var(--ink);color:#f3ecf8;font-size:14px;border-top:1px solid rgba(255,255,255,.12)}
+footer .wrap{padding:20px 0;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--gold)}
+
+/* sticky mobile CTA */
+.mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:8px;transition:transform .25s,opacity .25s}
+.mcta .btn{flex:1;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.mcta.off{transform:translateY(130%);opacity:0;pointer-events:none}
+
+@media(min-width:720px){
+ .res,.tg{grid-template-columns:repeat(4,1fr)}
+ .dir{grid-template-columns:1fr 1fr}
+ .coin{grid-template-columns:auto 1fr 1fr;padding:40px}
+}
+@media(min-width:960px){
+ .nav ul{display:flex}
+ .hero{padding:64px 0 72px}
+ .hero-g{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+ .rm{grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ .map{position:sticky;top:90px}
+ .cg{grid-template-columns:1fr 1.2fr;align-items:center}
+ .mcta{display:none}
+ section{padding:96px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div class="strip"><div class="wrap"><span>Bu euroeducation.uz ning yangilangan namunasi.</span><a href="https://euroeducation.uz/" target="_blank" rel="noopener">Hozirgi saytni ochish ↗</a></div></div>
+<header><div class="wrap nav">
+ <a href="#top" aria-label="EURO EDUCATION — bosh sahifa"><img src="logo.png" width="92" height="42" alt="EURO EDUCATION"></a>
+ <ul><li><a href="#natijalar">Natijalar</a></li><li><a href="#yol">O'quv rejasi</a></li><li><a href="#yonalish">Yo'nalishlar</a></li><li><a href="#ustozlar">Ustozlar</a></li><li><a href="#coin">EURO COIN</a></li><li><a href="#aloqa">Aloqa</a></li></ul>
+ <a class="btn btn-p" href="#ariza">Sinov darsi</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-g">
+ <div>
+  <p class="eyebrow">Farg'ona · Sayilgoh 50/38</p>
+  <h1>Bilim bilan <em>katta marralar</em> sari.</h1>
+  <p class="sub">Xorijiy tillar, abituriyent fanlari, SAT va IT. Birinchi qadam — bepul sinov darsi: darajangizni aniqlaymiz va yo'lingizni ko'rsatamiz.</p>
+  <div class="stats"><div><b>10000+</b><span>muvaffaqiyatli o'quvchi</span></div><div><b>8.5</b><span>IELTS gacha natija</span></div><div><b>6</b><span>xorijiy til</span></div></div>
+ </div>
+ <div class="card" id="ariza">
+  <form class="f" id="f1" novalidate data-place="hero">
+   <div><h2>Bepul sinov darsi</h2><p class="note">Raqamingizni qoldiring — administrator qo'ng'iroq qilib, qulay vaqtni kelishadi.</p></div>
+   <label>Ismingiz<input name="n" autocomplete="given-name" required placeholder="Masalan, Dilnoza"></label>
+   <label>Telefon raqamingiz<input name="p" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+998 90 123 45 67"></label>
+   <label>Yo'nalish<select name="g"><option>Ingliz tili / IELTS</option><option>Milliy sertifikat (CEFR)</option><option>Nemis, koreys, rus, arab, turk</option><option>Abituriyent fanlari</option><option>SAT</option><option>IT kurslari</option><option>Hali bilmayman — maslahat kerak</option></select></label>
+   <p class="err" role="alert"></p>
+   <button class="btn btn-p" type="submit">Sinov darsiga yozilish</button>
+   <small>Ma'lumotingiz faqat qabul bo'limiga boradi.</small>
+  </form>
+  <div class="ok" hidden tabindex="-1"></div>
+ </div>
+</div></section>
+
+<section id="natijalar"><div class="wrap">
+ <p class="eyebrow">Natijalar</p>
+ <h2>O'quvchilarimiz <em>allaqachon</em> marrada.</h2>
+ <ul class="res">
+  <li><b>B2</b><span>Qodirov Nodirbek</span><small>ingliz tili · 52 ball</small></li>
+  <li><b>B2</b><span>Rahmonova Shahzodaxon</span><small>ingliz tili · 51 ball</small></li>
+  <li><b>telc B1</b><span>Abdusalim Abdusattorov</span><small>nemis tili, xalqaro sertifikat</small></li>
+  <li><b>3 oy</b><span>11-sinf o'quvchisi</span><small>ingliz tili B2 + ona tili B+</small></li>
+ </ul>
+ <p class="src">Natijalar markazning Telegram kanalidan. Yangi natija chiqqanda shu yerga qo'shiladi.</p>
+</div></section>
+
+<section id="yol" style="background:#fff"><div class="wrap">
+ <p class="eyebrow">O'quv rejasi</p>
+ <h2>Maqsadingizgacha <em>yo'l xaritasi.</em></h2>
+ <p class="lead">Qayerga borishni va hozir qayerdaligingizni tanlang — bosqichma-bosqich yo'lingizni ko'rasiz.</p>
+ <div class="rm">
+  <div style="display:grid;gap:22px;align-content:start">
+   <div><p class="k">1. Maqsadingiz</p><div class="tiles" data-k="goal">
+    <button type="button" aria-pressed="true" data-v="ielts">IELTS<small>yuqori ball</small></button>
+    <button type="button" data-v="cefr">Milliy sertifikat<small>CEFR B2 · ona tili</small></button>
+    <button type="button" data-v="lang">Boshqa tillar<small>nemis, koreys, rus…</small></button>
+    <button type="button" data-v="abit">Abituriyent va SAT<small>fanlar, testlar</small></button></div></div>
+   <div><p class="k">2. Hozirgi darajangiz</p><div class="lvl" data-k="lvl"><button type="button" data-v="0">Noldan</button><button type="button" aria-pressed="true" data-v="1">O'rtacha</button><button type="button" data-v="2">Yaxshi</button></div></div>
+  </div>
+  <div class="map" aria-live="polite"><h3 id="mt"></h3><p class="sub" id="ms"></p><ol class="line" id="line"></ol>
+   <a class="btn btn-p" href="#ariza" id="go">Birinchi bekatga yozilish</a></div>
+ </div>
+</div></section>
+
+<section id="yonalish"><div class="wrap">
+ <p class="eyebrow">Yo'nalishlar</p>
+ <h2>O'zingizga mos <em>kursni tanlang.</em></h2>
+ <div class="dir">
+  <div class="box"><h3>Xorijiy tillar</h3><ul class="chips"><li>Ingliz tili</li><li>IELTS</li><li>CEFR</li><li>Nemis tili</li><li>Koreys tili</li><li>Rus tili</li><li>Arab tili</li><li>Turk tili</li></ul></div>
+  <div class="box"><h3>Fanlar va abituriyent</h3><ul class="chips"><li>Matematika</li><li>Fizika</li><li>Kimyo</li><li>Biologiya</li><li>Tarix</li><li>Ona tili</li><li>Huquq</li><li>SAT</li></ul></div>
+  <div class="box"><h3>IT kurslari</h3><ul class="chips"><li>Raqamli savodxonlik</li><li>Frontend dasturlash</li></ul></div>
+  <div class="box"><h3>Mentorlik</h3><p style="color:var(--muted)">Asoschi Behzodbek Xojiboyevning o'quvchilar uchun mentorlik darslari: mustaqil fikrlash, liderlik, mas'uliyat.</p></div>
+ </div>
+</div></section>
+
+<section id="ustozlar" style="background:#fff"><div class="wrap">
+ <p class="eyebrow">Ustozlar</p>
+ <h2>Sizni marraga <em>yetaklaydigan</em> ustozlar.</h2>
+ <div class="tg">
+  <div class="t"><div class="ph"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div><div class="b"><h3>Ustoz ismi</h3><p>Ingliz tili · IELTS</p><span class="bd">Sertifikat / natija</span></div></div>
+  <div class="t"><div class="ph"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div><div class="b"><h3>Ustoz ismi</h3><p>Nemis tili</p><span class="bd">Tajriba</span></div></div>
+  <div class="t"><div class="ph"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div><div class="b"><h3>Ustoz ismi</h3><p>Matematika</p><span class="bd">Sertifikat / natija</span></div></div>
+  <div class="t"><div class="ph"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div><div class="b"><h3>Ustoz ismi</h3><p>Koreys tili</p><span class="bd">Sertifikat / natija</span></div></div>
+ </div>
+ <p class="hint">Namuna: har bir ustozning rasmi, fani va eng kuchli natijasi shu kartochkalarga qo'yiladi. Ota-ona birinchi navbatda shuni qidiradi.</p>
+</div></section>
+
+<section id="coin"><div class="wrap"><div class="coin">
+ <div class="medal" aria-hidden="true">E</div>
+ <div><h2>EURO COIN</h2><p>Bilimingiz va faolligingiz qadrlanadi: darsda faol bo'lgan o'quvchi coin yig'adi, coinlar sovg'alarga almashtiriladi.</p></div>
+ <ol><li>Darsda faol qatnashing</li><li>Coin yig'ing</li><li>Sovg'aga almashtiring</li></ol>
+</div></div></section>
+
+<section class="contact" id="aloqa"><div class="wrap cg">
+ <div>
+  <h2>Kelajagingizni <em>bugun</em> boshlang.</h2>
+  <ul class="cl">
+   <li><small>Manzil</small><span>Farg'ona sh., Sayilgoh ko'chasi 50/38</span></li>
+   <li><small>Telefon</small><a href="tel:+998996109010">+998 99 610 90 10</a> · <a href="tel:+998999105040">99 910 50 40</a></li>
+   <li><small>Telegram</small><a href="https://t.me/euro_education1" target="_blank" rel="noopener">@euro_education1</a></li>
+  </ul>
+  <p style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-g" href="#ariza">Sinov darsiga yozilish</a><a class="btn btn-o" href="https://maps.google.com/?q=Euro%20Education%2C%20Sayilgoh%2050%2C%20Fergana" target="_blank" rel="noopener">Xaritada ko'rish ↗</a></p>
+ </div>
+ <iframe loading="lazy" title="EURO EDUCATION xaritada" src="https://maps.google.com/maps?q=Euro%20Education%2C%20Sayilgoh%2050%2C%20Fergana&z=16&output=embed"></iframe>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 EURO EDUCATION</span><span>Namuna — <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> · <a href="../../_crm/?s=euro-education">Egasi paneli (demo) →</a></span></div></footer>
+
+<div class="mcta" id="mcta"><a class="btn btn-p" href="#ariza">Sinov darsiga yozilish</a><a class="btn btn-g" href="tel:+998996109010" aria-label="Qo'ng'iroq qilish" style="flex:0 0 56px;padding:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a></div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const G={ielts:["IELTS",[["Ingliz tili asoslari","grammatika va so'z boyligi"],["General English B1","tinglash va gapirish"],["IELTS Foundation","format bilan tanishish"],["IELTS Intensive","mock testlar"],["Imtihon","maqsad bali"]],"Ingliz tili / IELTS"],
+cefr:["Milliy sertifikat",[["Asoslar","A1–A2 yoki ona tili qoidalari"],["Mustahkamlash","grammatika, o'qish"],["CEFR tayyorlov","test formati, writing"],["Mock imtihonlar","haqiqiy vaqt bilan"],["Sertifikat","B2 / C1"]],"Milliy sertifikat (CEFR)"],
+lang:["Boshqa til",[["Alifbo va talaffuz","noldan boshlash"],["A1–A2","kundalik muloqot"],["B1","erkin gapirish"],["Imtihon tayyorlov","test formati"],["Xalqaro sertifikat","masalan, nemischa telc B1"]],"Nemis, koreys, rus, arab, turk"],
+abit:["Abituriyent va SAT",[["Diagnostika","qaysi mavzular bo'sh"],["Asosiy fanlar","matematika, fizika, kimyo, biologiya, tarix"],["Test strategiyasi","vaqtni boshqarish"],["Sinov testlari","har hafta natija"],["Qabul / SAT","maqsad bekati"]],"Abituriyent fanlari"]};
+const LV=['noldan','o\'rtacha','yaxshi'],st={goal:'ielts',lvl:'1'};
+$$('[data-k]').forEach(g=>$$('button',g).forEach(b=>b.onclick=()=>{$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=b.dataset.v;draw()}));
+function draw(){const[t,s]=G[st.goal],k=+st.lvl,steps=[["Bepul sinov darsi","darajangizni aniqlaymiz"],...s.slice(k)];
+ $('#mt').textContent=t+' sari';$('#ms').textContent=steps.length+' ta bekat · '+LV[k]+' darajadan';
+ $('#line').innerHTML=steps.map((x,i)=>`<li class="${i===0?'you':i===steps.length-1?'end':''}" style="animation-delay:${i*50}ms">${i===0?'<span class="tag">Siz shu yerdasiz</span>':i===steps.length-1?'<span class="tag">Maqsad</span>':''}<b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}
+draw();
+$('#go').addEventListener('click',()=>{const sel=$('#f1 select');sel.value=G[st.goal][2];setTimeout(()=>$('#f1 [name=n]').focus({preventScroll:true}),450)});
+const tel=$('#f1 [name=p]');tel.addEventListener('focus',()=>{if(!tel.value)tel.value='+998 '});
+$('#f1').onsubmit=e=>{e.preventDefault();const f=e.target,n=f.n.value.trim(),d=tel.value.replace(/\D/g,'').replace(/^998/,''),er=$('.err',f);
+ if(n.length<2){er.textContent='Ismingizni yozing';f.n.focus();return}
+ if(d.length!==9){er.textContent='Raqam to\'liq emas: +998 dan keyin 9 ta raqam';tel.focus();return}
+ er.textContent='';const ph='+998 '+d.replace(/(\d{2})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4'),g=f.g.value;
+ try{const k='sq:euro-education',a=JSON.parse(localStorage.getItem(k)||'[]');a.unshift({id:'m'+Date.now(),n:n+' · '+ph,l:['Sinov darsi','Yo\'nalish: '+g,'Reja: '+G[st.goal][0]+', '+LV[+st.lvl],'Tel: '+ph],st:0,t:Date.now()});localStorage.setItem(k,JSON.stringify(a.slice(0,30)))}catch(_){}
+ f.hidden=true;const ok=$('#ariza .ok');ok.hidden=false;const safe=n.replace(/[<>&"]/g,'');
+ ok.innerHTML='<b>Rahmat, '+safe+'!</b><p>Arizangiz qabul qilindi: '+g+'. Administrator '+ph+' raqamiga qo\'ng\'iroq qiladi.</p><p>Shoshilinch bo\'lsa: <a href="tel:+998996109010">+998 99 610 90 10</a></p>';ok.focus()};
+// hide sticky CTA while the form is on screen
+const m=$('#mcta');new IntersectionObserver(es=>es.forEach(x=>m.classList.toggle('off',x.isIntersecting))).observe($('#ariza'));
+</script>
+</body></html>
