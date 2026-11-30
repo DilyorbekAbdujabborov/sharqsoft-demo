@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barika Kidss — bolalar kiyimlari katalogi · Samarqand</title>
+<meta name="description" content="Turkiyadan sifatli bolalar kiyimlari. Yoshni tanlang, razmer va narxni ko'ring, bron qiling. Samarqand, butun O'zbekistonga BTS orqali.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4ede3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ede3;--card:#fffdf9;--sage:#55654a;--sage-d:#3f4c37;--sage-l:#dfe3d4;--rose:#955a45;--rose-l:#f1e0d6;--ink:#2d3027;--mut:#5e6255;--line:#e6dccd}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:120px}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;font-size:16px;padding-bottom:90px}
+img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.wrap{width:min(1180px,100% - 28px);margin-inline:auto}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
+.strip{background:var(--sage-d);color:#fff;font-size:13.5px;text-align:center;padding:7px 12px}
+.strip a{color:#fff;font-weight:800}
+
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;padding:12px 0}
+.top img{width:58px;height:58px;border-radius:50%;border:1px solid var(--line)}
+.top h1{font-size:24px;color:var(--sage-d)}
+.top p{font-size:13.5px;color:var(--mut)}
+.top .soc{margin-left:auto;display:flex;gap:8px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--card);color:var(--sage-d)}
+
+.hero{padding:22px 0 8px}
+.ny{background:var(--sage);color:#fff;border-radius:22px;padding:22px 20px;display:grid;gap:14px;align-items:center;overflow:hidden;position:relative}
+.ny h2{font-size:clamp(26px,5vw,38px)}
+.ny p{color:#f1f3ec;max-width:46ch}
+.ny .row{display:flex;gap:8px;flex-wrap:wrap}
+.ny img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;width:100%}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font-weight:800;cursor:pointer;text-decoration:none;transition:background .2s,transform .12s}
+.b:active{transform:scale(.97)}
+.b-w{background:#fff;color:var(--sage-d)}
+.b-s{background:var(--sage);color:#fff}.b-s:hover{background:var(--sage-d)}
+.b-r{background:var(--rose);color:#fff}.b-r:hover{background:#7d4a38}
+.b-ghost{background:none;border:1.5px solid rgba(255,255,255,.7);color:#fff}
+
+/* filters */
+.fl{position:sticky;top:0;z-index:15;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.fl .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:2px 0 6px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--sage-d);border-color:var(--sage-d);color:#fff}
+.chips.age button[aria-pressed=true]{background:var(--rose);border-color:var(--rose)}
+.cnt{font-size:14px;color:var(--mut);padding:14px 0 10px}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column}
+.it .ph{position:relative;aspect-ratio:4/5;background:var(--sage-l)}
+.it .ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:8px;top:8px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--card);color:var(--sage-d)}
+.tag.cn{background:var(--rose-l);color:#7a4a38}
+.it .bd{padding:10px 11px 12px;display:grid;gap:4px;flex:1;align-content:start}
+.it h3{font-family:"Nunito Sans",sans-serif;font-weight:600;font-size:15px;line-height:1.3}
+.it .sz{font-size:13px;color:var(--mut)}
+.it .pr{font-weight:800;font-size:17px;color:var(--sage-d);margin-top:2px}
+.empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--mut)}
+
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(45,48,39,.5);z-index:40;display:flex;align-items:flex-end;justify-content:center}
+.sh{background:var(--card);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--sage-l)}
+.gal img{flex:none;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+.dots{display:flex;gap:5px;justify-content:center;margin-top:-22px;position:relative;padding-bottom:8px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.6)}
+.dots i.on{background:#fff}
+.sb{padding:16px 18px 20px;display:grid;gap:12px}
+.sb h2{font-size:26px;color:var(--sage-d)}
+.sb .pr{font-size:22px;font-weight:800}
+.sb .pr s{font-weight:400;color:var(--mut);font-size:16px;margin-left:6px}
+.sb .k{font-size:13px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.sizes{display:flex;flex-wrap:wrap;gap:8px}
+.sizes button{min-height:44px;min-width:64px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);font-weight:700;cursor:pointer}
+.sizes button[aria-pressed=true]{border-color:var(--sage-d);background:var(--sage-d);color:#fff}
+.info{font-size:14.5px;color:var(--mut);background:var(--paper);border-radius:12px;padding:10px 12px}
+.x{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);font-size:22px;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.err{color:#a3321f;font-size:14px;min-height:18px}
+
+/* bag bar */
+.bag{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:560px;margin-inline:auto;background:var(--sage-d);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:transform .25s}
+.bag.off{transform:translateY(150%)}
+.bag div{flex:1;font-size:14px;line-height:1.3}
+.bag b{font-size:17px;display:block}
+
+/* form */
+.f{display:grid;gap:10px}
+.f label{display:grid;gap:4px;font-size:14px;font-weight:700;color:var(--mut)}
+.f input,.f select{min-height:50px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);font-size:17px;width:100%}
+.f input:focus,.f select:focus{outline:none;border-color:var(--sage)}
+.li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.li img{width:56px;height:70px;object-fit:cover;border-radius:8px}
+.li div{flex:1;font-size:14px}
+.li b{display:block;font-size:15px}
+.li button{border:0;background:none;color:var(--mut);font-size:14px;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 6px}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding-top:4px}
+.done{text-align:center;display:grid;gap:10px;padding:10px 0}
+.done h2{font-size:28px}
+
+.how{padding:44px 0 10px;display:grid;gap:10px}
+.how h2{font-size:28px;color:var(--sage-d);margin-bottom:4px}
+.steps{display:grid;gap:8px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 56px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:30px;height:30px;border-radius:50%;background:var(--rose-l);color:#7a4a38;font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--mut);font-size:14.5px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+footer a{color:var(--sage-d);font-weight:700}
+
+@media(min-width:700px){
+ .grid{grid-template-columns:repeat(3,1fr);gap:14px}
+ .ny{grid-template-columns:1.3fr 1fr;padding:30px}.ny img{aspect-ratio:1;max-width:300px;justify-self:end}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .ov{align-items:center}.sh{border-radius:22px}
+}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<div class="strip">Barika Kidss uchun onlayn katalog namunasi · <a href="https://t.me/barika_kidss" target="_blank" rel="noopener">hozirgi kanal ↗</a></div>
+<header><div class="wrap top">
+ <img src="i/logo.webp" alt="Barika Kidss logotipi" width="58" height="58">
+ <div><h1>Barika Kidss</h1><p>Turkiyadan bolalar kiyimi · Samarqand · BTS orqali butun O'zbekistonga</p></div>
+ <div class="soc">
+  <a href="https://t.me/barika_kidss" target="_blank" rel="noopener" aria-label="Telegram kanal"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></a>
+  <a href="https://www.instagram.com/_barika_kidss/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+ </div>
+</div></header>
+
+<main>
+<section class="wrap hero"><div class="ny">
+ <div>
+  <h2>Yangi yil pijamalari keldi</h2>
+  <p style="margin:8px 0 16px">Oila bilan bir xil pijama: 1 yoshdan 12 yoshgacha, 150 000 so'm. Tez tugaydi, razmeringizni oldindan bron qiling.</p>
+  <div class="row"><button class="b b-w" data-jump="ny">Yangi yil to'plamini ko'rish</button></div>
+ </div>
+ <img src="i/4945.webp" alt="Qizil yangi yil pijamasidagi qiz va o'g'il" width="300" height="300">
+</div></section>
+
+<div class="fl" id="kat"><div class="wrap">
+ <p class="k">Farzandingiz yoshi</p>
+ <div class="chips age" id="age"></div>
+ <p class="k" style="margin-top:6px">Turi</p>
+ <div class="chips" id="cat"></div>
+</div></div>
+
+<section class="wrap">
+ <p class="cnt" id="cnt" aria-live="polite"></p>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section class="wrap how">
+ <h2>Qanday buyurtma beriladi</h2>
+ <ol class="steps">
+  <li><b>Yoshni tanlang</b><span>Faqat farzandingizga mos razmerdagi kiyimlar qoladi.</span></li>
+  <li><b>Razmerni belgilang va savatga qo'shing</b><span>Bir nechta kiyimni birga bron qilsa bo'ladi.</span></li>
+  <li><b>Raqamingizni qoldiring</b><span>Biz qo'ng'iroq qilib tasdiqlaymiz va BTS orqali jo'natamiz.</span></li>
+ </ol>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Barika Kidss · Samarqand</span><span>Namuna: <a href="https://dilyorbek.sharqsoft.uz/" target="_blank" rel="noopener">Dilyorbek · SharqSoft</a> · <a href="../_crm/?s=barika-kids">Egasi paneli (demo) →</a></span></div></footer>
+
+<div class="bag off" id="bag"><div><b id="bagN"></b><span id="bagS"></span></div><button class="b b-r" id="bagGo">Bron qilish</button></div>
+<div class="ov" id="ov" hidden><div class="sh" role="dialog" aria-modal="true" aria-label="Tovar" id="sh"></div></div>
+
+<script>
+// Narx va razmerlar Barika Kidss Telegram kanalidagi postlardan (2026-noyabr)
+const P=[
+{id:4951,n:"Yangi yil pijamasi, qizil",c:["ny","pij"],s:["2-3","9-10"],p:150000,o:165000,im:["4951","4950"]},
+{id:4949,n:"Yangi yil pijamasi, yashil",c:["ny","pij"],s:["1-2","7-8"],p:150000,o:165000,im:["4949","4948"]},
+{id:4947,n:"Yangi yil pijamasi, to'q ko'k",c:["ny","pij"],s:["1-2","5-6"],p:150000,o:165000,im:["4947","4946"]},
+{id:4945,n:"Yangi yil pijamasi, qorbobo",c:["ny","pij"],s:["1-2","9-10","11-12"],p:150000,o:165000,im:["4945","4944"]},
+{id:4875,n:"Stitch pijama, havorang",c:["pij"],s:["10-11","11-12"],p:140000,im:["4875","4874"]},
+{id:4873,n:"Stitch pijama, pushti",c:["pij"],s:["8-9","9-10","10-11"],p:140000,im:["4873","4872"]},
+{id:4879,n:"O'rgimchak odam pijama, ko'k",c:["pij"],s:["10-11","11-12"],p:140000,im:["4879","4878"]},
+{id:4877,n:"O'rgimchak odam pijama, oq",c:["pij"],s:["10-11","11-12"],p:140000,im:["4877","4876"]},
+{id:4871,n:"Mashinali pijama, haki",c:["pij"],s:["7-8"],p:140000,im:["4871","4870"]},
+{id:4869,n:"Bantikli pijama, oq",c:["pij"],s:["8-9"],p:140000,im:["4869","4868"]},
+{id:4903,n:"Mo'ynali jilet, jigarrang",c:["ust"],s:["5-6"],p:230000,im:["4903","4902"]},
+{id:4901,n:"Mo'ynali jilet, pushti",c:["ust"],s:["3-4","4-5"],p:210000,im:["4899","4900","4901"]},
+{id:4898,n:"Minecraft kostyum",c:["kos"],s:["1-2","7-8"],p:220000,im:["4898","4897"]},
+{id:4896,n:"Chiziqli svitshot va shim",c:["kos","chq"],s:["9-12 oy","12-18 oy","1-2"],p:160000,im:["4896","4895"]},
+{id:4894,n:"Kulrang kostyum",c:["kos","chq"],s:["9 oy","12 oy","18 oy"],p:160000,im:["4894","4893"]},
+{id:4892,n:"Yurakchali to'plam, oq",c:["kos"],s:["1.5-2","2-3","3-4"],p:130000,im:["4892","4891"]},
+{id:4890,n:"Yurakchali to'plam, sutrang",c:["kos"],s:["1.5-2","3-4","4-5"],p:130000,im:["4890","4889"]},
+{id:4888,n:"Yurakchali to'plam, qizil yurak",c:["kos"],s:["1.5-2","3-4","4-5"],p:130000,im:["4888","4887"]},
+{id:4886,n:"Yurakchali to'plam, bej",c:["kos"],s:["4-5"],p:130000,im:["4886","4885"]},
+{id:4844,n:"Kurtka va jinsi shim",c:["xit","ust"],s:["4"],p:150000,im:["4844"]},
+{id:4842,n:"Jinsi kurtkali to'plam",c:["xit","kos"],s:["6"],p:150000,im:["4842"]},
+{id:4838,n:"Kofta va yubka",c:["xit","kos"],s:["5"],p:100000,im:["4838"]},
+{id:4840,n:"Yashil to'plam",c:["xit","kos"],s:["6"],p:80000,im:["4840"]},
+{id:4850,n:"Jinsi shim, to'q",c:["xit"],s:[],p:80000,im:["4850"]},
+{id:4848,n:"Jinsi shim, ko'k",c:["xit"],s:[],p:80000,im:["4848"]},
+{id:4836,n:"Oq to'plam",c:["xit","kos"],s:["4"],p:50000,im:["4836"]},
+{id:4846,n:"Sarafan ko'ylak",c:["xit"],s:["4-5"],p:40000,im:["4846"]},
+{id:4834,n:"Binafsha svitshot",c:["xit"],s:["5"],p:40000,im:["4834"]}];
+const CAT=[["all","Hammasi"],["ny","Yangi yil"],["pij","Pijamalar"],["kos","Kostyum va to'plam"],["ust","Ust kiyim"],["chq","Chaqaloq"],["xit","Arzon (Xitoy)"]];
+const AGE=[["all","Hammasi"],["0","0–1 yosh"],["1","1–2"],["3","3–4"],["5","5–6"],["7","7–8"],["9","9–10"],["11","11–12"]];
+const $=s=>document.querySelector(s),money=v=>v.toLocaleString('ru-RU').replace(/,/g,' ')+" so'm";
+// razmer matnidan yosh oralig'i (oy -> 0 yosh)
+const span=s=>{if(/oy/.test(s))return[0,1.5];const n=s.split('-').map(Number);return[n[0],n[1]??n[0]]};
+const fits=(it,a)=>{if(a==='all')return true;if(!it.s.length)return true;const lo=+a,hi=lo+1.99;return it.s.some(z=>{const[x,y]=span(z);return x<=hi&&y>=lo})};
+const st={cat:'all',age:'all'},bag=JSON.parse(sessionStorage.getItem('bk-bag')||'[]');
+function chips(el,list,key){el.innerHTML=list.map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${st[key]===v}">${l}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;[...el.children].forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}}
+chips($('#age'),AGE,'age');chips($('#cat'),CAT,'cat');
+function draw(){const L=P.filter(it=>(st.cat==='all'||it.c.includes(st.cat))&&fits(it,st.age));
+ $('#cnt').textContent=L.length+' ta kiyim'+(st.age!=='all'?' · '+AGE.find(a=>a[0]===st.age)[1]+(st.age==='0'?'':' yosh')+'ga mos':'');
+ $('#grid').innerHTML=L.length?L.map(it=>`<button class="it" type="button" data-id="${it.id}"><div class="ph"><img src="i/${it.im[0]}.webp" alt="" loading="lazy" width="360" height="450">${it.c.includes('xit')?'<span class="tag cn">Xitoy</span>':it.c.includes('ny')?'<span class="tag">Yangi yil</span>':''}</div><div class="bd"><h3>${it.n}</h3><span class="sz">${it.s.length?it.s.map(z=>/oy/.test(z)?z:z+' yosh').join(' · '):'Razmerni so\'rang'}</span><span class="pr">${money(it.p)}</span></div></button>`).join(''):'<p class="empty">Bu yoshga hozircha tovar yo\'q. Yangi kargo kelganda qo\'shiladi.</p>'}
+draw();
+$('#grid').onclick=e=>{const b=e.target.closest('.it');if(b)open(+b.dataset.id)};
+document.querySelector('[data-jump=ny]').onclick=()=>{st.cat='ny';[...$('#cat').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='ny'));draw();$('#kat').scrollIntoView({behavior:'smooth'})};
+const ov=$('#ov'),sh=$('#sh');let last=null;
+function show(html){sh.innerHTML='<button class="x" type="button" aria-label="Yopish">×</button>'+html;ov.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;sh.querySelector('.x').onclick=close;setTimeout(()=>sh.querySelector('.x').focus(),30)}
+function close(){ov.hidden=true;document.body.style.overflow='';last&&last.focus()}
+ov.onclick=e=>{if(e.target===ov)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()});
+function open(id){last=document.activeElement;const it=P.find(x=>x.id===id);let sel=it.s.length===1?it.s[0]:null;
+ show(`<div class="gal">${it.im.map((f,i)=>`<img src="i/${f}.webp" alt="${it.n}, rasm ${i+1}" width="560" height="700">`).join('')}</div>${it.im.length>1?'<div class="dots">'+it.im.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')+'</div>':''}
+ <div class="sb"><h2>${it.n}</h2><p class="pr">${money(it.p)}${it.o?`<s>${money(it.o)}</s>`:''}</p>
+ ${it.s.length?`<p class="k">Razmer (yosh)</p><div class="sizes">${it.s.map(z=>`<button type="button" aria-pressed="${z===sel}">${z}</button>`).join('')}</div>`:'<p class="info">Razmerlar har xil, administrator qolganlarini aytib beradi.</p>'}
+ <p class="info">${it.c.includes('xit')?'Xitoy tovari, har razmerdan bittadan.':'Turkiya tovari. Material: paxta, qalin va yumshoq. Razmer yoshga to\'g\'ri keladi.'}</p>
+ <p class="err" role="alert"></p><button class="b b-s" type="button" id="add">Savatga qo'shish</button></div>`);
+ const g=sh.querySelector('.gal'),d=sh.querySelectorAll('.dots i');g.onscroll=()=>{const k=Math.round(g.scrollLeft/g.clientWidth);d.forEach((x,i)=>x.classList.toggle('on',i===k))};
+ sh.querySelectorAll('.sizes button').forEach(b=>b.onclick=()=>{sel=b.textContent;sh.querySelectorAll('.sizes button').forEach(x=>x.setAttribute('aria-pressed',x===b));sh.querySelector('.err').textContent=''});
+ sh.querySelector('#add').onclick=()=>{if(it.s.length&&!sel){sh.querySelector('.err').textContent='Avval razmerni tanlang';return}
+  bag.push({id:it.id,s:sel||'so\'raladi'});save();close()}}
+function save(){sessionStorage.setItem('bk-bag',JSON.stringify(bag));const n=bag.length,sum=bag.reduce((a,x)=>a+P.find(p=>p.id===x.id).p,0);
+ $('#bag').classList.toggle('off',!n);$('#bagN').textContent=n+' ta kiyim · '+money(sum);$('#bagS').textContent='Savatda'}
+save();
+$('#bagGo').onclick=()=>{last=$('#bagGo');checkout()};
+function checkout(){const sum=bag.reduce((a,x)=>a+P.find(p=>p.id===x.id).p,0);
+ show(`<div class="sb" style="padding-top:22px"><h2>Bron qilish</h2>
+ <div>${bag.map((x,i)=>{const it=P.find(p=>p.id===x.id);return`<div class="li"><img src="i/${it.im[0]}.webp" alt=""><div><b>${it.n}</b>Razmer: ${x.s} · ${money(it.p)}</div><button type="button" data-rm="${i}">Olib tashlash</button></div>`}).join('')}</div>
+ <p class="tot"><span>Jami</span><span>${money(sum)}</span></p>
+ <form class="f" novalidate id="cf">
+  <label>Ismingiz<input name="n" autocomplete="given-name" placeholder="Masalan, Madina"></label>
+  <label>Telefon<input name="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67"></label>
+  <label>Shahar / viloyat<select name="c"><option>Samarqand</option><option>Toshkent</option><option>Buxoro</option><option>Qashqadaryo</option><option>Surxondaryo</option><option>Navoiy</option><option>Jizzax</option><option>Sirdaryo</option><option>Farg'ona</option><option>Andijon</option><option>Namangan</option><option>Xorazm</option><option>Qoraqalpog'iston</option><option>Toshkent viloyati</option></select></label>
+  <p class="err" role="alert"></p>
+  <button class="b b-s" type="submit">Bronni yuborish</button>
+  <p style="font-size:13px;color:var(--mut)">To'lov hozir emas. Administrator qo'ng'iroq qilib tasdiqlaydi, keyin BTS orqali jo'natiladi.</p>
+ </form></div>`);
+ sh.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{bag.splice(+b.dataset.rm,1);save();bag.length?checkout():close()});
+ const f=sh.querySelector('#cf'),tel=f.p;tel.onfocus=()=>{if(!tel.value)tel.value='+998 '};
+ f.onsubmit=e=>{e.preventDefault();const n=f.n.value.trim(),d=tel.value.replace(/\D/g,'').replace(/^998/,''),er=f.querySelector('.err');
+  if(n.length<2){er.textContent='Ismingizni yozing';f.n.focus();return}
+  if(d.length!==9){er.textContent='Raqam to\'liq emas: +998 dan keyin 9 ta raqam';tel.focus();return}
+  const ph='+998 '+d.replace(/(\d{2})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4'),lines=bag.map(x=>{const it=P.find(p=>p.id===x.id);return it.n+' ('+x.s+') — '+money(it.p)});
+  try{const k='sq:barika-kids',a=JSON.parse(localStorage.getItem(k)||'[]');a.unshift({id:'m'+Date.now(),n:n+' · '+ph,l:['Bron: '+bag.length+' ta, '+money(sum),...lines,'Shahar: '+f.c.value,'Tel: '+ph],st:0,t:Date.now()});localStorage.setItem(k,JSON.stringify(a.slice(0,30)))}catch(_){}
+  const safe=n.replace(/[<>&"]/g,'');bag.length=0;save();
+  show(`<div class="sb done" style="padding-top:30px"><h2>Rahmat, ${safe}!</h2><p>Broningiz qabul qilindi: ${lines.length} ta kiyim, ${money(sum)}.</p><p style="color:var(--mut)">Administrator ${ph} raqamiga qo'ng'iroq qilib, razmer va yetkazishni tasdiqlaydi.</p><button class="b b-s" type="button" id="bk">Katalogga qaytish</button></div>`);
+  sh.querySelector('#bk').onclick=close}}
+</script>
+</body></html>
