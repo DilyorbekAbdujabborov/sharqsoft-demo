@@ -290,6 +290,8 @@ const I={x:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="
 l:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
 r:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
 ok:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+mi:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>',
+pl:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
 box:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg>'};
 const ageTxt=z=>/oy/.test(z)?z:z+' yosh',find=id=>P.find(p=>p.id===id);
 function show(html,wide){sh.className='sh'+(wide?' wide':'');sh.innerHTML=html+'<button class="x" type="button" aria-label="Yopish">'+I.x+'</button>';
@@ -311,7 +313,7 @@ function open(id){if(ov.hidden)last=document.activeElement;const it=find(id),fit
   <p class="err" role="alert"></p><div id="slot"></div>
   ${more.length?`<div class="more"><h3>Shu yoshga yana</h3><div class="mrow">${more.map(m=>`<button type="button" data-id="${m.id}"><img src="i/${m.im[0]}.webp" alt="" loading="lazy">${m.n}<b>${money(m.p)}</b></button>`).join('')}</div></div>`:''}
  </div>
- <div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="Kamaytirish" disabled>−</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Ko'paytirish">+</button></div><button class="b b-s" type="button" id="add"></button></div></div>`,true);
+ <div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="Kamaytirish" disabled>${I.mi}</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Ko'paytirish">${I.pl}</button></div><button class="b b-s" type="button" id="add"></button></div></div>`,true);
  const g=sh.querySelector('.gal'),th=[...sh.querySelectorAll('.th button')],ar=sh.querySelectorAll('.ar'),btn=sh.querySelector('#add'),err=sh.querySelector('.err');
  const lbl=()=>{btn.textContent=it.s.length&&!sel?'Razmerni tanlang':'Savatga · '+money(it.p*q)};lbl();
  if(n>1){g.onscroll=()=>{const k=Math.round(g.scrollLeft/g.clientWidth);sh.querySelector('#ci').textContent=k+1;th.forEach((b,i)=>b.setAttribute('aria-current',i===k));ar[0].disabled=k===0;ar[1].disabled=k===n-1};
@@ -335,7 +337,7 @@ bag.forEach(x=>x.q=x.q||1);save();
 $('#bag').onclick=()=>{last=$('#bag');checkout()};
 function checkout(){if(!bag.length)return close();
  show(`<div class="sb" style="padding-top:22px"><h2>Savat</h2>
- <div class="cart">${bag.map((x,i)=>{const it=find(x.id);return`<div class="li"><img src="i/${it.im[0]}.webp" alt=""><div class="n"><b>${it.n}</b>${x.s==='so\'raladi'?'Razmer so\'raladi':ageTxt(x.s)} · <i>${money(it.p*x.q)}</i><br><button class="rm" type="button" data-rm="${i}">Olib tashlash</button></div><div class="qty sm"><button type="button" data-i="${i}" data-d="-1" aria-label="Kamaytirish">−</button><output>${x.q}</output><button type="button" data-i="${i}" data-d="1" aria-label="Ko'paytirish"${x.q>=9?' disabled':''}>+</button></div></div>`}).join('')}</div>
+ <div class="cart">${bag.map((x,i)=>{const it=find(x.id);return`<div class="li"><img src="i/${it.im[0]}.webp" alt=""><div class="n"><b>${it.n}</b>${x.s==='so\'raladi'?'Razmer so\'raladi':ageTxt(x.s)} · <i>${money(it.p*x.q)}</i><br><button class="rm" type="button" data-rm="${i}">Olib tashlash</button></div><div class="qty sm"><button type="button" data-i="${i}" data-d="-1" aria-label="Kamaytirish">${I.mi}</button><output>${x.q}</output><button type="button" data-i="${i}" data-d="1" aria-label="Ko'paytirish"${x.q>=9?' disabled':''}>${I.pl}</button></div></div>`}).join('')}</div>
  <div class="sum"><p><span>Kiyimlar (${count()} ta)</span><span>${money(total())}</span></p><p><span>Yetkazish</span><span>BTS narxini administrator aytadi</span></p><p class="tt"><span>Jami</span><span>${money(total())}</span></p></div>
  <form class="f" novalidate id="cf">
   <label>Ismingiz<input name="n" autocomplete="given-name" placeholder="Masalan, Madina"></label>
